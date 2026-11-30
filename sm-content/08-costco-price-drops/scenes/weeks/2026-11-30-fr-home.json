@@ -28,7 +28,6 @@
         "2990862",
         "1376911",
         "1376912",
-        "2043348",
         "937319"
       ]
     }
@@ -298,37 +297,6 @@
         "BC",
         "NB",
         "NS",
-        "ON",
-        "QC",
-        "SK"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "2043348": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "hydraSense",
-          "eucalyptus nasal spray",
-          "100 ml"
-        ],
-        "fr": [
-          "hydraSense",
-          "vaporisateur nasal à l'eucalyptus",
-          "100 ml"
-        ]
-      },
-      "regular": 18.99,
-      "off": 4,
-      "price": 14.99,
-      "exp": "2026-12-13",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "NB",
         "ON",
         "QC",
         "SK"
