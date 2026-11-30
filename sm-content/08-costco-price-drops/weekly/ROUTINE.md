@@ -64,10 +64,14 @@ open issue has that title; add a comment instead), stop, and leave master untouc
      published is never re-rendered.
    - **Sunday:** stop.
 2. **Setup:** `git pull`, `npm ci`, `npx playwright install chromium`.
-3. **Has the harvest settled?** Read `<pack>/weekly/snapshots/<monday>.settled.json` (for a top-up, `D.settled.json`: step 1 already checked it) (`git pull` first). If it is missing
-   or `"ready"` is false, stop: the next hourly fire tries again. Missing at the 12:10 fire means the snapshot workflow
-   did not run: open the issue "Weekly build: harvest snapshot missing" and stop. Otherwise continue and keep its
-   `reason` and `missing` (reason `deadline` with a missing province goes into the PR body in the first line).
+3. **Has the harvest settled?** Read `<pack>/weekly/snapshots/<monday>.settled.json` (for a top-up, `D.settled.json`: step 1 already checked it) (`git pull` first).
+   - **Present, `"ready"` false:** stop: the next hourly fire tries again.
+   - **Missing (2026-11-30, the cron never fires on its own two Mondays running):** do not wait for GitHub's cron. Request the snapshot
+     yourself: `git push origin HEAD:refs/heads/snapshot-request/$(date +%s)` (any push to `snapshot-request/*` runs `weekly-snapshot.yml`,
+     which writes the snapshot to master and deletes the branch). Then every 20 s for up to 6 min: `git pull`, look for the file. Found:
+     go on. Still missing after 6 min: if this is the 12:10 fire open the issue "Weekly build: harvest snapshot missing" (comment if open),
+     otherwise stop, the next fire asks again. If the push is refused, say so in that issue.
+   - Otherwise continue and keep its `reason` and `missing` (reason `deadline` with a missing province goes into the PR body in the first line).
 4. **Photos reachable?** `node scripts/weekly/fetch-photos.js --preflight`. Exit 4: open the issue "Weekly build
    cannot reach the product photos" and stop. Never build a pack without photos.
 5. `git switch -c weekly/<monday>`. copy `<pack>/weekly/snapshots/<monday>.snapshot.json` to `/tmp/snap.json` (it must exist: it is written when the harvest settles).
