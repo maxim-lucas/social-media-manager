@@ -20,6 +20,11 @@ on:
     # products or one saving of $50+)? Only then is a snapshot written and the weekday top-up built.
     - cron: "0 18 * * 2-6"
   workflow_dispatch: {}
+  # A push to snapshot-request/* runs it too (2026-11-30). GitHub's cron dropped every Monday run two weeks running (11-23,
+  # 11-30) and stalled all scheduled runs of this repo for 12 h; a push event is never dropped. The Monday build routine pushes
+  # such a branch when it finds no snapshot, so the build no longer depends on the cron. See weekly/ROUTINE.md step 3.
+  push:
+    branches: ["snapshot-request/**"]
 
 concurrency:
   group: weekly-snapshot
@@ -32,6 +37,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: master # a request branch carries no snapshots: always read and write master
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
@@ -64,5 +71,8 @@ jobs:
           git add "$(node scripts/lib/packs.js dir price-drops)/weekly/snapshots"
           if git diff --cached --quiet; then echo "nothing new."; exit 0; fi
           git commit -m "chore(social): harvest snapshot [skip ci]"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push
+          git pull --rebase origin master
+          git push origin HEAD:master
+      - name: Remove the request branch
+        if: ${{ always() && github.event_name == 'push' }}
+        run: git push origin --delete "${GITHUB_REF_NAME}" || true
