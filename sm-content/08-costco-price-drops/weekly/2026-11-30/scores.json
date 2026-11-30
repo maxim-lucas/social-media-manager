@@ -141,5 +141,12 @@
   "en-bc-grocery": 9.55,
   "en-regional-atlantic": 9.75,
   "fr-bc-grocery": "removed (8.96)"
+ },
+ "reels_round1": {
+  "grocery-en": 9.6,
+  "grocery-fr": 9.8,
+  "home-en": 9.7,
+  "home-fr": 9.85,
+  "note": "scored from stills; defects: home-en banner text clipped at right edge in stills, home-fr Roots glove photo mirrored, reel text inside IG header/caption zones (approved design, not changed)"
  }
 }
