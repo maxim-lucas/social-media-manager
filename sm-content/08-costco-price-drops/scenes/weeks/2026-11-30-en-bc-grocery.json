@@ -1,0 +1,530 @@
+{
+  "_note": "Grocery, English, for the provinces outside Quebec, built 2026-11-30 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "businessCentre": true,
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "1708945",
+        "2071716",
+        "1507036",
+        "1829725",
+        "2003250",
+        "2003251",
+        "1980628",
+        "181092",
+        "1480",
+        "2076164",
+        "2069787",
+        "2055800",
+        "1980955",
+        "975400",
+        "1751772",
+        "1056234",
+        "1481",
+        "350480"
+      ]
+    }
+  ],
+  "items": {
+    "1480": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pomegranates",
+          "fresh",
+          "6 ct"
+        ],
+        "fr": [
+          "Grenades",
+          "fraîches",
+          "6 unités"
+        ]
+      },
+      "regular": 26.99,
+      "off": 6,
+      "price": 20.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1481": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pomegranates",
+          "fresh",
+          "4 ct"
+        ],
+        "fr": [
+          "Grenades",
+          "fraîches",
+          "lot de 4"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "181092": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Hampton House",
+          "frozen breaded chicken strips",
+          "2 kg"
+        ],
+        "fr": [
+          "Hampton House",
+          "lanières de poulet panées surgelées",
+          "2 kg"
+        ]
+      },
+      "regular": 24.99,
+      "off": 8,
+      "price": 16.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "350480": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Gio",
+          "Italian style gourmet pack",
+          "500 g"
+        ],
+        "fr": [
+          "Gio",
+          "paquet gourmet à l'italienne",
+          "500 g"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "975400": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Salt Spring Coffee",
+          "West Coast organic whole bean coffee",
+          "908 g"
+        ],
+        "fr": [
+          "Salt Spring Coffee",
+          "café biologique en grains West Coast",
+          "908 g"
+        ]
+      },
+      "regular": 24.99,
+      "off": 5,
+      "price": 19.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1056234": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Freybe",
+          "natural pepperoni",
+          "2 × 450 g"
+        ],
+        "fr": [
+          "Freybe",
+          "pepperoni original",
+          "2 × 450 g"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1507036": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Belcolade",
+          "34% milk chocolate drops",
+          "5 kg"
+        ],
+        "fr": [
+          "Belcolade",
+          "pastilles de chocolat au lait 34 %",
+          "5 kg"
+        ]
+      },
+      "regular": 89.99,
+      "off": 20,
+      "price": 69.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1708945": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Belcolade",
+          "28% white chocolate drops",
+          "5 kg"
+        ],
+        "fr": [
+          "Belcolade",
+          "pastilles de chocolat blanc 28 %",
+          "5 kg"
+        ]
+      },
+      "regular": 109.99,
+      "off": 30,
+      "price": 79.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1751772": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Dot's Homestyle",
+          "original seasoned pretzel twists",
+          "992 g"
+        ],
+        "fr": [
+          "Dot's Homestyle",
+          "torsades de bretzels assaisonnés",
+          "992 g"
+        ]
+      },
+      "regular": 14.49,
+      "off": 4.5,
+      "price": 9.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1829725": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Belcolade",
+          "55% semisweet chocolate drops",
+          "5 kg"
+        ],
+        "fr": [
+          "Belcolade",
+          "pastilles de chocolat mi-amer 55 %",
+          "5 kg"
+        ]
+      },
+      "regular": 94.99,
+      "off": 20,
+      "price": 74.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1980628": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Prana",
+          "Kilimanjaro",
+          "24 × 45 g"
+        ],
+        "fr": [
+          "Prana",
+          "Kilimanjaro",
+          "24 × 45 g"
+        ]
+      },
+      "regular": 29.99,
+      "off": 10,
+      "price": 19.99,
+      "exp": "2026-12-03",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1980955": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Orangina",
+          "zero sugar sparkling citrus beverage",
+          "24 × 330 ml"
+        ],
+        "fr": [
+          "Orangina",
+          "boisson pétillante aux agrumes sans sucre",
+          "24 × 330 ml"
+        ]
+      },
+      "regular": 24.99,
+      "off": 5,
+      "price": 19.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2003250": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Good Protein",
+          "chocolate fudge all-in-one shake",
+          "2 kg"
+        ],
+        "fr": [
+          "Good Protein",
+          "boisson tout-en-un fudge au chocolat",
+          "2 kg"
+        ]
+      },
+      "regular": 79.99,
+      "off": 20,
+      "price": 59.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2003251": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Good Protein",
+          "vanilla all-in-one milkshake",
+          "2 kg"
+        ],
+        "fr": [
+          "Good Protein",
+          "boisson tout-en-un frappé à la vanille",
+          "2 kg"
+        ]
+      },
+      "regular": 79.99,
+      "off": 20,
+      "price": 59.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2055800": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Ghirardelli",
+          "peppermint bark collection",
+          "460 g"
+        ],
+        "fr": [
+          "Ghirardelli",
+          "écorce à la menthe poivrée",
+          "460 g"
+        ]
+      },
+      "regular": 21.99,
+      "off": 5,
+      "price": 16.99,
+      "exp": "2026-12-03",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2069787": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "C4",
+          "Jolly Rancher energy drink variety pack",
+          "18 × 473 ml"
+        ],
+        "fr": [
+          "C4",
+          "boisson énergisante Jolly Rancher, assortiment",
+          "18 × 473 ml"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2071716": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Levitt's",
+          "smoked meat",
+          "150 g"
+        ],
+        "fr": [
+          "Levitt's",
+          "viande fumée",
+          "150 g"
+        ]
+      },
+      "regular": 129.99,
+      "off": 30,
+      "price": 99.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2076164": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "BUILT",
+          "brownie & peanut butter cup protein bars",
+          "14 × 40 g"
+        ],
+        "fr": [
+          "BUILT",
+          "barres protéinées brownie et beurre d'arachide",
+          "14 × 40 g"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

@@ -1,0 +1,615 @@
+{
+  "_note": "Home & more, French, for Quebec, built 2026-11-30 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Home & more",
+        "fr": "Maison et plus"
+      },
+      "items": [
+        "1995736",
+        "2056168",
+        "1785139",
+        "2072440",
+        "2046917",
+        "1929705",
+        "2057128",
+        "1851655",
+        "1901557",
+        "1929102",
+        "2044956",
+        "2008496",
+        "2032790",
+        "2008498",
+        "3400880",
+        "5147077",
+        "2296763",
+        "1479186"
+      ]
+    }
+  ],
+  "items": {
+    "1479186": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Deluxe",
+          "scraper mat",
+          "24 × 39 in"
+        ],
+        "fr": [
+          "Deluxe",
+          "paillasson grattoir",
+          "24 × 39 po"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1785139": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "CAT Workforce",
+          "remote control crane playset",
+          "1 each"
+        ],
+        "fr": [
+          "CAT Workforce",
+          "grue télécommandée, ensemble de jeu",
+          "1 chacun"
+        ]
+      },
+      "regular": 69.99,
+      "off": 25,
+      "price": 44.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1851655": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Gem",
+          "garland",
+          "9 ft"
+        ],
+        "fr": [
+          "Guirlande",
+          "lumineuse de bijoux",
+          "2,74 m (9 pi)"
+        ]
+      },
+      "regular": 44.99,
+      "off": 10,
+      "price": 34.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1901557": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Berkshire Home Company",
+          "luxe faux fur throw",
+          "1 each"
+        ],
+        "fr": [
+          "Berkshire Home Company",
+          "jeté de luxe en similifourrure",
+          "1 chacun"
+        ]
+      },
+      "regular": 44.99,
+      "off": 10,
+      "price": 34.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1929102": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pre-lit",
+          "holiday wreath",
+          "1 each"
+        ],
+        "fr": [
+          "Couronne de Noël",
+          "préservée avec lumières DEL",
+          "1 chacune"
+        ]
+      },
+      "regular": 49.99,
+      "off": 10,
+      "price": 39.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1929705": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Lighted",
+          "Norfolk wreath",
+          "30 in"
+        ],
+        "fr": [
+          "Couronne des fêtes",
+          "pré-éclairée",
+          "30 po"
+        ]
+      },
+      "regular": 59.99,
+      "off": 15,
+      "price": 44.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1995736": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Martha Stewart",
+          "memory foam mattress topper",
+          "Queen"
+        ],
+        "fr": [
+          "Martha Stewart",
+          "surmatelas en mousse viscoélastique",
+          "grand lit"
+        ]
+      },
+      "regular": 179.99,
+      "off": 35,
+      "price": 144.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2008496": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Aromase",
+          "5α Juniper purifying pre-shampoo",
+          "3 × 260 ml"
+        ],
+        "fr": [
+          "Aromase",
+          "pré-shampooing purifiant 5α Juniper",
+          "3 × 260 ml"
+        ]
+      },
+      "regular": 39.99,
+      "off": 10,
+      "price": 29.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NL",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2008498": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Aromase",
+          "oily scalp shampoo",
+          "1 L"
+        ],
+        "fr": [
+          "Aromase",
+          "shampooing cuir chevelu gras",
+          "1 L"
+        ]
+      },
+      "regular": 28.99,
+      "off": 6,
+      "price": 22.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2032790": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nautica",
+          "robe",
+          "S/M"
+        ],
+        "fr": [
+          "Nautica",
+          "robe de chambre",
+          "P/M"
+        ]
+      },
+      "regular": 29.99,
+      "off": 10,
+      "price": 19.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2044956": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Big Head",
+          "snowman figurines",
+          "3-piece set"
+        ],
+        "fr": [
+          "Big Head",
+          "bonhommes de neige",
+          "ensemble de 3"
+        ]
+      },
+      "regular": 29.99,
+      "off": 10,
+      "price": 19.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2046917": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Palladium Golf",
+          "TargetPro chipping board with mat",
+          "12 foam balls"
+        ],
+        "fr": [
+          "Palladium Golf",
+          "planche d'approche TargetPro avec tapis",
+          "12 balles"
+        ]
+      },
+      "regular": 69.99,
+      "off": 20,
+      "price": 49.99,
+      "exp": "2026-12-20",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2056168": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Duux Edge",
+          "1500 W convector heater",
+          "gray"
+        ],
+        "fr": [
+          "Duux Edge",
+          "radiateur à convection 1500 W",
+          "gris"
+        ]
+      },
+      "regular": 149.99,
+      "off": 30,
+      "price": 119.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2057128": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Midea",
+          "smart warm & cool mist humidifier",
+          "1.6 gal"
+        ],
+        "fr": [
+          "Midea",
+          "humidificateur intelligent à brume chaude et froide",
+          "1,6 gal"
+        ]
+      },
+      "regular": 69.99,
+      "off": 15,
+      "price": 54.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2072440": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Chirp",
+          "relief wheel roller set",
+          "1 each"
+        ],
+        "fr": [
+          "Chirp",
+          "ensemble de rouleaux Relief Wheel",
+          "1 chacun"
+        ]
+      },
+      "regular": 99.99,
+      "off": 20,
+      "price": 79.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2296763": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Salonpas",
+          "pain relieving patches",
+          "140 ct"
+        ],
+        "fr": [
+          "Salonpas",
+          "timbres pour soulager la douleur",
+          "140 timbres"
+        ]
+      },
+      "regular": 21.99,
+      "off": 5,
+      "price": 16.99,
+      "exp": "2026-12-20",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3400880": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Made in Portugal",
+          "holiday kitchen towels",
+          "6 ct"
+        ],
+        "fr": [
+          "Fabriqué au Portugal",
+          "serviettes de cuisine de Noël",
+          "paquet de 6"
+        ]
+      },
+      "regular": 19.99,
+      "off": 5,
+      "price": 14.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5147077": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Advil",
+          "cold & sinus non-drowsy caplets",
+          "92 ct"
+        ],
+        "fr": [
+          "Advil",
+          "rhume et sinus sans somnolence, caplets",
+          "92 caplets"
+        ]
+      },
+      "regular": 24.99,
+      "off": 5,
+      "price": 19.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}
