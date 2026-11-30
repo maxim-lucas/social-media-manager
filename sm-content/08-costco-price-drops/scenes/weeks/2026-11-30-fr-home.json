@@ -14,56 +14,108 @@
         "fr": "Maison et plus"
       },
       "items": [
-        "1995736",
         "2056168",
         "1785139",
-        "2072440",
         "2046917",
         "1929705",
         "2057128",
-        "1851655",
-        "1901557",
-        "1929102",
-        "2044956",
         "2008496",
-        "2032790",
         "2008498",
-        "3400880",
         "5147077",
         "2296763",
-        "1479186"
+        "2029217",
+        "2035545",
+        "2990862",
+        "1376911",
+        "1376912",
+        "2043348",
+        "937319"
       ]
     }
   ],
   "items": {
-    "1479186": {
+    "937319": {
       "sameday": null,
       "tag": {
         "en": [
-          "Deluxe",
-          "scraper mat",
-          "24 × 39 in"
+          "Lysol",
+          "advanced toilet bowl cleaner",
+          "946 ml"
         ],
         "fr": [
-          "Deluxe",
-          "paillasson grattoir",
-          "24 × 39 po"
+          "Lysol",
+          "nettoyant pour cuvette Advanced",
+          "946 ml"
         ]
       },
-      "regular": 16.99,
-      "off": 4,
-      "price": 12.99,
+      "regular": 13.99,
+      "off": 3,
+      "price": 10.99,
       "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1376911": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pantene",
+          "5-in-1 advanced care shampoo",
+          "1.13 L"
+        ],
+        "fr": [
+          "Pantene",
+          "shampooing 5 en 1",
+          "1,13 L"
+        ]
+      },
+      "regular": 13.99,
+      "off": 4,
+      "price": 9.99,
+      "exp": "2026-12-13",
       "seen": "2026-11-30",
       "provinces": [
         "AB",
         "BC",
-        "MB",
         "NB",
         "NL",
         "NS",
-        "ON",
-        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1376912": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pantene",
+          "5-in-1 advanced care conditioner",
+          "1.13 L"
+        ],
+        "fr": [
+          "Pantene",
+          "revitalisant 5 en 1",
+          "1,13 L"
+        ]
+      },
+      "regular": 13.99,
+      "off": 4,
+      "price": 9.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "NB",
+        "NL",
+        "NS",
         "SK"
       ],
       "bizOnly": [],
@@ -102,104 +154,6 @@
       "bizOnly": [],
       "exceptions": {}
     },
-    "1851655": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Gem",
-          "garland",
-          "9 ft"
-        ],
-        "fr": [
-          "Guirlande",
-          "lumineuse de bijoux",
-          "2,74 m (9 pi)"
-        ]
-      },
-      "regular": 44.99,
-      "off": 10,
-      "price": 34.99,
-      "exp": "2026-12-06",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "MB",
-        "NB",
-        "NL",
-        "NS",
-        "ON",
-        "QC",
-        "SK"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "1901557": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Berkshire Home Company",
-          "luxe faux fur throw",
-          "1 each"
-        ],
-        "fr": [
-          "Berkshire Home Company",
-          "jeté de luxe en similifourrure",
-          "1 chacun"
-        ]
-      },
-      "regular": 44.99,
-      "off": 10,
-      "price": 34.99,
-      "exp": "2026-12-06",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "NB",
-        "NL",
-        "NS",
-        "ON",
-        "QC",
-        "SK"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "1929102": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Pre-lit",
-          "holiday wreath",
-          "1 each"
-        ],
-        "fr": [
-          "Couronne de Noël",
-          "préservée avec lumières DEL",
-          "1 chacune"
-        ]
-      },
-      "regular": 49.99,
-      "off": 10,
-      "price": 39.99,
-      "exp": "2026-12-06",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "NB",
-        "NL",
-        "NS",
-        "ON",
-        "QC",
-        "SK"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
     "1929705": {
       "sameday": null,
       "tag": {
@@ -222,38 +176,6 @@
       "provinces": [
         "BC",
         "ON"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "1995736": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Martha Stewart",
-          "memory foam mattress topper",
-          "Queen"
-        ],
-        "fr": [
-          "Martha Stewart",
-          "surmatelas en mousse viscoélastique",
-          "grand lit"
-        ]
-      },
-      "regular": 179.99,
-      "off": 35,
-      "price": 144.99,
-      "exp": "2026-12-06",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "NB",
-        "NS",
-        "ON",
-        "QC",
-        "SK"
       ],
       "bizOnly": [],
       "exceptions": {}
@@ -319,24 +241,24 @@
       "bizOnly": [],
       "exceptions": {}
     },
-    "2032790": {
+    "2029217": {
       "sameday": null,
       "tag": {
         "en": [
-          "Nautica",
-          "robe",
-          "S/M"
+          "Roots",
+          "men's gloves",
+          "1 pair"
         ],
         "fr": [
-          "Nautica",
-          "robe de chambre",
-          "P/M"
+          "Roots",
+          "gants pour hommes",
+          "1 paire"
         ]
       },
-      "regular": 29.99,
-      "off": 10,
-      "price": 19.99,
-      "exp": "2026-12-13",
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2026-12-06",
       "seen": "2026-11-30",
       "provinces": [
         "AB",
@@ -352,32 +274,61 @@
       "bizOnly": [],
       "exceptions": {}
     },
-    "2044956": {
+    "2035545": {
       "sameday": null,
       "tag": {
         "en": [
-          "Big Head",
-          "snowman figurines",
-          "3-piece set"
+          "Vicks",
+          "VapoInhaler",
+          "4 ct"
         ],
         "fr": [
-          "Big Head",
-          "bonhommes de neige",
-          "ensemble de 3"
+          "Vicks",
+          "VapoInhaler",
+          "paquet de 4"
         ]
       },
-      "regular": 29.99,
-      "off": 10,
-      "price": 19.99,
+      "regular": 15.99,
+      "off": 4,
+      "price": 11.99,
       "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2043348": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "hydraSense",
+          "eucalyptus nasal spray",
+          "100 ml"
+        ],
+        "fr": [
+          "hydraSense",
+          "vaporisateur nasal à l'eucalyptus",
+          "100 ml"
+        ]
+      },
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2026-12-13",
       "seen": "2026-11-30",
       "provinces": [
         "AB",
         "BC",
         "MB",
         "NB",
-        "NL",
-        "NS",
         "ON",
         "QC",
         "SK"
@@ -479,39 +430,6 @@
       "bizOnly": [],
       "exceptions": {}
     },
-    "2072440": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Chirp",
-          "relief wheel roller set",
-          "1 each"
-        ],
-        "fr": [
-          "Chirp",
-          "ensemble de rouleaux Relief Wheel",
-          "1 chacun"
-        ]
-      },
-      "regular": 99.99,
-      "off": 20,
-      "price": 79.99,
-      "exp": "2026-12-06",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "NB",
-        "NL",
-        "NS",
-        "ON",
-        "QC",
-        "SK"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
     "2296763": {
       "sameday": null,
       "tag": {
@@ -541,35 +459,30 @@
       "bizOnly": [],
       "exceptions": {}
     },
-    "3400880": {
+    "2990862": {
       "sameday": null,
       "tag": {
         "en": [
-          "Made in Portugal",
-          "holiday kitchen towels",
-          "6 ct"
+          "think!dog",
+          "holiday llamas dog toy",
+          "3 ct"
         ],
         "fr": [
-          "Fabriqué au Portugal",
-          "serviettes de cuisine de Noël",
-          "paquet de 6"
+          "think!dog",
+          "jouet pour chien lamas des Fêtes",
+          "3 pièces"
         ]
       },
-      "regular": 19.99,
-      "off": 5,
-      "price": 14.99,
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
       "exp": "2026-12-06",
       "seen": "2026-11-30",
       "provinces": [
-        "AB",
-        "BC",
-        "MB",
         "NB",
         "NL",
         "NS",
-        "ON",
-        "QC",
-        "SK"
+        "ON"
       ],
       "bizOnly": [],
       "exceptions": {}

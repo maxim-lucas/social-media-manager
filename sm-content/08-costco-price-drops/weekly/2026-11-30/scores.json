@@ -1,0 +1,9 @@
+{"round1":{
+"en-grocery":{"hook":1,"clarity":1,"photos":0.75,"legibility":1,"language":1,"compliance":1,"cta":1,"total":9.6,"rejects":["2042119","31062"]},
+"fr-grocery":{"hook":1,"clarity":1,"photos":0.8,"legibility":1,"language":1,"compliance":1,"cta":1,"total":9.7,"rejects":["2042119","31062"]},
+"en-home":{"hook":1,"clarity":1,"photos":0.2,"legibility":0.9,"language":1,"compliance":1,"cta":1,"total":8.6,"rejects":["1995736","2072440","1851655","1901557","1929102","2044956","2032790","3400880","1479186"]},
+"fr-home":{"hook":0.9,"clarity":1,"photos":0.3,"legibility":0.9,"language":1,"compliance":1,"cta":1,"total":8.4,"rejects":["1995736","2072440","1851655","1901557","1929102","2044956","3400880","1479186"]},
+"en-bc-grocery":{"hook":1,"clarity":1,"photos":0.9,"legibility":1,"language":0.95,"compliance":1,"cta":1,"total":9.7,"rejects":["1708945"]},
+"fr-bc-grocery":{"hook":1,"clarity":1,"photos":0.85,"legibility":1,"language":1,"compliance":1,"cta":1,"total":9.8,"rejects":["2071716"]},
+"en-regional-atlantic":{"hook":1,"clarity":1,"photos":0.85,"legibility":1,"language":1,"compliance":1,"cta":1,"total":9.8,"rejects":["1218213"]}
+}}

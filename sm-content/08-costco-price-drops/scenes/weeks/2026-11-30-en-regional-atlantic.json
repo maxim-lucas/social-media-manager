@@ -23,7 +23,6 @@
         "374190",
         "2096789",
         "83481",
-        "1218213",
         "1316819",
         "13905",
         "349812",
@@ -212,33 +211,6 @@
       "seen": "2026-11-30",
       "provinces": [
         "NL"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "1218213": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Dempster's",
-          "10-in. white tortillas",
-          "1.1 kg"
-        ],
-        "fr": [
-          "Dempster's",
-          "tortillas originales 10 po",
-          "1,1 kg"
-        ]
-      },
-      "regular": 5.99,
-      "off": 2,
-      "price": 3.99,
-      "exp": "2026-12-06",
-      "seen": "2026-11-30",
-      "provinces": [
-        "NB",
-        "NL",
-        "NS"
       ],
       "bizOnly": [],
       "exceptions": {}

@@ -15,8 +15,6 @@
         "fr": "Épicerie"
       },
       "items": [
-        "1708945",
-        "2071716",
         "1507036",
         "1829725",
         "2003250",
@@ -32,7 +30,9 @@
         "1751772",
         "1056234",
         "1481",
-        "350480"
+        "350480",
+        "1407434",
+        "1877612"
       ]
     }
   ],
@@ -194,6 +194,35 @@
       "bizOnly": [],
       "exceptions": {}
     },
+    "1407434": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nongshim",
+          "tonkotsu ramen",
+          "101 g"
+        ],
+        "fr": [
+          "Nongshim",
+          "ramen tonkotsu",
+          "101 g"
+        ]
+      },
+      "regular": 15.99,
+      "off": 4,
+      "price": 11.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
     "1507036": {
       "sameday": null,
       "tag": {
@@ -211,35 +240,6 @@
       "regular": 89.99,
       "off": 20,
       "price": 69.99,
-      "exp": "2026-12-06",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "ON",
-        "QC"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "1708945": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Belcolade",
-          "28% white chocolate drops",
-          "5 kg"
-        ],
-        "fr": [
-          "Belcolade",
-          "pastilles de chocolat blanc 28 %",
-          "5 kg"
-        ]
-      },
-      "regular": 109.99,
-      "off": 30,
-      "price": 79.99,
       "exp": "2026-12-06",
       "seen": "2026-11-30",
       "provinces": [
@@ -300,6 +300,31 @@
         "AB",
         "BC",
         "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1877612": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Oikos Pro",
+          "drinkable yogurt",
+          "8 × 300 ml"
+        ],
+        "fr": [
+          "Oikos Pro",
+          "yogourt grec à boire",
+          "8 × 300 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB"
       ],
       "bizOnly": [],
       "exceptions": {}
@@ -461,32 +486,6 @@
       "off": 6,
       "price": 23.99,
       "exp": "2026-12-13",
-      "seen": "2026-11-30",
-      "provinces": [
-        "ON",
-        "QC"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "2071716": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Levitt's",
-          "smoked meat",
-          "150 g"
-        ],
-        "fr": [
-          "Levitt's",
-          "viande fumée",
-          "150 g"
-        ]
-      },
-      "regular": 129.99,
-      "off": 30,
-      "price": 99.99,
-      "exp": "2026-12-06",
       "seen": "2026-11-30",
       "provinces": [
         "ON",

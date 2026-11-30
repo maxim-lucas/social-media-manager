@@ -16,7 +16,6 @@
       "items": [
         "2003250",
         "2003251",
-        "2042119",
         "2055800",
         "3053121",
         "1018790",
@@ -31,7 +30,8 @@
         "208462",
         "2460840",
         "1461030",
-        "31062"
+        "301883",
+        "1657589"
       ]
     }
   ],
@@ -65,39 +65,6 @@
       "bizOnly": [],
       "exceptions": {}
     },
-    "31062": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Kirkland Signature",
-          "Nanaimo bars",
-          "1.275 kg"
-        ],
-        "fr": [
-          "Kirkland Signature",
-          "barres Nanaimo",
-          "1,275 kg"
-        ]
-      },
-      "regular": 14.99,
-      "off": 3,
-      "price": 11.99,
-      "exp": "2026-12-03",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "NB",
-        "NL",
-        "NS",
-        "ON",
-        "QC",
-        "SK"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
     "208462": {
       "sameday": null,
       "tag": {
@@ -120,6 +87,35 @@
       "provinces": [
         "NB",
         "NS",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "301883": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cuisine Adventures",
+          "French onion soup",
+          "1.7 kg"
+        ],
+        "fr": [
+          "Cuisine Adventures",
+          "soupe à l'oignon française",
+          "1,7 kg"
+        ]
+      },
+      "regular": 13.99,
+      "off": 3,
+      "price": 10.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
         "QC"
       ],
       "bizOnly": [],
@@ -268,6 +264,37 @@
       "bizOnly": [],
       "exceptions": {}
     },
+    "1657589": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "SToK",
+          "cold brew coffee, black, unsweetened",
+          "2 × 1.42 L"
+        ],
+        "fr": [
+          "SToK",
+          "café infusé à froid, noir, non sucré",
+          "2 × 1,42 L"
+        ]
+      },
+      "regular": 12.99,
+      "off": 3,
+      "price": 9.99,
+      "exp": "2026-12-20",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
     "1877612": {
       "sameday": null,
       "tag": {
@@ -351,39 +378,6 @@
         "NB",
         "NL",
         "NS",
-        "SK"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "2042119": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "Standing moose",
-          "Christmas decoration",
-          "34 in"
-        ],
-        "fr": [
-          "Orignal debout",
-          "décoration de Noël",
-          "34 po"
-        ]
-      },
-      "regular": 44.99,
-      "off": 10,
-      "price": 34.99,
-      "exp": "2026-12-06",
-      "seen": "2026-11-30",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "NB",
-        "NL",
-        "NS",
-        "ON",
-        "QC",
         "SK"
       ],
       "bizOnly": [],
