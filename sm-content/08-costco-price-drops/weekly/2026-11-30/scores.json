@@ -1,9 +1,145 @@
-{"round1":{
-"en-grocery":{"hook":1,"clarity":1,"photos":0.75,"legibility":1,"language":1,"compliance":1,"cta":1,"total":9.6,"rejects":["2042119","31062"]},
-"fr-grocery":{"hook":1,"clarity":1,"photos":0.8,"legibility":1,"language":1,"compliance":1,"cta":1,"total":9.7,"rejects":["2042119","31062"]},
-"en-home":{"hook":1,"clarity":1,"photos":0.2,"legibility":0.9,"language":1,"compliance":1,"cta":1,"total":8.6,"rejects":["1995736","2072440","1851655","1901557","1929102","2044956","2032790","3400880","1479186"]},
-"fr-home":{"hook":0.9,"clarity":1,"photos":0.3,"legibility":0.9,"language":1,"compliance":1,"cta":1,"total":8.4,"rejects":["1995736","2072440","1851655","1901557","1929102","2044956","3400880","1479186"]},
-"en-bc-grocery":{"hook":1,"clarity":1,"photos":0.9,"legibility":1,"language":0.95,"compliance":1,"cta":1,"total":9.7,"rejects":["1708945"]},
-"fr-bc-grocery":{"hook":1,"clarity":1,"photos":0.85,"legibility":1,"language":1,"compliance":1,"cta":1,"total":9.8,"rejects":["2071716"]},
-"en-regional-atlantic":{"hook":1,"clarity":1,"photos":0.85,"legibility":1,"language":1,"compliance":1,"cta":1,"total":9.8,"rejects":["1218213"]}
-}}
+{
+ "round1": {
+  "en-grocery": {
+   "hook": 1,
+   "clarity": 1,
+   "photos": 0.75,
+   "legibility": 1,
+   "language": 1,
+   "compliance": 1,
+   "cta": 1,
+   "total": 9.6,
+   "rejects": [
+    "2042119",
+    "31062"
+   ]
+  },
+  "fr-grocery": {
+   "hook": 1,
+   "clarity": 1,
+   "photos": 0.8,
+   "legibility": 1,
+   "language": 1,
+   "compliance": 1,
+   "cta": 1,
+   "total": 9.7,
+   "rejects": [
+    "2042119",
+    "31062"
+   ]
+  },
+  "en-home": {
+   "hook": 1,
+   "clarity": 1,
+   "photos": 0.2,
+   "legibility": 0.9,
+   "language": 1,
+   "compliance": 1,
+   "cta": 1,
+   "total": 8.6,
+   "rejects": [
+    "1995736",
+    "2072440",
+    "1851655",
+    "1901557",
+    "1929102",
+    "2044956",
+    "2032790",
+    "3400880",
+    "1479186"
+   ]
+  },
+  "fr-home": {
+   "hook": 0.9,
+   "clarity": 1,
+   "photos": 0.3,
+   "legibility": 0.9,
+   "language": 1,
+   "compliance": 1,
+   "cta": 1,
+   "total": 8.4,
+   "rejects": [
+    "1995736",
+    "2072440",
+    "1851655",
+    "1901557",
+    "1929102",
+    "2044956",
+    "3400880",
+    "1479186"
+   ]
+  },
+  "en-bc-grocery": {
+   "hook": 1,
+   "clarity": 1,
+   "photos": 0.9,
+   "legibility": 1,
+   "language": 0.95,
+   "compliance": 1,
+   "cta": 1,
+   "total": 9.7,
+   "rejects": [
+    "1708945"
+   ]
+  },
+  "fr-bc-grocery": {
+   "hook": 1,
+   "clarity": 1,
+   "photos": 0.85,
+   "legibility": 1,
+   "language": 1,
+   "compliance": 1,
+   "cta": 1,
+   "total": 9.8,
+   "rejects": [
+    "2071716"
+   ]
+  },
+  "en-regional-atlantic": {
+   "hook": 1,
+   "clarity": 1,
+   "photos": 0.85,
+   "legibility": 1,
+   "language": 1,
+   "compliance": 1,
+   "cta": 1,
+   "total": 9.8,
+   "rejects": [
+    "1218213"
+   ]
+  }
+ },
+ "round2": {
+  "en-grocery": 9.75,
+  "fr-grocery": 9.4,
+  "en-home": 9.4,
+  "fr-home": 9.35,
+  "en-bc-grocery": 9.55,
+  "fr-bc-grocery": 9.2,
+  "en-regional-atlantic": 9.75
+ },
+ "round3": {
+  "fr-grocery": {
+   "total": 9.5
+  },
+  "en-home": {
+   "total": 9.3
+  },
+  "fr-home": {
+   "total": 9.2
+  },
+  "fr-bc-grocery": {
+   "total": 8.96,
+   "note": "under 9.0 after round 3: removed from the week (hook .85, clarity .93, photos .85, legibility .85, language .85)"
+  }
+ },
+ "final": {
+  "en-grocery": 9.75,
+  "fr-grocery": 9.5,
+  "en-home": 9.3,
+  "fr-home": 9.2,
+  "en-bc-grocery": 9.55,
+  "en-regional-atlantic": 9.75,
+  "fr-bc-grocery": "removed (8.96)"
+ }
+}
