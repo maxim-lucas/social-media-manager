@@ -10,6 +10,12 @@ wins; when Monica gives a new rule, add it here in the same change.
 
 Deal posts are real Costco price drops with product photos. They matter more than how-to content.
 
+- **Look (Maxim, 2026-12-03): the template family in `sm-content/08-costco-price-drops/templates-v2/`** from the week of
+  2026-12-07. Four light templates (Fresh, Pop, Receipt, Sky), **never a dark one**; carousels of the same week never share
+  a template and the set rotates every week. Provinces: the tile map of Canada, not the chip strip. Download line:
+  "Free to download · price-drop tracker free to try" (FR "Téléchargement gratuit · suivi des baisses à essayer
+  gratuitement"); no plan, credits or free-week talk on drop carousels.
+
 - **The goal of every deal post is to attract the most clients and potential users.**
 - **Categorize deals by three things, in this order** (2026-10-29):
   1. **Saving range**, never the item's price: $400 to $1,100 off, $300 to $400 off, $150 to $300 off, under $150
