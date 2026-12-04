@@ -11,8 +11,9 @@ wins; when Monica gives a new rule, add it here in the same change.
 Deal posts are real Costco price drops with product photos. They matter more than how-to content.
 
 - **Look (Maxim, 2026-12-03): the template family in `sm-content/08-costco-price-drops/templates-v2/`** from the week of
-  2026-12-07. Four light templates (Fresh, Pop, Receipt, Sky), **never a dark one**; carousels of the same week never share
-  a template and the set rotates every week. Provinces: the tile map of Canada, not the chip strip. Download line:
+  2026-12-07. Four different light layouts (Spotlight, Ticket, Receipt, Big number), **never a dark one, never heavy on the
+  eye, brand colours only** (`00-brand/palette.js`: paper, ink, emerald, leaf red; no blue or purple); carousels of the same
+  week never share a layout and the set rotates every week. Provinces: the tile map of Canada, not the chip strip. Download line:
   "Free to download · price-drop tracker free to try" (FR "Téléchargement gratuit · suivi des baisses à essayer
   gratuitement"); no plan, credits or free-week talk on drop carousels.
 

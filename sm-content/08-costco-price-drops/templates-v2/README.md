@@ -10,27 +10,32 @@ red/blue look of `../STYLE.md`. Everything else in `../STYLE.md` and `../../../R
 
 - A new weekly-drops design at the level of the new feature posts, **not the same template every time**: several
   templates, each with its own colours and style, so a week or a category gets its own look.
-- **Never dark.** All four templates are light.
+- **Never dark, never heavy on the eye**, and **brand colours only** (19:19). All four layouts are light.
 - An out-of-the-box replacement for the province chips.
 - Copy: the app is **free to download**, some tools are free to use, the **price-drop tracker is free to try**.
   No plan, credits or "free week" talk on the drop carousels.
 - Design only for now: the next weekly build follows it.
 
-## The four templates
+## The four layouts (different designs, one brand palette)
 
-| Id | Name | Look | Type | Province map |
-|---|---|---|---|---|
-| `fresh` | A Fresh | mint-white gradient, lime glow, dark green ink, lime sticker | Inter Tight + Plus Jakarta Sans | dark tiles, lime letters |
-| `pop` | B Pop | sunny yellow, black ink, product on a white disc with a hard black offset shadow, coral sticker | Inter Tight + Plus Jakarta Sans | outlined tiles with hard shadows |
-| `receipt` | C Receipt | warm receipt paper, product on a taped photo, red ink stamp, the price as receipt lines with dotted leaders | IBM Plex Mono | ink squares |
-| `sky` | D Sky | pale blue sky, frosted-glass product card, electric blue sticker | DM Serif Display + Plus Jakarta Sans | blue tiles |
+Maxim, 2026-12-03 19:19: follow the brand colours always, nothing heavy on the eye, and several template **designs**
+(not one design in four colours). Every layout uses only `sm-content/00-brand/palette.js`: thermal paper
+(`paperTop`/`paper`/`paperBottom`), ink, emerald (`emerald`/`emeraldDeep`), and the leaf red (`leaf`, receipt layout
+only), plus a light mint tint of emerald for soft panels. No blue, purple, pink or dark fields. Light backgrounds only.
+
+| Id | Layout | What makes it different |
+|---|---|---|
+| `spotlight` | 1 Spotlight | warm paper field, the product floating in soft light, a round emerald sticker, a mint claim bar |
+| `ticket` | 2 Ticket | white product stage on top, mint band below, the price as a perforated coupon ticket, serif headings |
+| `receipt` | 3 Receipt | the product and prices printed on a torn thermal receipt, mono type, a leaf-red ink stamp |
+| `bignumber` | 4 Big number | typography first: the saving huge in emerald, the product smaller on a round stage, hairline rules |
 
 Fonts are in `fonts/` (all SIL Open Font License, from google/fonts), loaded by the renderer, so a cloud run looks
 the same as a local one.
 
 **Rotation** (`templateFor()` in `render-v2.js`): carousel *i* of ISO week *w* gets
-`["fresh", "pop", "receipt", "sky"][(w + i) % 4]`. Two carousels of one week never share a look, and the same
-category moves to the next look the week after. `--template=<id>` forces one.
+`["spotlight", "ticket", "receipt", "bignumber"][(w + i) % 4]`. Two carousels of one week never share a layout, and
+the same category moves to the next layout the week after. `--template=<id>` forces one.
 
 ## Slides
 
@@ -40,8 +45,8 @@ category moves to the next look the week after. `--template=<id>` forces one.
    a "biggest drop" line or a province summary.
 2. **One item per slide**, biggest saving first (the order of the week file): category · n/N pill, "Costco · Ends <date>",
    the packshot (white removed with `mix-blend-mode: multiply`, so no cut-out step), the price-drop sticker
-   (shape per template), brand / name / size · item #, regular price struck through and the price at the register
-   (`receipt`: three receipt lines), the **province map**, "Paid $X in the last 30 days? Claim $Y back", the download
+   (shape per layout), brand / name / size · item #, regular price struck through and the price at the register
+   (`receipt`: three receipt lines; `ticket`: a coupon), the **province map**, "Paid $X in the last 30 days? Claim $Y back", the download
    row (mark, pitch, "Free to download · price-drop tracker free to try", Apple's and Google's unaltered badges),
    the fine print (where and when seen, retailer's terms, not affiliated).
 3. **End card:** "Don't miss the next one", "New drops every week.", Follow @priceback.ca,
@@ -74,6 +79,6 @@ render the reels' item frames from the same template. Until then, run it by hand
 
 ## Previews
 
-`previews/` holds the four templates rendered on the **Nov 23 week** (real numbers from `scenes/weeks/2026-11-23-*.json`;
+`previews/` holds the four layouts rendered on the **Nov 23 week** (real numbers from `scenes/weeks/2026-11-23-*.json`;
 those savings have ended, so these are design references, never posts). The packshots in the previews were cut from
 that week's published slides, so they are smaller than the real cache photos.
