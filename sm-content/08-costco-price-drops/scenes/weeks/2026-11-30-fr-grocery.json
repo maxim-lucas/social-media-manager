@@ -1,0 +1,572 @@
+{
+  "_note": "Grocery, French, for Quebec, built 2026-11-30 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "2003250",
+        "2003251",
+        "2055800",
+        "3053121",
+        "1018790",
+        "1252766",
+        "1481",
+        "2260829",
+        "2430233",
+        "1407434",
+        "1877612",
+        "2952861",
+        "610855",
+        "208462",
+        "2460840",
+        "1461030",
+        "301883",
+        "1657589"
+      ]
+    }
+  ],
+  "items": {
+    "1481": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pomegranates",
+          "fresh",
+          "4 ct"
+        ],
+        "fr": [
+          "Grenades",
+          "fraîches",
+          "lot de 4"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "208462": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "TAZO",
+          "chai tea latte",
+          "3 × 946 ml"
+        ],
+        "fr": [
+          "TAZO",
+          "latte au thé chai",
+          "3 × 946 ml"
+        ]
+      },
+      "regular": 15.99,
+      "off": 3.5,
+      "price": 12.49,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NS",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "301883": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cuisine Adventures",
+          "French onion soup",
+          "1.7 kg"
+        ],
+        "fr": [
+          "Cuisine Adventures",
+          "soupe à l'oignon française",
+          "1,7 kg"
+        ]
+      },
+      "regular": 13.99,
+      "off": 3,
+      "price": 10.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "610855": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kirkland Signature",
+          "triple cream brie cheese",
+          "600 g"
+        ],
+        "fr": [
+          "Kirkland Signature",
+          "fromage brie triple crème",
+          "600 g"
+        ]
+      },
+      "regular": 13.49,
+      "off": 3.5,
+      "price": 9.99,
+      "exp": "2026-12-02",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1018790": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Brazi Bites",
+          "Brazilian cheese bread",
+          "36 oz"
+        ],
+        "fr": [
+          "Brazi Bites",
+          "pain au fromage brésilien",
+          "1,02 kg"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1252766": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Sato Asian Fare",
+          "shrimp and vegetable tempura nests",
+          "1.13 kg"
+        ],
+        "fr": [
+          "Sato Asian Fare",
+          "nids tempura de crevettes et légumes",
+          "1,13 kg"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1407434": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nongshim",
+          "tonkotsu ramen",
+          "101 g"
+        ],
+        "fr": [
+          "Nongshim",
+          "ramen tonkotsu",
+          "101 g"
+        ]
+      },
+      "regular": 15.99,
+      "off": 4,
+      "price": 11.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1461030": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cotton Candy",
+          "grapes",
+          "2 lb"
+        ],
+        "fr": [
+          "Cotton Candy",
+          "raisins",
+          "907 g"
+        ]
+      },
+      "regular": 11.99,
+      "off": 3,
+      "price": 8.99,
+      "exp": "2026-12-03",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1657589": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "SToK",
+          "cold brew coffee, black, unsweetened",
+          "2 × 1.42 L"
+        ],
+        "fr": [
+          "SToK",
+          "café infusé à froid, noir, non sucré",
+          "2 × 1,42 L"
+        ]
+      },
+      "regular": 12.99,
+      "off": 3,
+      "price": 9.99,
+      "exp": "2026-12-20",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1877612": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Oikos Pro",
+          "drinkable yogurt",
+          "8 × 300 ml"
+        ],
+        "fr": [
+          "Oikos Pro",
+          "yogourt grec à boire",
+          "8 × 300 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2003250": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Good Protein",
+          "chocolate fudge all-in-one shake",
+          "2 kg"
+        ],
+        "fr": [
+          "Good Protein",
+          "boisson tout-en-un fudge au chocolat",
+          "2 kg"
+        ]
+      },
+      "regular": 79.99,
+      "off": 20,
+      "price": 59.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC",
+        "NB",
+        "NL",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2003251": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Good Protein",
+          "vanilla all-in-one milkshake",
+          "2 kg"
+        ],
+        "fr": [
+          "Good Protein",
+          "boisson tout-en-un frappé à la vanille",
+          "2 kg"
+        ]
+      },
+      "regular": 79.99,
+      "off": 20,
+      "price": 59.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2055800": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Ghirardelli",
+          "peppermint bark collection",
+          "460 g"
+        ],
+        "fr": [
+          "Ghirardelli",
+          "écorce à la menthe poivrée",
+          "460 g"
+        ]
+      },
+      "regular": 21.99,
+      "off": 5,
+      "price": 16.99,
+      "exp": "2026-12-03",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2260829": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Stromboli",
+          "triple meat pizza",
+          "5 × 390 g"
+        ],
+        "fr": [
+          "Stromboli",
+          "pizza triple viande",
+          "5 × 390 g"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2430233": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Organic",
+          "sliced strawberries",
+          "2 kg"
+        ],
+        "fr": [
+          "Fraises tranchées",
+          "biologiques",
+          "2 kg"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2460840": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Liberté",
+          "Méditerranée yogurt",
+          "24 × 100 g"
+        ],
+        "fr": [
+          "Liberté",
+          "yogourt Méditerranée",
+          "24 × 100 g"
+        ]
+      },
+      "regular": 17.49,
+      "off": 3.5,
+      "price": 13.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2952861": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Reese's",
+          "peanut butter holiday shapes assortment",
+          "1 kg"
+        ],
+        "fr": [
+          "Reese's",
+          "formes des Fêtes au beurre d'arachide",
+          "1 kg"
+        ]
+      },
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3053121": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cuisine Adventures",
+          "mini quiche duo",
+          "1.28 kg"
+        ],
+        "fr": [
+          "Cuisine Adventures",
+          "duo de mini-quiches",
+          "1,28 kg"
+        ]
+      },
+      "regular": 19.99,
+      "off": 5,
+      "price": 14.99,
+      "exp": "2026-12-03",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}

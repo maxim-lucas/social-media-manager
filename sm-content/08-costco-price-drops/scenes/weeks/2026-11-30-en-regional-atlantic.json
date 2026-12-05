@@ -1,0 +1,382 @@
+{
+  "_note": "Hidden in Atlantic Canada, English, for the provinces outside Quebec, built 2026-11-30 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Hidden in Atlantic Canada",
+        "fr": "Cachés dans les Maritimes"
+      },
+      "items": [
+        "2075015",
+        "2076164",
+        "2069787",
+        "1360978",
+        "234745",
+        "422679",
+        "374190",
+        "2096789",
+        "83481",
+        "1316819",
+        "13905",
+        "349812",
+        "358234"
+      ]
+    }
+  ],
+  "items": {
+    "13905": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kraft",
+          "crunchy peanut butter",
+          "2 kg"
+        ],
+        "fr": [
+          "Kraft",
+          "beurre d'arachide croquant",
+          "2 kg"
+        ]
+      },
+      "regular": 9.99,
+      "off": 2,
+      "price": 7.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NL"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "83481": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Jarlsberg",
+          "cheese",
+          "500 g"
+        ],
+        "fr": [
+          "Jarlsberg",
+          "fromage",
+          "500 g"
+        ]
+      },
+      "regular": 12.49,
+      "off": 2.5,
+      "price": 9.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "234745": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "WildRoots",
+          "coastal berry trail mix",
+          "737 g"
+        ],
+        "fr": [
+          "WildRoots",
+          "mélange montagnard aux baies côtières",
+          "737 g"
+        ]
+      },
+      "regular": 14.99,
+      "off": 3,
+      "price": 11.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "349812": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Stonemill Bakehouse",
+          "multigrain sourdough bread",
+          "3 × 550 g"
+        ],
+        "fr": [
+          "Stonemill Bakehouse",
+          "pain multicéréales au levain",
+          "3 × 550 g"
+        ]
+      },
+      "regular": 9.49,
+      "off": 2,
+      "price": 7.49,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "358234": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Fontaine Santé",
+          "traditional hummus",
+          "565 g"
+        ],
+        "fr": [
+          "Fontaine Santé",
+          "houmous traditionnel",
+          "565 g"
+        ]
+      },
+      "regular": 7.99,
+      "off": 2,
+      "price": 5.99,
+      "exp": "2026-12-09",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "374190": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Tostitos",
+          "medium salsa",
+          "2 × 1.21 L"
+        ],
+        "fr": [
+          "Tostitos",
+          "salsa moyenne",
+          "2 × 1,21 L"
+        ]
+      },
+      "regular": 12.49,
+      "off": 3,
+      "price": 9.49,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "422679": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Christie",
+          "social tea biscuits",
+          "1.4 kg"
+        ],
+        "fr": [
+          "Peek Freans",
+          "biscuits thé social",
+          "1,4 kg"
+        ]
+      },
+      "regular": 12.99,
+      "off": 3,
+      "price": 9.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NL"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1316819": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Crystal",
+          "margarine",
+          "1.7 kg"
+        ],
+        "fr": [
+          "Crystal",
+          "margarine",
+          "1,7 kg"
+        ]
+      },
+      "regular": 8.49,
+      "off": 2,
+      "price": 6.49,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1360978": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Au Pain Doré",
+          "demi baguettes",
+          "20 × 150 g"
+        ],
+        "fr": [
+          "Au Pain Doré",
+          "demi-baguettes",
+          "20 × 150 g"
+        ]
+      },
+      "regular": 13.49,
+      "off": 3.5,
+      "price": 9.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2069787": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "C4",
+          "Jolly Rancher energy drink variety pack",
+          "18 × 473 ml"
+        ],
+        "fr": [
+          "C4",
+          "boisson énergisante Jolly Rancher, assortiment",
+          "18 × 473 ml"
+        ]
+      },
+      "regular": 30.35,
+      "off": 6,
+      "price": 24.35,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2075015": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Jolie",
+          "filtered showerhead bundle with filters",
+          "brushed stainless"
+        ],
+        "fr": [
+          "Jolie",
+          "pomme de douche filtrante avec cartouches",
+          "acier inoxydable brossé"
+        ]
+      },
+      "regular": 199.99,
+      "off": 40,
+      "price": 159.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2076164": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "BUILT",
+          "brownie & peanut butter cup protein bars",
+          "14 × 40 g"
+        ],
+        "fr": [
+          "BUILT",
+          "barres protéinées brownie et beurre d'arachide",
+          "14 × 40 g"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2096789": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Chef Dumas",
+          "mini tart shells",
+          "1.4 kg"
+        ],
+        "fr": [
+          "Chef Dumas",
+          "mini-tartelettes",
+          "1,4 kg"
+        ]
+      },
+      "regular": 11.49,
+      "off": 2.5,
+      "price": 8.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NL"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

@@ -1,0 +1,569 @@
+{
+  "monday": "2026-11-30",
+  "timezone": "America/Toronto",
+  "slots": [
+    {
+      "id": "2026-11-30-carousel-grocery-en",
+      "date": "2026-11-30",
+      "time": "08:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "grocery",
+      "asap": true,
+      "earliest": "08:00",
+      "latest": "14:30",
+      "assets": [
+        "media/2026-11-30-carousel-grocery-en/01.jpg",
+        "media/2026-11-30-carousel-grocery-en/02.jpg",
+        "media/2026-11-30-carousel-grocery-en/03.jpg",
+        "media/2026-11-30-carousel-grocery-en/04.jpg",
+        "media/2026-11-30-carousel-grocery-en/05.jpg",
+        "media/2026-11-30-carousel-grocery-en/06.jpg",
+        "media/2026-11-30-carousel-grocery-en/07.jpg",
+        "media/2026-11-30-carousel-grocery-en/08.jpg",
+        "media/2026-11-30-carousel-grocery-en/09.jpg",
+        "media/2026-11-30-carousel-grocery-en/10.jpg",
+        "media/2026-11-30-carousel-grocery-en/11.jpg",
+        "media/2026-11-30-carousel-grocery-en/12.jpg",
+        "media/2026-11-30-carousel-grocery-en/13.jpg",
+        "media/2026-11-30-carousel-grocery-en/14.jpg",
+        "media/2026-11-30-carousel-grocery-en/15.jpg",
+        "media/2026-11-30-carousel-grocery-en/16.jpg",
+        "media/2026-11-30-carousel-grocery-en/17.jpg",
+        "media/2026-11-30-carousel-grocery-en/18.jpg",
+        "media/2026-11-30-carousel-grocery-en/19.jpg",
+        "media/2026-11-30-carousel-grocery-en/20.jpg"
+      ],
+      "caption": {
+        "instagram": "18 Costco grocery prices just dropped: up to $101.50 back if you bought them 🛒\n\nPaid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first one ends Dec 2.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "18 Costco grocery prices just dropped: up to $101.50 back if you bought them 🛒\n\nPaid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first one ends Dec 2.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-11-30-carousel-grocery-fr",
+      "date": "2026-11-30",
+      "time": "09:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "grocery",
+      "asap": true,
+      "earliest": "09:15",
+      "latest": "15:45",
+      "assets": [
+        "media/2026-11-30-carousel-grocery-fr/01.jpg",
+        "media/2026-11-30-carousel-grocery-fr/02.jpg",
+        "media/2026-11-30-carousel-grocery-fr/03.jpg",
+        "media/2026-11-30-carousel-grocery-fr/04.jpg",
+        "media/2026-11-30-carousel-grocery-fr/05.jpg",
+        "media/2026-11-30-carousel-grocery-fr/06.jpg",
+        "media/2026-11-30-carousel-grocery-fr/07.jpg",
+        "media/2026-11-30-carousel-grocery-fr/08.jpg",
+        "media/2026-11-30-carousel-grocery-fr/09.jpg",
+        "media/2026-11-30-carousel-grocery-fr/10.jpg",
+        "media/2026-11-30-carousel-grocery-fr/11.jpg",
+        "media/2026-11-30-carousel-grocery-fr/12.jpg",
+        "media/2026-11-30-carousel-grocery-fr/13.jpg",
+        "media/2026-11-30-carousel-grocery-fr/14.jpg",
+        "media/2026-11-30-carousel-grocery-fr/15.jpg",
+        "media/2026-11-30-carousel-grocery-fr/16.jpg",
+        "media/2026-11-30-carousel-grocery-fr/17.jpg",
+        "media/2026-11-30-carousel-grocery-fr/18.jpg",
+        "media/2026-11-30-carousel-grocery-fr/19.jpg",
+        "media/2026-11-30-carousel-grocery-fr/20.jpg"
+      ],
+      "caption": {
+        "instagram": "18 baisses de prix à l'épicerie Costco : jusqu'à 101,50 $ à récupérer si vous les avez achetés 🛒\n\nPayé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour voir chaque baisse, la première se termine le 2 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "18 baisses de prix à l'épicerie Costco : jusqu'à 101,50 $ à récupérer si vous les avez achetés 🛒\n\nPayé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour voir chaque baisse, la première se termine le 2 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-11-30-reel-grocery-en",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "grocery",
+      "assets": [
+        "reels/grocery-en.mp4"
+      ],
+      "cover": "reels/grocery-en-cover.jpg",
+      "caption": {
+        "instagram": "18 Costco grocery drops, $101.50 to claim 🛒\n\nTwo $20 drops lead the cart. Bought them in the last 30 days? Claim the difference at the store, the store decides. Ends Dec 2 and later.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "18 Costco grocery drops, $101.50 to claim 🛒\n\nTwo $20 drops lead the cart. Bought them in the last 30 days? Claim the difference at the store, the store decides. Ends Dec 2 and later.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-11-30-reel-grocery-fr",
+      "date": "2026-11-30",
+      "time": "20:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "grocery",
+      "assets": [
+        "reels/grocery-fr.mp4"
+      ],
+      "cover": "reels/grocery-fr-cover.jpg",
+      "caption": {
+        "instagram": "18 baisses d'épicerie Costco, 101,50 $ à réclamer 🛒\n\nDeux baisses de 20 $ en tête du panier. Achetés ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Dès le 2 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "18 baisses d'épicerie Costco, 101,50 $ à réclamer 🛒\n\nDeux baisses de 20 $ en tête du panier. Achetés ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Dès le 2 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-01-carousel-tech-en",
+      "date": "2026-12-01",
+      "time": "12:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "tech",
+      "assets": [],
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-01-carousel-tech-fr",
+      "date": "2026-12-01",
+      "time": "13:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "tech",
+      "assets": [],
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-01-reel-tech-en",
+      "date": "2026-12-01",
+      "time": "20:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "tech",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-01-reel-tech-fr",
+      "date": "2026-12-01",
+      "time": "21:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "tech",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-02-carousel-home-en",
+      "date": "2026-12-02",
+      "time": "08:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "home",
+      "assets": [
+        "media/2026-12-02-carousel-home-en/01.jpg",
+        "media/2026-12-02-carousel-home-en/02.jpg",
+        "media/2026-12-02-carousel-home-en/03.jpg",
+        "media/2026-12-02-carousel-home-en/04.jpg",
+        "media/2026-12-02-carousel-home-en/05.jpg",
+        "media/2026-12-02-carousel-home-en/06.jpg",
+        "media/2026-12-02-carousel-home-en/07.jpg",
+        "media/2026-12-02-carousel-home-en/08.jpg",
+        "media/2026-12-02-carousel-home-en/09.jpg",
+        "media/2026-12-02-carousel-home-en/10.jpg",
+        "media/2026-12-02-carousel-home-en/11.jpg",
+        "media/2026-12-02-carousel-home-en/12.jpg",
+        "media/2026-12-02-carousel-home-en/13.jpg",
+        "media/2026-12-02-carousel-home-en/14.jpg",
+        "media/2026-12-02-carousel-home-en/15.jpg",
+        "media/2026-12-02-carousel-home-en/16.jpg",
+        "media/2026-12-02-carousel-home-en/17.jpg"
+      ],
+      "caption": {
+        "instagram": "15 Costco home & more price drops: up to $154 back, led by a $30 heater 🏠\n\nPaid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first ones end Dec 6.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "15 Costco home & more price drops: up to $154 back, led by a $30 heater 🏠\n\nPaid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first ones end Dec 6.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-02-carousel-home-fr",
+      "date": "2026-12-02",
+      "time": "09:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "home",
+      "assets": [
+        "media/2026-12-02-carousel-home-fr/01.jpg",
+        "media/2026-12-02-carousel-home-fr/02.jpg",
+        "media/2026-12-02-carousel-home-fr/03.jpg",
+        "media/2026-12-02-carousel-home-fr/04.jpg",
+        "media/2026-12-02-carousel-home-fr/05.jpg",
+        "media/2026-12-02-carousel-home-fr/06.jpg",
+        "media/2026-12-02-carousel-home-fr/07.jpg",
+        "media/2026-12-02-carousel-home-fr/08.jpg",
+        "media/2026-12-02-carousel-home-fr/09.jpg",
+        "media/2026-12-02-carousel-home-fr/10.jpg",
+        "media/2026-12-02-carousel-home-fr/11.jpg",
+        "media/2026-12-02-carousel-home-fr/12.jpg",
+        "media/2026-12-02-carousel-home-fr/13.jpg",
+        "media/2026-12-02-carousel-home-fr/14.jpg",
+        "media/2026-12-02-carousel-home-fr/15.jpg",
+        "media/2026-12-02-carousel-home-fr/16.jpg",
+        "media/2026-12-02-carousel-home-fr/17.jpg"
+      ],
+      "caption": {
+        "instagram": "15 baisses Maison et plus chez Costco : jusqu'à 154 $ à récupérer, dont 30 $ sur un radiateur 🏠\n\nPayé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour tout voir, les premières se terminent le 6 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "15 baisses Maison et plus chez Costco : jusqu'à 154 $ à récupérer, dont 30 $ sur un radiateur 🏠\n\nPayé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour tout voir, les premières se terminent le 6 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-02-reel-home-en",
+      "date": "2026-12-02",
+      "time": "19:30",
+      "lang": "en",
+      "kind": "reel",
+      "key": "home",
+      "assets": [
+        "reels/home-en.mp4"
+      ],
+      "cover": "reels/home-en-cover.jpg",
+      "caption": {
+        "instagram": "$154 back on 15 Costco home drops, from a $30 heater to $25 off a crane toy 🏠\n\nBought them in the last 30 days? Claim the difference at the store, the store decides. First drops end Dec 6.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "$154 back on 15 Costco home drops, from a $30 heater to $25 off a crane toy 🏠\n\nBought them in the last 30 days? Claim the difference at the store, the store decides. First drops end Dec 6.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-02-reel-home-fr",
+      "date": "2026-12-02",
+      "time": "20:45",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "home",
+      "assets": [
+        "reels/home-fr.mp4"
+      ],
+      "cover": "reels/home-fr-cover.jpg",
+      "caption": {
+        "instagram": "154 $ à récupérer sur 15 baisses Maison chez Costco, de 30 $ sur un radiateur à 25 $ sur une grue jouet 🏠\n\nAchetés ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Les premières baisses se terminent le 6 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "154 $ à récupérer sur 15 baisses Maison chez Costco, de 30 $ sur un radiateur à 25 $ sur une grue jouet 🏠\n\nAchetés ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Les premières baisses se terminent le 6 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-03-carousel-bc-grocery-en",
+      "date": "2026-12-03",
+      "time": "06:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "bc-grocery",
+      "assets": [
+        "media/2026-12-03-carousel-bc-grocery-en/01.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/02.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/03.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/04.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/05.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/06.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/07.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/08.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/09.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/10.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/11.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/12.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/13.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/14.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/15.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/16.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/17.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/18.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/19.jpg",
+        "media/2026-12-03-carousel-bc-grocery-en/20.jpg"
+      ],
+      "caption": {
+        "instagram": "18 Costco Business Centre grocery drops: up to $155.50 back, several at $20 off 🛒\n\nOnly at Costco Business Centres. Bought in the last 30 days? Claim the difference at the store, the store decides. First ones end Dec 3.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "18 Costco Business Centre grocery drops: up to $155.50 back, several at $20 off 🛒\n\nOnly at Costco Business Centres. Bought in the last 30 days? Claim the difference at the store, the store decides. First ones end Dec 3.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-03-carousel-bc-grocery-fr",
+      "date": "2026-12-03",
+      "time": "07:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "bc-grocery",
+      "assets": [],
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-03-reel-bc-grocery-en",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "bc-grocery",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-03-reel-bc-grocery-fr",
+      "date": "2026-12-03",
+      "time": "13:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "bc-grocery",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-04-reel-recap-en",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "recap",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-04-reel-recap-fr",
+      "date": "2026-12-04",
+      "time": "20:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "recap",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-05-carousel-regional-en",
+      "date": "2026-12-05",
+      "time": "09:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "regional",
+      "assets": [
+        "media/2026-12-05-carousel-regional-en/01.jpg",
+        "media/2026-12-05-carousel-regional-en/02.jpg",
+        "media/2026-12-05-carousel-regional-en/03.jpg",
+        "media/2026-12-05-carousel-regional-en/04.jpg",
+        "media/2026-12-05-carousel-regional-en/05.jpg",
+        "media/2026-12-05-carousel-regional-en/06.jpg",
+        "media/2026-12-05-carousel-regional-en/07.jpg",
+        "media/2026-12-05-carousel-regional-en/08.jpg",
+        "media/2026-12-05-carousel-regional-en/09.jpg",
+        "media/2026-12-05-carousel-regional-en/10.jpg",
+        "media/2026-12-05-carousel-regional-en/11.jpg",
+        "media/2026-12-05-carousel-regional-en/12.jpg",
+        "media/2026-12-05-carousel-regional-en/13.jpg",
+        "media/2026-12-05-carousel-regional-en/14.jpg",
+        "media/2026-12-05-carousel-regional-en/15.jpg"
+      ],
+      "caption": {
+        "instagram": "Hidden in Atlantic Canada: 13 Costco price drops, $77.50 to claim 🤫\n\nSavings only seen in Atlantic Canada, led by $40 off a filtered showerhead bundle. Bought in the last 30 days? Claim the difference at the store. Ends Dec 6, 9 and 13.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "Hidden in Atlantic Canada: 13 Costco price drops, $77.50 to claim 🤫\n\nSavings only seen in Atlantic Canada, led by $40 off a filtered showerhead bundle. Bought in the last 30 days? Claim the difference at the store. Ends Dec 6, 9 and 13.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-05-carousel-regional-fr",
+      "date": "2026-12-05",
+      "time": "10:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "regional",
+      "assets": [],
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-05-reel-regional-en",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "regional",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-05-reel-regional-fr",
+      "date": "2026-12-05",
+      "time": "19:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "regional",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-06-carousel-how-to-claim-en",
+      "date": "2026-12-06",
+      "time": "18:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "how-to-claim",
+      "assets": [],
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-06-carousel-how-to-claim-fr",
+      "date": "2026-12-06",
+      "time": "19:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "how-to-claim",
+      "assets": [],
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-06-reel-how-to-claim-en",
+      "date": "2026-12-06",
+      "time": "20:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "how-to-claim",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-06-reel-how-to-claim-fr",
+      "date": "2026-12-06",
+      "time": "21:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "how-to-claim",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    }
+  ]
+}

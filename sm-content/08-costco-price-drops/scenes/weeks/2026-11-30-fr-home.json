@@ -1,0 +1,496 @@
+{
+  "_note": "Home & more, French, for Quebec, built 2026-11-30 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Home & more",
+        "fr": "Maison et plus"
+      },
+      "items": [
+        "2056168",
+        "1785139",
+        "2046917",
+        "1929705",
+        "2057128",
+        "2008496",
+        "2008498",
+        "5147077",
+        "2296763",
+        "2029217",
+        "2035545",
+        "2990862",
+        "1376911",
+        "1376912",
+        "937319"
+      ]
+    }
+  ],
+  "items": {
+    "937319": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Lysol",
+          "advanced toilet bowl cleaner",
+          "946 ml"
+        ],
+        "fr": [
+          "Lysol",
+          "nettoyant pour cuvette Advanced",
+          "946 ml"
+        ]
+      },
+      "regular": 13.99,
+      "off": 3,
+      "price": 10.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1376911": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pantene",
+          "5-in-1 advanced care shampoo",
+          "1.13 L"
+        ],
+        "fr": [
+          "Pantene",
+          "shampooing 5 en 1",
+          "1,13 L"
+        ]
+      },
+      "regular": 13.99,
+      "off": 4,
+      "price": 9.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "NB",
+        "NL",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1376912": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pantene",
+          "5-in-1 advanced care conditioner",
+          "1.13 L"
+        ],
+        "fr": [
+          "Pantene",
+          "revitalisant 5 en 1",
+          "1,13 L"
+        ]
+      },
+      "regular": 13.99,
+      "off": 4,
+      "price": 9.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "NB",
+        "NL",
+        "NS",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1785139": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "CAT Workforce",
+          "remote control crane playset",
+          "1 each"
+        ],
+        "fr": [
+          "CAT Workforce",
+          "grue télécommandée, ensemble de jeu",
+          "1 chacun"
+        ]
+      },
+      "regular": 69.99,
+      "off": 25,
+      "price": 44.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1929705": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Lighted",
+          "Norfolk wreath",
+          "30 in"
+        ],
+        "fr": [
+          "Couronne des fêtes",
+          "pré-éclairée",
+          "30 po"
+        ]
+      },
+      "regular": 59.99,
+      "off": 15,
+      "price": 44.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "BC",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2008496": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Aromase",
+          "5α Juniper purifying pre-shampoo",
+          "3 × 260 ml"
+        ],
+        "fr": [
+          "Aromase",
+          "pré-shampooing purifiant 5α Juniper",
+          "3 × 260 ml"
+        ]
+      },
+      "regular": 39.99,
+      "off": 10,
+      "price": 29.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NL",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2008498": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Aromase",
+          "oily scalp shampoo",
+          "1 L"
+        ],
+        "fr": [
+          "Aromase",
+          "shampooing cuir chevelu gras",
+          "1 L"
+        ]
+      },
+      "regular": 28.99,
+      "off": 6,
+      "price": 22.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2029217": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Roots",
+          "men's gloves",
+          "1 pair"
+        ],
+        "fr": [
+          "Roots",
+          "gants pour hommes",
+          "1 paire"
+        ]
+      },
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2035545": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Vicks",
+          "VapoInhaler",
+          "4 ct"
+        ],
+        "fr": [
+          "Vicks",
+          "VapoInhaler",
+          "paquet de 4"
+        ]
+      },
+      "regular": 15.99,
+      "off": 4,
+      "price": 11.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2046917": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Palladium Golf",
+          "TargetPro chipping board with mat",
+          "12 foam balls"
+        ],
+        "fr": [
+          "Palladium Golf",
+          "planche d'approche TargetPro avec tapis",
+          "12 balles"
+        ]
+      },
+      "regular": 69.99,
+      "off": 20,
+      "price": 49.99,
+      "exp": "2026-12-20",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2056168": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Duux Edge",
+          "1500 W convector heater",
+          "gray"
+        ],
+        "fr": [
+          "Duux Edge",
+          "radiateur à convection 1500 W",
+          "gris"
+        ]
+      },
+      "regular": 149.99,
+      "off": 30,
+      "price": 119.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2057128": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Midea",
+          "smart warm & cool mist humidifier",
+          "1.6 gal"
+        ],
+        "fr": [
+          "Midea",
+          "humidificateur intelligent à brume chaude et froide",
+          "1,6 gal"
+        ]
+      },
+      "regular": 69.99,
+      "off": 15,
+      "price": 54.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2296763": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Salonpas",
+          "pain relieving patches",
+          "140 ct"
+        ],
+        "fr": [
+          "Salonpas",
+          "timbres pour soulager la douleur",
+          "140 timbres"
+        ]
+      },
+      "regular": 21.99,
+      "off": 5,
+      "price": 16.99,
+      "exp": "2026-12-20",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2990862": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "think!dog",
+          "holiday llamas dog toy",
+          "3 ct"
+        ],
+        "fr": [
+          "think!dog",
+          "jouet pour chien lamas des Fêtes",
+          "3 pièces"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2026-12-06",
+      "seen": "2026-11-30",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5147077": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Advil",
+          "cold & sinus non-drowsy caplets",
+          "92 ct"
+        ],
+        "fr": [
+          "Advil",
+          "rhume et sinus sans somnolence, caplets",
+          "92 caplets"
+        ]
+      },
+      "regular": 24.99,
+      "off": 5,
+      "price": 19.99,
+      "exp": "2026-12-13",
+      "seen": "2026-11-30",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}
