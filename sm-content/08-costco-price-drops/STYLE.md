@@ -1,5 +1,9 @@
 # 08-costco-price-drops: the house style for content
 
+> **New look from the week of 2026-12-07 (Maxim, 2026-12-03): [`templates-v2/`](templates-v2/README.md).** Four different light layouts in the
+> brand palette that rotate by week and category, a tile-map of Canada instead of the province chips, and the copy "Free to download ·
+> price-drop tracker free to try". Data, photos and every rule below stay the same; only the look and that line change.
+
 **This is the main style for new PriceBack posts** (chosen by Monica, 2026-10-15). Unless a brief says
 otherwise, new content is a Costco price drop in this format: a clean product photo, a recreated Costco
 shelf tag with the real numbers, Costco's red, blue and white, a red band that tells shoppers who
