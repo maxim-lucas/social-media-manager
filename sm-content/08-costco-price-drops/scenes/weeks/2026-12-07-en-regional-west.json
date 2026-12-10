@@ -1,0 +1,533 @@
+{
+  "_note": "Hidden in the West, English, for the provinces outside Quebec, built 2026-12-09 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Hidden in the West",
+        "fr": "Cachés dans l'Ouest"
+      },
+      "items": [
+        "1785046",
+        "7775665",
+        "1144710",
+        "2056366",
+        "2038355",
+        "1727590",
+        "1976871",
+        "2781570",
+        "373557",
+        "1906878",
+        "1943351",
+        "5058000",
+        "18747",
+        "1691530",
+        "183409",
+        "380420",
+        "2042710",
+        "5058020"
+      ]
+    }
+  ],
+  "items": {
+    "18747": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Canadian Cove",
+          "farmed blue mussels",
+          "2.72 kg"
+        ],
+        "fr": [
+          "Canadian Cove",
+          "moules bleues d’élevage",
+          "2,72 kg"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-14",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "183409": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Harvest",
+          "smoked farmer’s sausages",
+          "1.5 kg"
+        ],
+        "fr": [
+          "Harvest Meats",
+          "saucisson fermier fumé",
+          "1,5 kg"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "373557": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Java Club",
+          "100% Colombian whole bean coffee",
+          "1.36 kg"
+        ],
+        "fr": [
+          "Java Club",
+          "café en grains 100 % colombien",
+          "1,36 kg"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "380420": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Bergeron",
+          "cracker cut cheese variety pack",
+          "800 g"
+        ],
+        "fr": [
+          "Bergeron",
+          "fromage tranché à la coupe cracker",
+          "800 g"
+        ]
+      },
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1144710": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "SKLZ",
+          "Pro Mini Hoop"
+        ],
+        "fr": [
+          "SKLZ",
+          "mini panier de basketball Pro"
+        ]
+      },
+      "regular": 49.99,
+      "off": 10,
+      "price": 39.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1691530": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "TITAN",
+          "multi-purpose roaster pans",
+          "15 pack"
+        ],
+        "fr": [
+          "Titan",
+          "plats à rôtir tout usage",
+          "paquet de 15"
+        ]
+      },
+      "regular": 15.99,
+      "off": 4,
+      "price": 11.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1727590": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cascade Platinum Plus",
+          "ActionPacs dishwasher detergent",
+          "81 packs"
+        ],
+        "fr": [
+          "Cascade Platinum Plus",
+          "ActionPacs pour lave-vaisselle",
+          "81 capsules"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1785046": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pre-lit potted Christmas tree",
+          "glitter frosted, 200 bulbs",
+          "4.5 ft"
+        ],
+        "fr": [
+          "Sapin de Noël en pot pré-éclairé",
+          "paillettes givrées, 200 ampoules",
+          "1,38 m (4,5 pi)"
+        ]
+      },
+      "regular": 159.99,
+      "off": 60,
+      "price": 99.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1906878": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Bee Maid",
+          "raw honey",
+          "2 kg"
+        ],
+        "fr": [
+          "BeeMaid",
+          "miel brut",
+          "2 kg"
+        ]
+      },
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1943351": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Swany Sport",
+          "hybrid gloves, medium",
+          "1 pair"
+        ],
+        "fr": [
+          "Swany Sport",
+          "gants hybrides, moyen",
+          "1 paire"
+        ]
+      },
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "BC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1976871": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Bormioli Rocco Tre Sensi",
+          "stemware set",
+          "8 glasses, 632 mL"
+        ],
+        "fr": [
+          "Bormioli Rocco Tre Sensi",
+          "verres à pied",
+          "8 verres, 632 mL"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2038355": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Diamond Harvest",
+          "raw shrimp 13/15",
+          "1.36 kg"
+        ],
+        "fr": [
+          "Diamond Harvest",
+          "crevettes crues 13/15",
+          "1,36 kg"
+        ]
+      },
+      "regular": 33.99,
+      "off": 7,
+      "price": 26.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2042710": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Reynolds Kitchen",
+          "parchment sheets",
+          "18 in"
+        ],
+        "fr": [
+          "Reynolds Kitchen",
+          "feuilles de papier parchemin",
+          "18 po"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2026-12-21",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2056366": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Snowman cookie jar",
+          "with chocolate chip cookies",
+          "600 g"
+        ],
+        "fr": [
+          "Boîte à biscuits bonhomme de neige",
+          "biscuits aux pépites de chocolat",
+          "600 g"
+        ]
+      },
+      "regular": 24.99,
+      "off": 8,
+      "price": 16.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2781570": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olé Cocktail Co.",
+          "mocktail assortment",
+          "355 mL cans"
+        ],
+        "fr": [
+          "Olé",
+          "assortiment de mocktails",
+          "18 × 355 mL"
+        ]
+      },
+      "regular": 27.99,
+      "off": 6,
+      "price": 21.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5058000": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Bothwell",
+          "old cheddar",
+          "1 kg"
+        ],
+        "fr": [
+          "Bothwell",
+          "vieux cheddar",
+          "1 kg"
+        ]
+      },
+      "regular": 18.49,
+      "off": 4,
+      "price": 14.49,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5058020": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Deliziosa",
+          "burrata cheese",
+          "100 g"
+        ],
+        "fr": [
+          "Deliziosa",
+          "fromage burrata",
+          "100 g"
+        ]
+      },
+      "regular": 12.99,
+      "off": 3,
+      "price": 9.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "BC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "7775665": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Philips",
+          "OneBlade Pro 360 trimmer & shaver",
+          "with travel case"
+        ],
+        "fr": [
+          "Philips",
+          "OneBlade Pro 360 visage et corps",
+          "avec étui de voyage"
+        ]
+      },
+      "regular": 59.99,
+      "off": 20,
+      "price": 39.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}
