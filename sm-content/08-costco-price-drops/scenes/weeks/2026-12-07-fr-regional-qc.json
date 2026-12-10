@@ -1,0 +1,233 @@
+{
+  "_note": "Only in Quebec, French, for Quebec, built 2026-12-09 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Only in Quebec",
+        "fr": "Seulement au Québec"
+      },
+      "items": [
+        "495163",
+        "1881429",
+        "1611189",
+        "436036",
+        "1799762",
+        "1790068",
+        "1956017",
+        "1956070"
+      ]
+    }
+  ],
+  "items": {
+    "436036": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "OKA",
+          "L’Artisan cheese",
+          "450 g"
+        ],
+        "fr": [
+          "OKA",
+          "fromage L’Artisan",
+          "450 g"
+        ]
+      },
+      "regular": 13.49,
+      "off": 3.5,
+      "price": 9.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "495163": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Saputo",
+          "shredded pizza mozzarella 22% MF",
+          "2.5 kg"
+        ],
+        "fr": [
+          "Saputo",
+          "mozzarella râpée pour pizza 22 % MG",
+          "2,5 kg"
+        ]
+      },
+      "regular": 37.99,
+      "off": 8,
+      "price": 29.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1611189": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "La Parisienne",
+          "cold water ultra concentrated detergent",
+          "7.5 L"
+        ],
+        "fr": [
+          "La Parisienne",
+          "détersif concentré eau froide",
+          "7,5 L, 250 brassées"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1790068": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "La Petite Bretonne",
+          "strawberry & cheese danish",
+          "6 × 142 g"
+        ],
+        "fr": [
+          "La Petite Bretonne",
+          "danoises fraises et fromage",
+          "6 × 142 g"
+        ]
+      },
+      "regular": 8.49,
+      "off": 2,
+      "price": 6.49,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1799762": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Lafleur",
+          "bologna"
+        ],
+        "fr": [
+          "Lafleur",
+          "bologne"
+        ]
+      },
+      "regular": 8.49,
+      "off": 2,
+      "price": 6.49,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1881429": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Bulles de Nuit",
+          "non-alcoholic sparkling wine drink",
+          "750 mL"
+        ],
+        "fr": [
+          "Bulles de Nuit",
+          "boisson mousseuse sans alcool",
+          "3 × 750 mL"
+        ]
+      },
+      "regular": 19.99,
+      "off": 5,
+      "price": 14.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1956017": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Parador",
+          "beef bouillon concentrate",
+          "750 mL"
+        ],
+        "fr": [
+          "Parador",
+          "bouillon de bœuf concentré",
+          "750 mL"
+        ]
+      },
+      "regular": 8.79,
+      "off": 2,
+      "price": 6.79,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1956070": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Parador",
+          "chicken bouillon concentrate",
+          "750 mL"
+        ],
+        "fr": [
+          "Parador",
+          "bouillon de poulet concentré",
+          "750 mL"
+        ]
+      },
+      "regular": 8.79,
+      "off": 2,
+      "price": 6.79,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}

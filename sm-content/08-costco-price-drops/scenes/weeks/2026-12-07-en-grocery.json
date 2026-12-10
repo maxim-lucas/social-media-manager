@@ -1,0 +1,575 @@
+{
+  "_note": "Grocery, English, for the provinces outside Quebec, built 2026-12-09 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "1669669",
+        "3663109",
+        "1035734",
+        "1885044",
+        "1885045",
+        "2544848",
+        "1802194",
+        "1944247",
+        "2055797",
+        "1392843",
+        "1051897",
+        "2064759",
+        "2081753",
+        "2319258",
+        "237785",
+        "2743612",
+        "5571171",
+        "70692"
+      ]
+    }
+  ],
+  "items": {
+    "70692": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Swiss Knight",
+          "Naturel imported Gruyère",
+          "450 g"
+        ],
+        "fr": [
+          "Swiss Knight",
+          "Gruyère AOP naturel importé",
+          "450 g"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "237785": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "St-Hubert",
+          "mozzarella cheese sticks",
+          "1.17 kg"
+        ],
+        "fr": [
+          "St-Hubert",
+          "bâtonnets de fromage mozzarella",
+          "1,17 kg"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1035734": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olivia",
+          "frozen raw shrimp",
+          "1.82 kg"
+        ],
+        "fr": [
+          "Olivia",
+          "crevettes crues surgelées",
+          "1,82 kg"
+        ]
+      },
+      "regular": 27.99,
+      "off": 6,
+      "price": 21.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1051897": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Rodelle",
+          "gourmet Dutch process baking cocoa",
+          "700 g"
+        ],
+        "fr": [
+          "Rodelle",
+          "cacao de cuisson gourmet",
+          "700 g"
+        ]
+      },
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1392843": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Chosen Foods",
+          "avocado oil cooking spray",
+          "382 g"
+        ],
+        "fr": [
+          "Chosen Foods",
+          "huile d’avocat en vaporisateur",
+          "382 g"
+        ]
+      },
+      "regular": 20.99,
+      "off": 4.2,
+      "price": 16.79,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1669669": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Tim Hortons",
+          "original blend K-Cup pods",
+          "80 ct"
+        ],
+        "fr": [
+          "Tim Hortons",
+          "godets K-Cup mélange original",
+          "80 godets"
+        ]
+      },
+      "regular": 52.99,
+      "off": 15,
+      "price": 37.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1802194": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Sonoma Creamery",
+          "tomato basil pizza crisps",
+          "269 g"
+        ],
+        "fr": [
+          "Sonoma Creamery",
+          "croustilles à la pizza tomate et basilic",
+          "269 g"
+        ]
+      },
+      "regular": 13.99,
+      "off": 6,
+      "price": 7.99,
+      "exp": "2026-12-24",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1885044": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Fever-Tree",
+          "tonic water",
+          "24 × 250 mL"
+        ],
+        "fr": [
+          "Fever-Tree",
+          "eau tonique",
+          "24 × 250 mL"
+        ]
+      },
+      "regular": 27.99,
+      "off": 6,
+      "price": 21.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1885045": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Fever-Tree",
+          "ginger beer",
+          "24 × 250 mL"
+        ],
+        "fr": [
+          "Fever-Tree",
+          "bière de gingembre",
+          "24 × 250 mL"
+        ]
+      },
+      "regular": 27.99,
+      "off": 6,
+      "price": 21.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1944247": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pedigree",
+          "Dentastix daily original",
+          "70 ct"
+        ],
+        "fr": [
+          "Pedigree",
+          "Dentastix quotidiens originaux",
+          "70 bâtonnets"
+        ]
+      },
+      "regular": 24.99,
+      "off": 5.5,
+      "price": 19.49,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2055797": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Lindt",
+          "classic pralines",
+          "407 g"
+        ],
+        "fr": [
+          "Lindt",
+          "pralinés classiques",
+          "407 g"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2064759": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Grande Gourmet",
+          "shrimp & crab crostini",
+          "672 g"
+        ],
+        "fr": [
+          "Grande Gourmet",
+          "tartines de crevettes et de crabe",
+          "672 g"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2081753": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "WildRoots",
+          "chocolate peanut butter trail mix",
+          "708 g"
+        ],
+        "fr": [
+          "WildRoots",
+          "mélange montagnard chocolat et beurre d’arachide",
+          "708 g"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2319258": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olymel",
+          "country-style sausages",
+          "2 kg"
+        ],
+        "fr": [
+          "Olymel",
+          "saucisses style campagnard",
+          "2 kg"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "BC",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2544848": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olympic Craft Meats",
+          "Southern crunch chicken wings",
+          "2 kg"
+        ],
+        "fr": [
+          "Olympic Craft Meats",
+          "ailes de poulet croustillantes du Sud",
+          "2 kg"
+        ]
+      },
+      "regular": 25.99,
+      "off": 6,
+      "price": 19.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2743612": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Oikos",
+          "Greek yogurt 3 %, assorted flavours",
+          "100 g cups"
+        ],
+        "fr": [
+          "Oikos Select",
+          "yogourts grecs 3 %, saveurs variées",
+          "24 × 100 g"
+        ]
+      },
+      "regular": 19.49,
+      "off": 4,
+      "price": 15.49,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3663109": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Corona Cero",
+          "non-alcoholic beer",
+          "28 × 330 mL"
+        ],
+        "fr": [
+          "Corona Cero",
+          "bière sans alcool",
+          "28 × 330 mL"
+        ]
+      },
+      "regular": 36.99,
+      "off": 8,
+      "price": 28.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5571171": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Costa Brava",
+          "serrano ham",
+          "250 g"
+        ],
+        "fr": [
+          "Costa Brava",
+          "jambon serrano",
+          "2 × 250 g"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

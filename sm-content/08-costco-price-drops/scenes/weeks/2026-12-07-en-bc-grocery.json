@@ -1,0 +1,553 @@
+{
+  "_note": "Grocery, English, for the provinces outside Quebec, built 2026-12-09 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "businessCentre": true,
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "1800151",
+        "75945",
+        "2660661",
+        "5605003",
+        "495163",
+        "1068076",
+        "1883793",
+        "2052353",
+        "2052396",
+        "873469",
+        "1068075",
+        "1248039",
+        "238795",
+        "3851122",
+        "3852211",
+        "1028018",
+        "1068072",
+        "121323"
+      ]
+    }
+  ],
+  "items": {
+    "75945": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Coffee Crisp",
+          "wafer chocolate bars",
+          "case of 50 g bars"
+        ],
+        "fr": [
+          "Coffee Crisp",
+          "barres de chocolat",
+          "24 × 50 g"
+        ]
+      },
+      "regular": 71.99,
+      "off": 17,
+      "price": 54.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "121323": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Maynards",
+          "Wine Gums rolls",
+          "18 × 44 g"
+        ],
+        "fr": [
+          "Maynards",
+          "Wine Gums en rouleaux",
+          "18 × 44 g"
+        ]
+      },
+      "regular": 20.99,
+      "off": 5,
+      "price": 15.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "238795": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "San Pellegrino",
+          "sparkling mineral water",
+          "24 × 500 mL"
+        ],
+        "fr": [
+          "San Pellegrino",
+          "eau minérale gazéifiée",
+          "24 × 500 mL"
+        ]
+      },
+      "regular": 27.99,
+      "off": 6,
+      "price": 21.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "495163": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Saputo",
+          "shredded pizza mozzarella 22% MF",
+          "2.5 kg"
+        ],
+        "fr": [
+          "Saputo",
+          "mozzarella râpée pour pizza 22 % MG",
+          "2,5 kg"
+        ]
+      },
+      "regular": 37.99,
+      "off": 8,
+      "price": 29.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "873469": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Oh Henry!",
+          "candy bars",
+          "24 × 58 g"
+        ],
+        "fr": [
+          "Oh Henry!",
+          "barres de friandises",
+          "24 × 58 g"
+        ]
+      },
+      "regular": 26.89,
+      "off": 7,
+      "price": 19.89,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1028018": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Yellow onions",
+          "50 lb (22.7 kg)"
+        ],
+        "fr": [
+          "Oignons jaunes",
+          "50 lb (22,7 kg)"
+        ]
+      },
+      "regular": 29.99,
+      "off": 5,
+      "price": 24.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1068072": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Breaded chicken burgers",
+          "2 × 2 kg"
+        ],
+        "fr": [
+          "Burgers de poulet panés",
+          "2 × 2 kg"
+        ]
+      },
+      "regular": 19.99,
+      "off": 5,
+      "price": 14.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1068075": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pork breakfast sausage",
+          "4.54 kg"
+        ],
+        "fr": [
+          "Saucisses de porc à déjeuner",
+          "4,54 kg"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1068076": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "European Quality Meats",
+          "frozen sliced peameal bacon",
+          "4.54 kg"
+        ],
+        "fr": [
+          "European Quality Meats",
+          "bacon de dos surgelé en tranches",
+          "4,54 kg"
+        ]
+      },
+      "regular": 34.99,
+      "off": 7,
+      "price": 27.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1248039": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Moulin Rouge",
+          "saffron",
+          "10 × 1 g"
+        ],
+        "fr": [
+          "Moulin Rouge",
+          "safran",
+          "10 × 1 g"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1800151": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Ardent Mills",
+          "gluten-free all-purpose flour blend",
+          "10 kg"
+        ],
+        "fr": [
+          "Ardent Mills",
+          "mélange de farine tout usage sans gluten",
+          "10 kg"
+        ]
+      },
+      "regular": 66.99,
+      "off": 17,
+      "price": 49.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1883793": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Mild cheddar",
+          "block",
+          "2.27 kg"
+        ],
+        "fr": [
+          "Cheddar doux",
+          "bloc",
+          "2,27 kg"
+        ]
+      },
+      "regular": 31.99,
+      "off": 7,
+      "price": 24.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2052353": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Coca-Cola",
+          "original cola, glass bottles",
+          "355 mL bottles"
+        ],
+        "fr": [
+          "Coca-Cola",
+          "original, bouteilles en verre",
+          "24 × 355 mL"
+        ]
+      },
+      "regular": 34.99,
+      "off": 7,
+      "price": 27.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2052396": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Coca-Cola",
+          "zero sugar, glass bottles",
+          "24 × 355 mL"
+        ],
+        "fr": [
+          "Coca-Cola",
+          "zéro sucre, bouteilles en verre",
+          "24 × 355 mL"
+        ]
+      },
+      "regular": 34.99,
+      "off": 7,
+      "price": 27.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2660661": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Tim Hortons",
+          "dark roast K-Cup pods",
+          "80 ct"
+        ],
+        "fr": [
+          "Tim Hortons",
+          "godets K-Cup torréfaction foncée",
+          "80 godets"
+        ]
+      },
+      "regular": 54.99,
+      "off": 15,
+      "price": 39.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3851122": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cadbury",
+          "Dairy Milk chocolate bars",
+          "24 × 38 g"
+        ],
+        "fr": [
+          "Cadbury",
+          "Dairy Milk",
+          "24 × 38 g"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3852211": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cadbury",
+          "Dairy Milk fruit & nut bars",
+          "24 × 38 g"
+        ],
+        "fr": [
+          "Cadbury",
+          "fruits et noix",
+          "24 × 38 g"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5605003": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cadbury",
+          "Caramilk king size bars",
+          "case of 78 g bars"
+        ],
+        "fr": [
+          "Cadbury",
+          "tablettes Caramilk",
+          "24 × 78 g"
+        ]
+      },
+      "regular": 44.99,
+      "off": 9,
+      "price": 35.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "_note": "TVs & tech, French, for Quebec, built 2026-12-09 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "TVs & tech",
+        "fr": "Télés et techno"
+      },
+      "items": [
+        "2037930",
+        "2232418",
+        "1806311",
+        "2048444"
+      ]
+    }
+  ],
+  "items": {
+    "1806311": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Govee Evo",
+          "outdoor Wi-Fi RGBIC LED strip light"
+        ],
+        "fr": [
+          "Govee Evo",
+          "guirlande lumineuse extérieure Wi-Fi RGBIC"
+        ]
+      },
+      "regular": 99.99,
+      "off": 20,
+      "price": 79.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2037930": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Govee",
+          "Table Lamp 2 Pro with JBL sound"
+        ],
+        "fr": [
+          "Govee",
+          "lampe de table 2 Pro avec son JBL"
+        ]
+      },
+      "regular": 199.99,
+      "off": 50,
+      "price": 149.99,
+      "exp": "2026-12-24",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2048444": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Jasco UltraPro Elite",
+          "surge protectors",
+          "2 ct"
+        ],
+        "fr": [
+          "Jasco UltraPro Elite",
+          "parafoudres",
+          "lot de 2"
+        ]
+      },
+      "regular": 39.99,
+      "off": 8,
+      "price": 31.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2232418": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Epson EcoTank ET-2418",
+          "all-in-one colour printer",
+          "bonus black ink bottle"
+        ],
+        "fr": [
+          "Epson EcoTank ET-2418",
+          "imprimante multifonction couleur",
+          "bouteille d’encre noire en prime"
+        ]
+      },
+      "regular": 269.99,
+      "off": 40,
+      "price": 229.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}

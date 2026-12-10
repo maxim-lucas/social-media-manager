@@ -1,0 +1,611 @@
+{
+  "_note": "Home & more, English, for the provinces outside Quebec, built 2026-12-09 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Home & more",
+        "fr": "Maison et plus"
+      },
+      "items": [
+        "2056462",
+        "2721370",
+        "1978106",
+        "2772423",
+        "2055376",
+        "1796288",
+        "1929699",
+        "2030593",
+        "2039098",
+        "2055556",
+        "2056576",
+        "1115570",
+        "2050710",
+        "1929806",
+        "2088948",
+        "1023228",
+        "2060126",
+        "2906662"
+      ]
+    }
+  ],
+  "items": {
+    "1023228": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Genacol",
+          "AminoLock pain relief",
+          "270 capsules"
+        ],
+        "fr": [
+          "Genacol",
+          "AminoLock anti-douleur",
+          "270 capsules"
+        ]
+      },
+      "regular": 59.99,
+      "off": 12,
+      "price": 47.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1115570": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "De’Longhi",
+          "high performance radiant heater"
+        ],
+        "fr": [
+          "De’Longhi",
+          "radiateur à chauffage par rayonnement"
+        ]
+      },
+      "regular": 119.99,
+      "off": 20,
+      "price": 99.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1796288": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "FRYE",
+          "king comforter set",
+          "3 pieces"
+        ],
+        "fr": [
+          "FRYE",
+          "ensemble de couette grand lit",
+          "3 pièces"
+        ]
+      },
+      "regular": 109.99,
+      "off": 20,
+      "price": 89.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1929699": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "LED glass flameless candles",
+          "assorted colours",
+          "5-piece set"
+        ],
+        "fr": [
+          "Bougies sans flamme à DEL en verre",
+          "couleurs variées",
+          "ensemble de 5"
+        ]
+      },
+      "regular": 59.99,
+      "off": 20,
+      "price": 39.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1929806": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Mario Kart",
+          "tabletop RC racing set",
+          "3 pieces"
+        ],
+        "fr": [
+          "Mario Kart",
+          "ensemble de course RC de table",
+          "3 pièces"
+        ]
+      },
+      "regular": 59.99,
+      "off": 15,
+      "price": 44.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1978106": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Ecomax",
+          "pancake air compressor",
+          "6 gal"
+        ],
+        "fr": [
+          "Ecomax",
+          "compresseur d’air pancake",
+          "6 gallons"
+        ]
+      },
+      "regular": 149.99,
+      "off": 30,
+      "price": 119.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2030593": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "DEWALT",
+          "quilted adjustable shop stool",
+          "with casters"
+        ],
+        "fr": [
+          "DeWALT",
+          "tabouret d’atelier réglable matelassé",
+          "avec roulettes"
+        ]
+      },
+      "regular": 99.99,
+      "off": 20,
+      "price": 79.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2039098": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Air Canada Union 2.0",
+          "hardside carry-on luggage",
+          "with 2 packing cubes"
+        ],
+        "fr": [
+          "Air Canada Union 2.0",
+          "valise de cabine rigide",
+          "avec 2 cubes de rangement"
+        ]
+      },
+      "regular": 99.99,
+      "off": 20,
+      "price": 79.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2050710": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "GreenPan Reserve",
+          "bakeware set",
+          "4 pieces"
+        ],
+        "fr": [
+          "GreenPan Reserve",
+          "ensemble d’ustensiles de cuisson au four",
+          "4 pièces"
+        ]
+      },
+      "regular": 99.99,
+      "off": 20,
+      "price": 79.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2055376": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "T-fal",
+          "Infrared Surface XXL air fryer",
+          "6 L (6.3 qt), black"
+        ],
+        "fr": [
+          "T-fal",
+          "friteuse à air chaud Infrared Surface XXL",
+          "6 L (6,3 qt), noir"
+        ]
+      },
+      "regular": 49.97,
+      "off": 25,
+      "price": 24.97,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2055556": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "BRIO World",
+          "Dinosaur Railway",
+          "38-piece set"
+        ],
+        "fr": [
+          "BRIO World",
+          "circuit ferroviaire des dinosaures",
+          "38 pièces"
+        ]
+      },
+      "regular": 69.99,
+      "off": 20,
+      "price": 49.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2056462": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kenmore",
+          "12-bottle dual zone wine cooler"
+        ],
+        "fr": [
+          "Kenmore",
+          "cellier à vin double zone, 12 bouteilles"
+        ]
+      },
+      "regular": 199.99,
+      "off": 40,
+      "price": 159.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "NB",
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2056576": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Swissmar Verso",
+          "raclette grill",
+          "8 people"
+        ],
+        "fr": [
+          "Swissmar Verso",
+          "gril à raclette",
+          "8 personnes"
+        ]
+      },
+      "regular": 89.99,
+      "off": 20,
+      "price": 69.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "NB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2060126": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "VT",
+          "PDRN 100 essence duo set",
+          "2 × 50 mL"
+        ],
+        "fr": [
+          "VT",
+          "essence PDRN 100, ensemble duo",
+          "2 × 50 mL"
+        ]
+      },
+      "regular": 54.99,
+      "off": 11,
+      "price": 43.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2088948": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "K-Beauty",
+          "holiday gift basket",
+          "6 pieces"
+        ],
+        "fr": [
+          "K-Beauty",
+          "coffret cadeau des Fêtes",
+          "6 pièces"
+        ]
+      },
+      "regular": 69.99,
+      "off": 15,
+      "price": 54.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2721370": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "LEGO Ideas",
+          "E.T. the Extra-Terrestrial",
+          "set 21370, 1226 pieces"
+        ],
+        "fr": [
+          "LEGO Ideas",
+          "E.T. l’extra-terrestre",
+          "ensemble 21370"
+        ]
+      },
+      "regular": 168.99,
+      "off": 40,
+      "price": 128.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2772423": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "LEGO",
+          "Shrek: Donkey & Puss in Boots",
+          "set 72423"
+        ],
+        "fr": [
+          "LEGO",
+          "Shrek : l’Âne et le Chat Potté",
+          "ensemble 72423"
+        ]
+      },
+      "regular": 149.99,
+      "off": 30,
+      "price": 119.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2906662": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "JP Fernandes",
+          "Portuguese flannel sheet set",
+          "queen"
+        ],
+        "fr": [
+          "JP Fernandes",
+          "ensemble de draps en flanelle portugaise",
+          "grand lit"
+        ]
+      },
+      "regular": 49.99,
+      "off": 10,
+      "price": 39.99,
+      "exp": "2026-12-13",
+      "seen": "2026-12-09",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}
