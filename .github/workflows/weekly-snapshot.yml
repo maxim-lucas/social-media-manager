@@ -22,7 +22,9 @@ on:
   workflow_dispatch: {}
   # A push to snapshot-request/* runs it too (2026-11-30). GitHub's cron dropped every Monday run two weeks running (11-23,
   # 11-30) and stalled all scheduled runs of this repo for 12 h; a push event is never dropped. The Monday build routine pushes
-  # such a branch when it finds no snapshot, so the build no longer depends on the cron. See weekly/ROUTINE.md step 3.
+  # such a branch when it finds no snapshot, so the build no longer depends on the cron.
+  # The branch's head commit must NOT say [skip ci] (master's tip always does): the routine adds an empty commit first.
+  # 2026-12-07: six pushes of a bare master tip started nothing and the week was built a day late. See weekly/ROUTINE.md step 3.
   push:
     branches: ["snapshot-request/**"]
 

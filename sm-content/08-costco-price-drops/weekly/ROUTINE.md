@@ -67,7 +67,7 @@ open issue has that title; add a comment instead), stop, and leave master untouc
 3. **Has the harvest settled?** Read `<pack>/weekly/snapshots/<monday>.settled.json` (for a top-up, `D.settled.json`: step 1 already checked it) (`git pull` first).
    - **Present, `"ready"` false:** stop: the next hourly fire tries again.
    - **Missing (2026-11-30, the cron never fires on its own two Mondays running):** do not wait for GitHub's cron. Request the snapshot
-     yourself: `git push origin HEAD:refs/heads/snapshot-request/$(date +%s)` (any push to `snapshot-request/*` runs `weekly-snapshot.yml`,
+     yourself: `git commit --allow-empty -m "snapshot request" && git push origin HEAD:refs/heads/snapshot-request/$(date +%s)` (**the empty commit is mandatory**: master's tip is always the bot's "harvest snapshot [skip ci]" commit and GitHub starts no run for a push whose head commit says `[skip ci]`; that is why 2026-12-07 never got a snapshot) (any push to `snapshot-request/*` runs `weekly-snapshot.yml`,
      which writes the snapshot to master and deletes the branch). Then every 20 s for up to 6 min: `git pull`, look for the file. Found:
      go on. Still missing after 6 min: if this is the 12:10 fire open the issue "Weekly build: harvest snapshot missing" (comment if open),
      otherwise stop, the next fire asks again. If the push is refused, say so in that issue.
