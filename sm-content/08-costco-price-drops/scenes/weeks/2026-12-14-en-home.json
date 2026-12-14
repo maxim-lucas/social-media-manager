@@ -1,0 +1,592 @@
+{
+  "_note": "Home & more, English, for the provinces outside Quebec, built 2026-12-14 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Home & more",
+        "fr": "Maison et plus"
+      },
+      "items": [
+        "3916627",
+        "1983493",
+        "2055594",
+        "1893168",
+        "1901841",
+        "2226148",
+        "3872278",
+        "1901588",
+        "2050981",
+        "1984737",
+        "1984740",
+        "1619751",
+        "2012768",
+        "2101014",
+        "2707730",
+        "3299999",
+        "1898219",
+        "2086905"
+      ]
+    }
+  ],
+  "items": {
+    "1619751": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Winnwell",
+          "double mini Quiknet hockey set",
+          "1 set"
+        ],
+        "fr": [
+          "Winnwell",
+          "ensemble de hockey double mini Quiknet",
+          "1 ensemble"
+        ]
+      },
+      "regular": 49.99,
+      "off": 10,
+      "price": 39.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1893168": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Imperia",
+          "pasta maker",
+          "1 each"
+        ],
+        "fr": [
+          "Imperia",
+          "machine à pâtes",
+          "1 unité"
+        ]
+      },
+      "regular": 69.99,
+      "off": 20,
+      "price": 49.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1898219": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Vileda",
+          "EasyWring spin mop & bucket",
+          "1 set"
+        ],
+        "fr": [
+          "Vileda",
+          "vadrouille rotative EasyWring et seau",
+          "1 ensemble"
+        ]
+      },
+      "regular": 44.99,
+      "off": 9,
+      "price": 35.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1901588": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "FRYE",
+          "Arctic Luxe throw",
+          "1 each"
+        ],
+        "fr": [
+          "FRYE",
+          "jeté Arctic Luxe",
+          "1 unité"
+        ]
+      },
+      "regular": 49.99,
+      "off": 20,
+      "price": 29.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1901841": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "GreenPan",
+          "all-in-one fryer",
+          "6.5 qt"
+        ],
+        "fr": [
+          "GreenPan",
+          "poêle à frire tout-en-un",
+          "6,5 pintes"
+        ]
+      },
+      "regular": 79.99,
+      "off": 20,
+      "price": 59.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1983493": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "NuWave",
+          "OptiFlavor temperature-control brewing mug",
+          "414 ml"
+        ],
+        "fr": [
+          "NuWave",
+          "tasse à température contrôlée OptiFlavor",
+          "414 ml"
+        ]
+      },
+      "regular": 149.99,
+      "off": 30,
+      "price": 119.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1984737": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "RE:NK",
+          "Cell to Cell firming cream",
+          "50 ml"
+        ],
+        "fr": [
+          "RE:NK",
+          "crème raffermissante Cell to Cell",
+          "50 ml"
+        ]
+      },
+      "regular": 69.99,
+      "off": 15,
+      "price": 54.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1984740": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "RE:NK",
+          "Cell to Cell essence",
+          "70 ml"
+        ],
+        "fr": [
+          "RE:NK",
+          "essence Cell to Cell",
+          "70 ml"
+        ]
+      },
+      "regular": 69.99,
+      "off": 15,
+      "price": 54.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2012768": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Heatfit",
+          "heated cross-country mittens",
+          "1 pair"
+        ],
+        "fr": [
+          "Heatfit",
+          "mitaines chauffantes de ski de fond",
+          "1 paire"
+        ]
+      },
+      "regular": 59.99,
+      "off": 10,
+      "price": 49.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "NB",
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2050981": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Brondell",
+          "Swash CL150 non-electric bidet seat",
+          "1 each"
+        ],
+        "fr": [
+          "Brondell",
+          "siège de toilette bidet Swash CL150 non électrique",
+          "1 unité"
+        ]
+      },
+      "regular": 89.99,
+      "off": 20,
+      "price": 69.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2055594": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Midea",
+          "dual control hot pot & griller set",
+          "6.5 qt"
+        ],
+        "fr": [
+          "Midea",
+          "ensemble hot pot et gril à double commande",
+          "6,5 pintes"
+        ]
+      },
+      "regular": 129.99,
+      "off": 30,
+      "price": 99.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2086905": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nexxus",
+          "Therappe shampoo & Humectress conditioner set",
+          "2 x 1 L"
+        ],
+        "fr": [
+          "Nexxus",
+          "shampooing Therappe et revitalisant Humectress",
+          "2 x 1 L"
+        ]
+      },
+      "regular": 34.99,
+      "off": 9,
+      "price": 25.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2101014": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "NHL",
+          "Toronto Maple Leafs throw blanket",
+          "1 each"
+        ],
+        "fr": [
+          "NHL",
+          "jeté des Maple Leafs de Toronto",
+          "1 unité"
+        ]
+      },
+      "regular": 29.99,
+      "off": 10,
+      "price": 19.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2226148": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Crock-Pot",
+          "slow cooker with travel bag",
+          "7 qt"
+        ],
+        "fr": [
+          "Crock-Pot",
+          "mijoteuse avec sac isotherme",
+          "7 pintes"
+        ]
+      },
+      "regular": 69.99,
+      "off": 20,
+      "price": 49.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2707730": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "LullaBaby",
+          "doll & stroller set",
+          "1 set"
+        ],
+        "fr": [
+          "LullaBaby",
+          "ensemble poupée et poussette",
+          "1 ensemble"
+        ]
+      },
+      "regular": 49.99,
+      "off": 10,
+      "price": 39.99,
+      "exp": "2026-12-24",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3299999": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Philips",
+          "all-in-one trimmer 9000 Series",
+          "23 attachments"
+        ],
+        "fr": [
+          "Philips",
+          "tondeuse tout-en-un série 9000",
+          "23 accessoires"
+        ]
+      },
+      "regular": 49.99,
+      "off": 10,
+      "price": 39.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3872278": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Dreame",
+          "Glint high-speed hair dryer",
+          "1 each"
+        ],
+        "fr": [
+          "Dreame",
+          "sèche-cheveux haute vitesse Glint",
+          "1 unité"
+        ]
+      },
+      "regular": 89.99,
+      "off": 20,
+      "price": 69.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3916627": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Vitamix",
+          "Alta Pro blender",
+          "1 each"
+        ],
+        "fr": [
+          "Vitamix",
+          "mélangeur Alta Pro",
+          "1 unité"
+        ]
+      },
+      "regular": 499.99,
+      "off": 100,
+      "price": 399.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

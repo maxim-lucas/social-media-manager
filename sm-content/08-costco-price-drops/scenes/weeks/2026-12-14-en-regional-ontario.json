@@ -1,0 +1,105 @@
+{
+  "_note": "Hidden in Ontario, English, for the provinces outside Quebec, built 2026-12-14 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Hidden in Ontario",
+        "fr": "Cachés en Ontario"
+      },
+      "items": [
+        "2101015",
+        "2486572",
+        "361562"
+      ]
+    }
+  ],
+  "items": {
+    "361562": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Brandt",
+          "naturally smoked kolbassa & sausage",
+          "1 kg"
+        ],
+        "fr": [
+          "Brandt",
+          "kolbassa fumée naturellement",
+          "1 kg"
+        ]
+      },
+      "regular": 14.99,
+      "off": 4,
+      "price": 10.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2101015": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "NHL",
+          "Ottawa Senators throw blanket",
+          "1 each"
+        ],
+        "fr": [
+          "NHL",
+          "jeté des Sénateurs d'Ottawa",
+          "1 unité"
+        ]
+      },
+      "regular": 29.99,
+      "off": 10,
+      "price": 19.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2486572": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pepsi Zero Sugar",
+          "cherry soda cans",
+          "355 mL"
+        ],
+        "fr": [
+          "Pepsi Zéro sucre",
+          "cannettes de soda cerise",
+          "355 mL"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

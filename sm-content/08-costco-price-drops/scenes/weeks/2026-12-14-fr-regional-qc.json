@@ -1,0 +1,183 @@
+{
+  "_note": "Only in Quebec, French, for Quebec, built 2026-12-14 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Only in Quebec",
+        "fr": "Seulement au Québec"
+      },
+      "items": [
+        "530732",
+        "852",
+        "1883353",
+        "104847",
+        "104848",
+        "383526"
+      ]
+    }
+  ],
+  "items": {
+    "852": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kraft",
+          "processed cheese slices, ribbon",
+          "2 kg"
+        ],
+        "fr": [
+          "Kraft",
+          "tranches de fromage fondu en ruban",
+          "2 kg"
+        ]
+      },
+      "regular": 23.99,
+      "off": 5,
+      "price": 18.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "104847": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kirkland Signature",
+          "sliced bacon",
+          "4 x 500 g"
+        ],
+        "fr": [
+          "Kirkland Signature",
+          "bacon tranché",
+          "4 x 500 g"
+        ]
+      },
+      "regular": 17.99,
+      "off": 3,
+      "price": 14.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "104848": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kirkland Signature",
+          "low salt bacon",
+          "4 x 500 g"
+        ],
+        "fr": [
+          "Kirkland Signature",
+          "bacon tranché faible en sodium",
+          "4 x 500 g"
+        ]
+      },
+      "regular": 17.99,
+      "off": 3,
+      "price": 14.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "383526": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "St Méthode",
+          "Grandmother's bread",
+          "2 x 600 g"
+        ],
+        "fr": [
+          "St Méthode",
+          "pain Grand-mère",
+          "2 x 600 g"
+        ]
+      },
+      "regular": 7.49,
+      "off": 2,
+      "price": 5.49,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "530732": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "hydraSense",
+          "gentle mist nasal spray",
+          "2 x 210 ml"
+        ],
+        "fr": [
+          "hydraSense",
+          "vaporisateur nasal doux",
+          "2 x 210 ml"
+        ]
+      },
+      "regular": 27.99,
+      "off": 6,
+      "price": 21.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-14",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1883353": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "duBreton",
+          "certified humane cooked ham slices",
+          "2 x 400 g"
+        ],
+        "fr": [
+          "duBreton",
+          "jambon cuit tranché bien-être animal",
+          "2 x 400 g"
+        ]
+      },
+      "regular": 13.99,
+      "off": 4,
+      "price": 9.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}
