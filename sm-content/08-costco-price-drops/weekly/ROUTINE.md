@@ -65,7 +65,7 @@ open issue has that title; add a comment instead), stop, and leave master untouc
    - **Sunday:** stop.
 2. **Setup:** `git pull`, `npm ci`, `npx playwright install chromium`.
 3. **Has the harvest settled?** Read `<pack>/weekly/snapshots/<monday>.settled.json` (for a top-up, `D.settled.json`: step 1 already checked it) (`git pull` first).
-   - **Present, `"ready"` false:** stop: the next hourly fire tries again.
+   - **Present, `"ready"` false:** (2026-12-14: nothing re-polled, so the week was never built.) If the file's commit is older than 20 min, request a fresh poll exactly as in the next bullet (empty commit, push `snapshot-request/<ts>`); the job itself now re-polls every 5 min on Mondays. Then stop: the next hourly fire reads the result.
    - **Missing (2026-11-30, the cron never fires on its own two Mondays running):** do not wait for GitHub's cron. Request the snapshot
      yourself: `git commit --allow-empty -m "snapshot request" && git push origin HEAD:refs/heads/snapshot-request/$(date +%s)` (**the empty commit is mandatory**: master's tip is always the bot's "harvest snapshot [skip ci]" commit and GitHub starts no run for a push whose head commit says `[skip ci]`; that is why 2026-12-07 never got a snapshot) (any push to `snapshot-request/*` runs `weekly-snapshot.yml`,
      which writes the snapshot to master and deletes the branch). Then every 20 s for up to 6 min: `git pull`, look for the file. Found:
