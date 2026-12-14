@@ -21,21 +21,54 @@
         "1901841",
         "2226148",
         "3872278",
-        "1901588",
         "2050981",
-        "1984737",
-        "1984740",
         "1619751",
         "2012768",
         "2101014",
         "2707730",
         "3299999",
         "1898219",
-        "2086905"
+        "2086905",
+        "1985324",
+        "1717599",
+        "408123"
       ]
     }
   ],
   "items": {
+    "408123": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "hydraSense",
+          "medium stream nasal spray",
+          "2 x 210 ml"
+        ],
+        "fr": [
+          "hydraSense",
+          "jet nasal moyen",
+          "2 x 210 ml"
+        ]
+      },
+      "regular": 27.99,
+      "off": 6,
+      "price": 21.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
     "1619751": {
       "sameday": null,
       "tag": {
@@ -53,6 +86,39 @@
       "regular": 49.99,
       "off": 10,
       "price": 39.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1717599": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Bounty",
+          "Plus select-a-size paper towels",
+          "12 rolls"
+        ],
+        "fr": [
+          "Bounty",
+          "essuie-tout Plus",
+          "12 rouleaux"
+        ]
+      },
+      "regular": 32.49,
+      "off": 6.5,
+      "price": 25.99,
       "exp": "2026-12-20",
       "seen": "2026-12-14",
       "provinces": [
@@ -124,39 +190,6 @@
       "bizOnly": [],
       "exceptions": {}
     },
-    "1901588": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "FRYE",
-          "Arctic Luxe throw",
-          "1 each"
-        ],
-        "fr": [
-          "FRYE",
-          "jeté Arctic Luxe",
-          "1 unité"
-        ]
-      },
-      "regular": 49.99,
-      "off": 20,
-      "price": 29.99,
-      "exp": "2026-12-27",
-      "seen": "2026-12-14",
-      "provinces": [
-        "AB",
-        "BC",
-        "MB",
-        "NB",
-        "NL",
-        "NS",
-        "ON",
-        "QC",
-        "SK"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
     "1901841": {
       "sameday": null,
       "tag": {
@@ -217,56 +250,35 @@
       "bizOnly": [],
       "exceptions": {}
     },
-    "1984737": {
+    "1985324": {
       "sameday": null,
       "tag": {
         "en": [
-          "RE:NK",
-          "Cell to Cell firming cream",
-          "50 ml"
+          "Duracell",
+          "5000L tri-powered lantern",
+          "1 each"
         ],
         "fr": [
-          "RE:NK",
-          "crème raffermissante Cell to Cell",
-          "50 ml"
+          "Duracell",
+          "lanterne 5000 lumens à triple alimentation",
+          "1 unité"
         ]
       },
-      "regular": 69.99,
-      "off": 15,
-      "price": 54.99,
-      "exp": "2026-12-27",
+      "regular": 34.99,
+      "off": 7,
+      "price": 27.99,
+      "exp": "2026-12-20",
       "seen": "2026-12-14",
       "provinces": [
         "AB",
         "BC",
-        "ON"
-      ],
-      "bizOnly": [],
-      "exceptions": {}
-    },
-    "1984740": {
-      "sameday": null,
-      "tag": {
-        "en": [
-          "RE:NK",
-          "Cell to Cell essence",
-          "70 ml"
-        ],
-        "fr": [
-          "RE:NK",
-          "essence Cell to Cell",
-          "70 ml"
-        ]
-      },
-      "regular": 69.99,
-      "off": 15,
-      "price": 54.99,
-      "exp": "2026-12-27",
-      "seen": "2026-12-14",
-      "provinces": [
-        "AB",
-        "BC",
-        "ON"
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
       ],
       "bizOnly": [],
       "exceptions": {}
