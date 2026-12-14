@@ -1,0 +1,587 @@
+{
+  "_note": "Grocery, French, for Quebec, built 2026-12-14 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "493389",
+        "131125",
+        "1363855",
+        "1722180",
+        "2151330",
+        "1153876",
+        "1486572",
+        "1727798",
+        "1986019",
+        "2081156",
+        "2108240",
+        "308636",
+        "310062",
+        "312787",
+        "312806",
+        "312853",
+        "82437",
+        "1270656"
+      ]
+    }
+  ],
+  "items": {
+    "82437": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Bergeron",
+          "classic firm ripened cheese",
+          "2 x 500 g"
+        ],
+        "fr": [
+          "Bergeron",
+          "fromage Classique à pâte ferme",
+          "2 x 500 g"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "131125": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nanuk",
+          "smoked coho salmon",
+          "454 g"
+        ],
+        "fr": [
+          "Nanuk",
+          "saumon coho fumé",
+          "454 g"
+        ]
+      },
+      "regular": 24.99,
+      "off": 5,
+      "price": 19.99,
+      "exp": "2026-12-16",
+      "seen": "2026-12-14",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "308636": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Crush",
+          "rainbow pack soda cans",
+          "32 x 355 ml"
+        ],
+        "fr": [
+          "Crush",
+          "boisson gazeuse saveurs variées",
+          "32 x 355 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "310062": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pepsi",
+          "soda cans",
+          "32 x 355 ml"
+        ],
+        "fr": [
+          "Pepsi",
+          "boisson gazeuse en canettes",
+          "32 x 355 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "312787": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pepsi",
+          "Diet soda cans",
+          "32 x 355 ml"
+        ],
+        "fr": [
+          "Pepsi",
+          "boisson gazeuse Diète en canettes",
+          "32 x 355 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "312806": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "7UP",
+          "soft drink cans",
+          "32 x 355 ml"
+        ],
+        "fr": [
+          "7UP",
+          "boisson gazeuse en canettes",
+          "32 x 355 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "312853": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "7UP",
+          "Zero Sugar soft drink cans",
+          "32 x 355 ml"
+        ],
+        "fr": [
+          "7UP",
+          "boisson gazeuse Zéro sucre en canettes",
+          "32 x 355 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "493389": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Lavazza",
+          "Qualità Oro whole bean coffee, medium roast",
+          "1 kg"
+        ],
+        "fr": [
+          "Lavazza",
+          "café en grains Qualità Oro, torréfaction moyenne",
+          "1 kg"
+        ]
+      },
+      "regular": 28.99,
+      "off": 6,
+      "price": 22.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1153876": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Dr Pepper",
+          "Zero soda cans",
+          "32 x 355 ml"
+        ],
+        "fr": [
+          "Dr Pepper",
+          "boisson Zéro sucre en canettes",
+          "32 x 355 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1270656": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Brookside",
+          "dark chocolate variety pack",
+          "40 x 20 g"
+        ],
+        "fr": [
+          "Brookside",
+          "chocolat noir, saveurs variées",
+          "40 x 20 g"
+        ]
+      },
+      "regular": 16.99,
+      "off": 3.5,
+      "price": 13.49,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1363855": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kirkland Signature",
+          "variety dessert bars",
+          "32 bars"
+        ],
+        "fr": [
+          "Kirkland Signature",
+          "barres de dessert variées",
+          "32 barres"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2026-12-17",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1486572": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Pepsi",
+          "Zero Sugar cans",
+          "32 x 355 ml"
+        ],
+        "fr": [
+          "Pepsi",
+          "Zéro sucre en canettes",
+          "32 x 355 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1722180": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Freybe",
+          "assorted gourmet salami",
+          "3 x 375 g"
+        ],
+        "fr": [
+          "Freybe",
+          "salami gourmet assorti",
+          "3 x 375 g"
+        ]
+      },
+      "regular": 23.99,
+      "off": 5,
+      "price": 18.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1727798": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Puravida",
+          "fire roasted vegetable primavera",
+          "1.5 kg"
+        ],
+        "fr": [
+          "Puravida",
+          "légumes primavera grillés à la flamme",
+          "1,5 kg"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1986019": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Mountain Dew",
+          "variety pack soda cans",
+          "32 x 355 ml"
+        ],
+        "fr": [
+          "Mountain Dew",
+          "assortiment de canettes",
+          "32 x 355 ml"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "BC",
+        "NB",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2081156": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "ChocXO",
+          "milk chocolate cookie butter cups",
+          "420 g"
+        ],
+        "fr": [
+          "ChocXO",
+          "coupelles de chocolat au lait et beurre de biscuit",
+          "420 g"
+        ]
+      },
+      "regular": 15.99,
+      "off": 4,
+      "price": 11.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2108240": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "O'Sole Mio",
+          "mushroom & truffle ravioli",
+          "2 x 400 g"
+        ],
+        "fr": [
+          "O'Sole Mio",
+          "raviolis aux champignons et à la truffe",
+          "2 x 400 g"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2151330": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olivia",
+          "marinated butterfly shrimp",
+          "700 g"
+        ],
+        "fr": [
+          "Olivia",
+          "crevettes papillon marinées",
+          "700 g"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-17",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}

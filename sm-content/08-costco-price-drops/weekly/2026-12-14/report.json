@@ -1,0 +1,46 @@
+{
+  "monday": "2026-12-14",
+  "built": [
+    {
+      "name": "2026-12-14-en-tech",
+      "items": 3
+    },
+    {
+      "name": "2026-12-14-en-grocery",
+      "items": 18
+    },
+    {
+      "name": "2026-12-14-en-home",
+      "items": 18
+    },
+    {
+      "name": "2026-12-14-fr-tech",
+      "items": 3
+    },
+    {
+      "name": "2026-12-14-fr-grocery",
+      "items": 18
+    },
+    {
+      "name": "2026-12-14-fr-home",
+      "items": 18
+    },
+    {
+      "name": "2026-12-14-fr-regional-qc",
+      "items": 6
+    },
+    {
+      "name": "2026-12-14-en-regional-ontario",
+      "items": 3
+    },
+    {
+      "name": "2026-12-14-en-bc-grocery",
+      "items": 9
+    },
+    {
+      "name": "2026-12-14-fr-bc-grocery",
+      "items": 9
+    }
+  ],
+  "skipped": []
+}

@@ -1,0 +1,601 @@
+{
+  "monday": "2026-12-14",
+  "timezone": "America/Toronto",
+  "slots": [
+    {
+      "id": "2026-12-14-carousel-grocery-en",
+      "date": "2026-12-14",
+      "time": "08:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "grocery",
+      "asap": true,
+      "earliest": "08:00",
+      "latest": "14:30",
+      "assets": [
+        "media/2026-12-14-carousel-grocery-en/01.jpg",
+        "media/2026-12-14-carousel-grocery-en/02.jpg",
+        "media/2026-12-14-carousel-grocery-en/03.jpg",
+        "media/2026-12-14-carousel-grocery-en/04.jpg",
+        "media/2026-12-14-carousel-grocery-en/05.jpg",
+        "media/2026-12-14-carousel-grocery-en/06.jpg",
+        "media/2026-12-14-carousel-grocery-en/07.jpg",
+        "media/2026-12-14-carousel-grocery-en/08.jpg",
+        "media/2026-12-14-carousel-grocery-en/09.jpg",
+        "media/2026-12-14-carousel-grocery-en/10.jpg",
+        "media/2026-12-14-carousel-grocery-en/11.jpg",
+        "media/2026-12-14-carousel-grocery-en/12.jpg",
+        "media/2026-12-14-carousel-grocery-en/13.jpg",
+        "media/2026-12-14-carousel-grocery-en/14.jpg",
+        "media/2026-12-14-carousel-grocery-en/15.jpg",
+        "media/2026-12-14-carousel-grocery-en/16.jpg",
+        "media/2026-12-14-carousel-grocery-en/17.jpg",
+        "media/2026-12-14-carousel-grocery-en/18.jpg",
+        "media/2026-12-14-carousel-grocery-en/19.jpg",
+        "media/2026-12-14-carousel-grocery-en/20.jpg"
+      ],
+      "caption": {
+        "instagram": "18 Costco grocery prices just dropped: $76.50 to claim back if you bought them 🛒\n\nLavazza Qualità Oro coffee leads at $6 back, then Nanuk smoked salmon at $5. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first one ends Dec 16.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "18 Costco grocery prices just dropped: $76.50 to claim back if you bought them 🛒\n\nLavazza Qualità Oro coffee leads at $6 back, then Nanuk smoked salmon at $5. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first one ends Dec 16.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-14-carousel-grocery-fr",
+      "date": "2026-12-14",
+      "time": "09:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "grocery",
+      "asap": true,
+      "earliest": "09:15",
+      "latest": "15:45",
+      "assets": [
+        "media/2026-12-14-carousel-grocery-fr/01.jpg",
+        "media/2026-12-14-carousel-grocery-fr/02.jpg",
+        "media/2026-12-14-carousel-grocery-fr/03.jpg",
+        "media/2026-12-14-carousel-grocery-fr/04.jpg",
+        "media/2026-12-14-carousel-grocery-fr/05.jpg",
+        "media/2026-12-14-carousel-grocery-fr/06.jpg",
+        "media/2026-12-14-carousel-grocery-fr/07.jpg",
+        "media/2026-12-14-carousel-grocery-fr/08.jpg",
+        "media/2026-12-14-carousel-grocery-fr/09.jpg",
+        "media/2026-12-14-carousel-grocery-fr/10.jpg",
+        "media/2026-12-14-carousel-grocery-fr/11.jpg",
+        "media/2026-12-14-carousel-grocery-fr/12.jpg",
+        "media/2026-12-14-carousel-grocery-fr/13.jpg",
+        "media/2026-12-14-carousel-grocery-fr/14.jpg",
+        "media/2026-12-14-carousel-grocery-fr/15.jpg",
+        "media/2026-12-14-carousel-grocery-fr/16.jpg",
+        "media/2026-12-14-carousel-grocery-fr/17.jpg",
+        "media/2026-12-14-carousel-grocery-fr/18.jpg",
+        "media/2026-12-14-carousel-grocery-fr/19.jpg",
+        "media/2026-12-14-carousel-grocery-fr/20.jpg"
+      ],
+      "caption": {
+        "instagram": "18 baisses à l'épicerie Costco, 76,50 $ à réclamer 🛒\n\nLe café Lavazza Qualità Oro mène avec 6 $, suivi du saumon fumé Nanuk à 5 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour voir chaque baisse, la première se termine le 16 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "18 baisses à l'épicerie Costco, 76,50 $ à réclamer 🛒\n\nLe café Lavazza Qualità Oro mène avec 6 $, suivi du saumon fumé Nanuk à 5 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour voir chaque baisse, la première se termine le 16 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-14-reel-grocery-en",
+      "date": "2026-12-14",
+      "time": "19:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "grocery",
+      "assets": [
+        "reels/grocery-en.mp4"
+      ],
+      "cover": "reels/grocery-en-cover.jpg",
+      "caption": {
+        "instagram": "18 Costco grocery prices just dropped: $76.50 to claim back if you bought them 🛒\n\nLavazza Qualità Oro coffee leads at $6 back, then Nanuk smoked salmon at $5. Paid full price in the last 30 days? Claim the difference at the store, the store decides. The first one ends Dec 16, most run to Dec 20.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "18 Costco grocery prices just dropped: $76.50 to claim back if you bought them 🛒\n\nLavazza Qualità Oro coffee leads at $6 back, then Nanuk smoked salmon at $5. Paid full price in the last 30 days? Claim the difference at the store, the store decides. The first one ends Dec 16, most run to Dec 20.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-14-reel-grocery-fr",
+      "date": "2026-12-14",
+      "time": "20:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "grocery",
+      "assets": [
+        "reels/grocery-fr.mp4"
+      ],
+      "cover": "reels/grocery-fr-cover.jpg",
+      "caption": {
+        "instagram": "18 baisses à l'épicerie Costco, 76,50 $ à réclamer 🛒\n\nLe café Lavazza Qualità Oro mène avec 6 $, suivi du saumon fumé Nanuk à 5 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. La première se termine le 16 décembre, la plupart le 20.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "18 baisses à l'épicerie Costco, 76,50 $ à réclamer 🛒\n\nLe café Lavazza Qualità Oro mène avec 6 $, suivi du saumon fumé Nanuk à 5 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. La première se termine le 16 décembre, la plupart le 20.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-15-carousel-tech-en",
+      "date": "2026-12-15",
+      "time": "12:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "tech",
+      "assets": [
+        "media/2026-12-15-carousel-tech-en/01.jpg",
+        "media/2026-12-15-carousel-tech-en/02.jpg",
+        "media/2026-12-15-carousel-tech-en/03.jpg",
+        "media/2026-12-15-carousel-tech-en/04.jpg",
+        "media/2026-12-15-carousel-tech-en/05.jpg"
+      ],
+      "caption": {
+        "instagram": "3 Costco tech prices just dropped: $550 to claim back, $400 on one ASUS laptop 💻\n\nThe ASUS Zenbook 14 OLED leads at $400 back, then the JBL PartyBox Club 120 at $100. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first ones end Dec 27.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "3 Costco tech prices just dropped: $550 to claim back, $400 on one ASUS laptop 💻\n\nThe ASUS Zenbook 14 OLED leads at $400 back, then the JBL PartyBox Club 120 at $100. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first ones end Dec 27.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-15-carousel-tech-fr",
+      "date": "2026-12-15",
+      "time": "13:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "tech",
+      "assets": [
+        "media/2026-12-15-carousel-tech-fr/01.jpg",
+        "media/2026-12-15-carousel-tech-fr/02.jpg",
+        "media/2026-12-15-carousel-tech-fr/03.jpg",
+        "media/2026-12-15-carousel-tech-fr/04.jpg",
+        "media/2026-12-15-carousel-tech-fr/05.jpg"
+      ],
+      "caption": {
+        "instagram": "3 baisses techno chez Costco : 550 $ à réclamer, dont 400 $ sur un portable ASUS 💻\n\nL'ASUS Zenbook 14 OLED mène avec 400 $, suivi du haut-parleur JBL PartyBox Club 120 à 100 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour voir chaque baisse, les premières se terminent le 27 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "3 baisses techno chez Costco : 550 $ à réclamer, dont 400 $ sur un portable ASUS 💻\n\nL'ASUS Zenbook 14 OLED mène avec 400 $, suivi du haut-parleur JBL PartyBox Club 120 à 100 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour voir chaque baisse, les premières se terminent le 27 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-15-reel-tech-en",
+      "date": "2026-12-15",
+      "time": "20:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "tech",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-15-reel-tech-fr",
+      "date": "2026-12-15",
+      "time": "21:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "tech",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-16-carousel-home-en",
+      "date": "2026-12-16",
+      "time": "08:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "home",
+      "assets": [
+        "media/2026-12-16-carousel-home-en/01.jpg",
+        "media/2026-12-16-carousel-home-en/02.jpg",
+        "media/2026-12-16-carousel-home-en/03.jpg",
+        "media/2026-12-16-carousel-home-en/04.jpg",
+        "media/2026-12-16-carousel-home-en/05.jpg",
+        "media/2026-12-16-carousel-home-en/06.jpg",
+        "media/2026-12-16-carousel-home-en/07.jpg",
+        "media/2026-12-16-carousel-home-en/08.jpg",
+        "media/2026-12-16-carousel-home-en/09.jpg",
+        "media/2026-12-16-carousel-home-en/10.jpg",
+        "media/2026-12-16-carousel-home-en/11.jpg",
+        "media/2026-12-16-carousel-home-en/12.jpg",
+        "media/2026-12-16-carousel-home-en/13.jpg",
+        "media/2026-12-16-carousel-home-en/14.jpg",
+        "media/2026-12-16-carousel-home-en/15.jpg",
+        "media/2026-12-16-carousel-home-en/16.jpg",
+        "media/2026-12-16-carousel-home-en/17.jpg",
+        "media/2026-12-16-carousel-home-en/18.jpg",
+        "media/2026-12-16-carousel-home-en/19.jpg",
+        "media/2026-12-16-carousel-home-en/20.jpg"
+      ],
+      "caption": {
+        "instagram": "18 Costco home prices just dropped: $347.50 to claim back, $100 on the Vitamix alone 🏠\n\nThe Vitamix Alta Pro blender leads at $100 back, then the NuWave brewing mug at $30. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first ones end Dec 20.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "18 Costco home prices just dropped: $347.50 to claim back, $100 on the Vitamix alone 🏠\n\nThe Vitamix Alta Pro blender leads at $100 back, then the NuWave brewing mug at $30. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Swipe for every drop, the first ones end Dec 20.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-16-carousel-home-fr",
+      "date": "2026-12-16",
+      "time": "09:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "home",
+      "assets": [
+        "media/2026-12-16-carousel-home-fr/01.jpg",
+        "media/2026-12-16-carousel-home-fr/02.jpg",
+        "media/2026-12-16-carousel-home-fr/03.jpg",
+        "media/2026-12-16-carousel-home-fr/04.jpg",
+        "media/2026-12-16-carousel-home-fr/05.jpg",
+        "media/2026-12-16-carousel-home-fr/06.jpg",
+        "media/2026-12-16-carousel-home-fr/07.jpg",
+        "media/2026-12-16-carousel-home-fr/08.jpg",
+        "media/2026-12-16-carousel-home-fr/09.jpg",
+        "media/2026-12-16-carousel-home-fr/10.jpg",
+        "media/2026-12-16-carousel-home-fr/11.jpg",
+        "media/2026-12-16-carousel-home-fr/12.jpg",
+        "media/2026-12-16-carousel-home-fr/13.jpg",
+        "media/2026-12-16-carousel-home-fr/14.jpg",
+        "media/2026-12-16-carousel-home-fr/15.jpg",
+        "media/2026-12-16-carousel-home-fr/16.jpg",
+        "media/2026-12-16-carousel-home-fr/17.jpg",
+        "media/2026-12-16-carousel-home-fr/18.jpg",
+        "media/2026-12-16-carousel-home-fr/19.jpg",
+        "media/2026-12-16-carousel-home-fr/20.jpg"
+      ],
+      "caption": {
+        "instagram": "18 baisses maison et plus chez Costco : 347,50 $ à réclamer, dont 100 $ sur le Vitamix 🏠\n\nLe mélangeur Vitamix Alta Pro mène avec 100 $, suivi de la tasse chauffante NuWave à 30 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour voir chaque baisse, les premières se terminent le 20 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "18 baisses maison et plus chez Costco : 347,50 $ à réclamer, dont 100 $ sur le Vitamix 🏠\n\nLe mélangeur Vitamix Alta Pro mène avec 100 $, suivi de la tasse chauffante NuWave à 30 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Glissez pour voir chaque baisse, les premières se terminent le 20 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-16-reel-home-en",
+      "date": "2026-12-16",
+      "time": "19:30",
+      "lang": "en",
+      "kind": "reel",
+      "key": "home",
+      "assets": [
+        "reels/home-en.mp4"
+      ],
+      "cover": "reels/home-en-cover.jpg",
+      "caption": {
+        "instagram": "18 Costco home prices just dropped: $347.50 to claim back, $100 on the Vitamix alone 🏠\n\nThe Vitamix Alta Pro blender leads at $100 back, then the NuWave brewing mug at $30. Paid full price in the last 30 days? Claim the difference at the store, the store decides. The first ones end Dec 20.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "18 Costco home prices just dropped: $347.50 to claim back, $100 on the Vitamix alone 🏠\n\nThe Vitamix Alta Pro blender leads at $100 back, then the NuWave brewing mug at $30. Paid full price in the last 30 days? Claim the difference at the store, the store decides. The first ones end Dec 20.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-16-reel-home-fr",
+      "date": "2026-12-16",
+      "time": "20:45",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "home",
+      "assets": [
+        "reels/home-fr.mp4"
+      ],
+      "cover": "reels/home-fr-cover.jpg",
+      "caption": {
+        "instagram": "18 baisses maison et plus chez Costco : 347,50 $ à réclamer, dont 100 $ sur le Vitamix 🏠\n\nLe mélangeur Vitamix Alta Pro mène avec 100 $, suivi de la tasse chauffante NuWave à 30 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Les premières se terminent le 20 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "18 baisses maison et plus chez Costco : 347,50 $ à réclamer, dont 100 $ sur le Vitamix 🏠\n\nLe mélangeur Vitamix Alta Pro mène avec 100 $, suivi de la tasse chauffante NuWave à 30 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Les premières se terminent le 20 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-17-carousel-bc-grocery-en",
+      "date": "2026-12-17",
+      "time": "06:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "bc-grocery",
+      "assets": [
+        "media/2026-12-17-carousel-bc-grocery-en/01.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/02.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/03.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/04.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/05.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/06.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/07.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/08.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/09.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/10.jpg",
+        "media/2026-12-17-carousel-bc-grocery-en/11.jpg"
+      ],
+      "caption": {
+        "instagram": "9 Costco Business Centre grocery prices just dropped: $37 to claim back 🛒\n\nHP steak sauce leads at $7 back, then Kraft Rancher's Choice dressing at $6. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Costco Business Centre prices only. Swipe for every drop, the first one ends Dec 16.\n\nFollow @priceback.ca for next week's drops. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "9 Costco Business Centre grocery prices just dropped: $37 to claim back 🛒\n\nHP steak sauce leads at $7 back, then Kraft Rancher's Choice dressing at $6. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Costco Business Centre prices only. Swipe for every drop, the first one ends Dec 16.\n\nFollow this page for next week's drops.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-17-carousel-bc-grocery-fr",
+      "date": "2026-12-17",
+      "time": "07:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "bc-grocery",
+      "assets": [
+        "media/2026-12-17-carousel-bc-grocery-fr/01.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/02.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/03.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/04.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/05.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/06.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/07.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/08.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/09.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/10.jpg",
+        "media/2026-12-17-carousel-bc-grocery-fr/11.jpg"
+      ],
+      "caption": {
+        "instagram": "9 baisses à l'épicerie des centres d'affaires Costco : 37 $ à réclamer 🛒\n\nLa sauce à bifteck HP mène avec 7 $, suivie de la vinaigrette campagne Kraft à 6 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Prix des centres d'affaires Costco seulement. Glissez pour voir chaque baisse, la première se termine le 16 décembre.\n\nSuivez @priceback.ca pour les baisses de la semaine prochaine. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "9 baisses à l'épicerie des centres d'affaires Costco : 37 $ à réclamer 🛒\n\nLa sauce à bifteck HP mène avec 7 $, suivie de la vinaigrette campagne Kraft à 6 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Prix des centres d'affaires Costco seulement. Glissez pour voir chaque baisse, la première se termine le 16 décembre.\n\nSuivez cette page pour les baisses de la semaine prochaine.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-17-reel-bc-grocery-en",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "bc-grocery",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-17-reel-bc-grocery-fr",
+      "date": "2026-12-17",
+      "time": "13:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "bc-grocery",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-18-reel-recap-en",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "recap",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-18-reel-recap-fr",
+      "date": "2026-12-18",
+      "time": "20:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "recap",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-19-carousel-regional-en",
+      "date": "2026-12-19",
+      "time": "09:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "regional",
+      "assets": [
+        "media/2026-12-19-carousel-regional-en/01.jpg",
+        "media/2026-12-19-carousel-regional-en/02.jpg",
+        "media/2026-12-19-carousel-regional-en/03.jpg",
+        "media/2026-12-19-carousel-regional-en/04.jpg",
+        "media/2026-12-19-carousel-regional-en/05.jpg"
+      ],
+      "caption": {
+        "instagram": "3 hidden Costco savings in Ontario only: $18 to claim back 🍁\n\nThe NHL Ottawa Senators throw leads at $10 back. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Ontario only, the first one ends Dec 20. Swipe for each one.\n\nFollow @priceback.ca for hidden savings in your region. Link in bio.\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings",
+        "facebook": "3 hidden Costco savings in Ontario only: $18 to claim back 🍁\n\nThe NHL Ottawa Senators throw leads at $10 back. Paid full price in the last 30 days? Claim the difference at the store, the store decides. Ontario only, the first one ends Dec 20. Swipe for each one.\n\nFollow this page for hidden savings in your region.\n\nApp Store: https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play: https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #PriceAdjustment #CostcoDeals #PriceBack #CanadianSavings"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-19-carousel-regional-fr",
+      "date": "2026-12-19",
+      "time": "10:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "regional",
+      "assets": [
+        "media/2026-12-19-carousel-regional-fr/01.jpg",
+        "media/2026-12-19-carousel-regional-fr/02.jpg",
+        "media/2026-12-19-carousel-regional-fr/03.jpg",
+        "media/2026-12-19-carousel-regional-fr/04.jpg",
+        "media/2026-12-19-carousel-regional-fr/05.jpg",
+        "media/2026-12-19-carousel-regional-fr/06.jpg",
+        "media/2026-12-19-carousel-regional-fr/07.jpg",
+        "media/2026-12-19-carousel-regional-fr/08.jpg"
+      ],
+      "caption": {
+        "instagram": "6 rabais cachés chez Costco au Québec seulement : 23 $ à réclamer ⚜️\n\nLe vaporisateur nasal hydraSense mène avec 6 $, suivi des tranches de fromage fondu Kraft à 5 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Au Québec seulement, glissez pour voir chaque rabais.\n\nSuivez @priceback.ca pour les rabais cachés de votre région. Lien en bio.\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec",
+        "facebook": "6 rabais cachés chez Costco au Québec seulement : 23 $ à réclamer ⚜️\n\nLe vaporisateur nasal hydraSense mène avec 6 $, suivi des tranches de fromage fondu Kraft à 5 $. Payé plein prix ces 30 derniers jours ? Réclamez la différence en magasin, c'est le magasin qui décide. Au Québec seulement, glissez pour voir chaque rabais.\n\nSuivez cette page pour les rabais cachés de votre région.\n\nApp Store : https://apps.apple.com/ca/app/priceback/id6795860374\nGoogle Play : https://play.google.com/store/apps/details?id=com.priceback\n\n#CostcoCanada #AjustementDePrix #RabaisCostco #PriceBack #EconomiesQuebec"
+      },
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "2026-12-19-reel-regional-en",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "regional",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-19-reel-regional-fr",
+      "date": "2026-12-19",
+      "time": "19:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "regional",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-20-carousel-how-to-claim-en",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "lang": "en",
+      "kind": "carousel",
+      "key": "how-to-claim",
+      "assets": [],
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-20-carousel-how-to-claim-fr",
+      "date": "2026-12-20",
+      "time": "19:15",
+      "lang": "fr",
+      "kind": "carousel",
+      "key": "how-to-claim",
+      "assets": [],
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-20-reel-how-to-claim-en",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "lang": "en",
+      "kind": "reel",
+      "key": "how-to-claim",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    },
+    {
+      "id": "2026-12-20-reel-how-to-claim-fr",
+      "date": "2026-12-20",
+      "time": "21:15",
+      "lang": "fr",
+      "kind": "reel",
+      "key": "how-to-claim",
+      "assets": [],
+      "cover": null,
+      "caption": null,
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "needs_content"
+    }
+  ]
+}

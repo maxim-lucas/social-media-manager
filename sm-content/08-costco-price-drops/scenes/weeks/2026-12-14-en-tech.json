@@ -1,0 +1,120 @@
+{
+  "_note": "TVs & tech, English, for the provinces outside Quebec, built 2026-12-14 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "TVs & tech",
+        "fr": "Télés et techno"
+      },
+      "items": [
+        "2086703",
+        "2051914",
+        "4568879"
+      ]
+    }
+  ],
+  "items": {
+    "2051914": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "JBL",
+          "PartyBox Club 120 portable speaker, white",
+          "1 each"
+        ],
+        "fr": [
+          "JBL",
+          "haut-parleur de fête PartyBox Club 120, blanc",
+          "1 unité"
+        ]
+      },
+      "regular": 499.99,
+      "off": 100,
+      "price": 399.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2086703": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "ASUS",
+          "Zenbook 14 OLED touchscreen laptop",
+          "Core Ultra 7 · 16 GB · 512 GB"
+        ],
+        "fr": [
+          "ASUS",
+          "portable tactile Zenbook 14 OLED",
+          "Core Ultra 7 · 16 Go · 512 Go"
+        ]
+      },
+      "regular": 1899.99,
+      "off": 400,
+      "price": 1499.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "4568879": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Acer",
+          "Aspire Lite 15.6 in laptop",
+          "Ryzen 3 · 8 GB · 256 GB"
+        ],
+        "fr": [
+          "Acer",
+          "portable Aspire Lite 15,6 po",
+          "Ryzen 3 · 8 Go · 256 Go"
+        ]
+      },
+      "regular": 649.99,
+      "off": 50,
+      "price": 599.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

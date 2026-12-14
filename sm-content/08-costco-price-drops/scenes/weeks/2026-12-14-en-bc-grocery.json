@@ -1,0 +1,282 @@
+{
+  "_note": "Grocery, English, for the provinces outside Quebec, built 2026-12-14 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "businessCentre": true,
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "1085121",
+        "33478",
+        "33493",
+        "131125",
+        "852",
+        "1300635",
+        "3027901",
+        "42076",
+        "1508733"
+      ]
+    }
+  ],
+  "items": {
+    "852": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kraft",
+          "processed cheese slices, ribbon",
+          "2 kg"
+        ],
+        "fr": [
+          "Kraft",
+          "tranches de fromage fondu en ruban",
+          "2 kg"
+        ]
+      },
+      "regular": 23.99,
+      "off": 5,
+      "price": 18.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "33478": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kraft",
+          "Rancher's Choice dressing",
+          "3.78 L"
+        ],
+        "fr": [
+          "Kraft",
+          "vinaigrette campagne",
+          "3,78 L"
+        ]
+      },
+      "regular": 27.99,
+      "off": 6,
+      "price": 21.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "33493": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kraft",
+          "creamy Caesar salad dressing",
+          "3.78 L"
+        ],
+        "fr": [
+          "Kraft",
+          "vinaigrette César crémeuse",
+          "3,78 L"
+        ]
+      },
+      "regular": 29.99,
+      "off": 6,
+      "price": 23.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "42076": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Knorr Bovril",
+          "beef bouillon concentrate",
+          "750 ml"
+        ],
+        "fr": [
+          "Knorr Bovril",
+          "concentré de bouillon de bœuf",
+          "750 ml"
+        ]
+      },
+      "regular": 9.99,
+      "off": 2,
+      "price": 7.99,
+      "exp": "2026-12-24",
+      "seen": "2026-12-14",
+      "provinces": [
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "131125": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nanuk",
+          "smoked coho salmon",
+          "454 g"
+        ],
+        "fr": [
+          "Nanuk",
+          "saumon coho fumé",
+          "454 g"
+        ]
+      },
+      "regular": 24.99,
+      "off": 5,
+      "price": 19.99,
+      "exp": "2026-12-16",
+      "seen": "2026-12-14",
+      "provinces": [
+        "BC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1085121": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "HP",
+          "original steak sauce",
+          "3.7 L"
+        ],
+        "fr": [
+          "HP",
+          "sauce à bifteck originale",
+          "3,7 L"
+        ]
+      },
+      "regular": 34.99,
+      "off": 7,
+      "price": 27.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1300635": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Strub's",
+          "hot & spicy banderilla skewers",
+          "2 L"
+        ],
+        "fr": [
+          "Strub's",
+          "brochettes banderilla piquantes",
+          "2 L"
+        ]
+      },
+      "regular": 11.99,
+      "off": 2.5,
+      "price": 9.49,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1508733": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Cesares",
+          "fresh peeled garlic",
+          "1.36 kg"
+        ],
+        "fr": [
+          "Cesares",
+          "ail frais pelé",
+          "1,36 kg"
+        ]
+      },
+      "regular": 8.49,
+      "off": 1.5,
+      "price": 6.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-14",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3027901": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Spring Mix",
+          "fresh salad greens",
+          "680 g"
+        ],
+        "fr": [
+          "Spring Mix",
+          "mélange printanier de laitues",
+          "680 g"
+        ]
+      },
+      "regular": 6.99,
+      "off": 2,
+      "price": 4.99,
+      "exp": "2026-12-20",
+      "seen": "2026-12-14",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}
