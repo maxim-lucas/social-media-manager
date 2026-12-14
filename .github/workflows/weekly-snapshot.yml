@@ -35,6 +35,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     permissions:
       contents: write
     steps:
@@ -54,12 +55,20 @@ jobs:
           mkdir -p "$D"
           TODAY=$(TZ=America/Toronto date +%F)
           if [ -f "$D/$TODAY.snapshot.json" ]; then echo "today's snapshot already exists."; exit 0; fi
+          DOW=$(TZ=America/Toronto date +%u)
+          # 2026-12-14: one poll said not_quiet at 07:12 Toronto and nothing ever polled again (the Monday cron is dropped and
+          # the routine only requests a snapshot when the file is MISSING), so the week was never built. On a Monday this
+          # job now keeps polling itself, every 5 min for up to 55 min, until the harvest settles or the deadline passes.
           set +e
-          node scripts/weekly/query.js --settled --deadline=12:00 > "$D/$TODAY.settled.json"
-          CODE=$?
+          for TRY in $(seq 1 12); do
+            node scripts/weekly/query.js --settled --deadline=12:00 > "$D/$TODAY.settled.json"
+            CODE=$?
+            [ "$CODE" != "3" ] && break
+            [ "$DOW" = "1" ] || break
+            echo "not ready (try $TRY), waiting 5 min"; sleep 300
+          done
           set -e
           cat "$D/$TODAY.settled.json"
-          DOW=$(TZ=America/Toronto date +%u)
           IMPORTANT=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).important)' "$D/$TODAY.settled.json")
           if [ "$CODE" = "0" ] && { [ "$DOW" = "1" ] || [ "$IMPORTANT" = "true" ]; }; then
             node scripts/weekly/query.js --snapshot="$D/$TODAY.snapshot.json"
