@@ -1,1 +1,1 @@
-{"ready":false,"reason":"missing_provinces","missing":["ON","QC","BC","AB","MB","SK","NB","NS","NL"],"today":"2026-12-15","perProvince":{},"lastCreatedAt":null,"newProducts":0,"maxNewAmount":0,"important":false}
+{"ready":false,"reason":"missing_provinces","missing":["ON","QC","BC","AB","MB","SK","NB","NS","NL"],"today":"2026-12-15","perProvince":{"AB":15,"BC":15,"MB":11,"NB":9,"NL":12,"NS":7,"ON":11,"QC":10,"SK":10},"lastCreatedAt":"2026-12-15T12:42:27.230Z","newProducts":24,"maxNewAmount":100,"important":true}
