@@ -83,6 +83,18 @@
    "900 g"
   ]
  },
+ "10256": {
+  "en": [
+   "Nescafé",
+   "Rich instant coffee",
+   "475 g"
+  ],
+  "fr": [
+   "Nescafé",
+   "café instantané, mélange riche",
+   "475 g"
+  ]
+ },
  "11079": {
   "en": [
    "Fletcher’s",
@@ -285,6 +297,18 @@
    "3,78 L"
   ]
  },
+ "33494": {
+  "en": [
+   "Golden Italian",
+   "Italian dressing",
+   "3.78 L"
+  ],
+  "fr": [
+   "Golden Italian",
+   "vinaigrette Italia",
+   "3,78 L"
+  ]
+ },
  "33991": {
   "en": [
    "Kerrygold",
@@ -345,6 +369,18 @@
    "11,8 po × 656,3 pi"
   ]
  },
+ "57554": {
+  "en": [
+   "Blueberries",
+   "fresh",
+   "510 g"
+  ],
+  "fr": [
+   "Bleuets",
+   "frais",
+   "510 g"
+  ]
+ },
  "70692": {
   "en": [
    "Swiss Knight",
@@ -391,6 +427,30 @@
    "Coffee Crisp",
    "barres de chocolat",
    "24 × 50 g"
+  ]
+ },
+ "76000": {
+  "en": [
+   "Nestlé Aero",
+   "milk chocolate bars",
+   "case, 42 g bars"
+  ],
+  "fr": [
+   "Nestlé Aero",
+   "tablettes de chocolat au lait",
+   "caisse, barres de 42 g"
+  ]
+ },
+ "80606": {
+  "en": [
+   "Snickers",
+   "chocolate candy bars",
+   "case, 52 g bars"
+  ],
+  "fr": [
+   "Snickers",
+   "barres de chocolat",
+   "caisse, barres de 52 g"
   ]
  },
  "82437": {
@@ -561,6 +621,18 @@
    "500 g"
   ]
  },
+ "169940": {
+  "en": [
+   "Cetaphil",
+   "moisturizing lotion",
+   "1 L"
+  ],
+  "fr": [
+   "Cetaphil",
+   "lotion hydratante",
+   "1 L"
+  ]
+ },
  "170600": {
   "en": [
    "Hellmann's",
@@ -631,6 +703,42 @@
    "Grand Pré",
    "lait UHT 2 % Chokéo",
    "6 × 1 L"
+  ]
+ },
+ "195047": {
+  "en": [
+   "Sensible Portions",
+   "Garden Veggie Straws",
+   "475 g"
+  ],
+  "fr": [
+   "Sensible Portions",
+   "pailles aux légumes du jardin",
+   "475 g"
+  ]
+ },
+ "197353": {
+  "en": [
+   "Collier's",
+   "Welsh cheddar",
+   "400 g"
+  ],
+  "fr": [
+   "Collier's",
+   "cheddar extra mûr",
+   "400 g"
+  ]
+ },
+ "205208": {
+  "en": [
+   "Mary's Organic",
+   "original crackers",
+   "566 g"
+  ],
+  "fr": [
+   "Mary's Organic",
+   "craquelins originaux biologiques",
+   "566 g"
   ]
  },
  "208462": {
@@ -739,6 +847,18 @@
    "450 g"
   ]
  },
+ "295371": {
+  "en": [
+   "Listerine",
+   "Total Care Zero alcohol mouthwash",
+   "3 L"
+  ],
+  "fr": [
+   "Listerine",
+   "rince-bouche Total Care Zero",
+   "2 x 1,5 L"
+  ]
+ },
  "296538": {
   "en": [
    "Renoir",
@@ -749,6 +869,18 @@
    "Renoir",
    "cœurs d'artichauts",
    "paquet de 4"
+  ]
+ },
+ "301500": {
+  "en": [
+   "Twinings",
+   "Earl Grey tea",
+   "144 ct"
+  ],
+  "fr": [
+   "Twinings",
+   "thé Earl Grey",
+   "144 sachets"
   ]
  },
  "301883": {
@@ -787,6 +919,18 @@
    "49 g"
   ]
  },
+ "304455": {
+  "en": [
+   "Lac Brome",
+   "boneless duck breasts",
+   "3 x 225 g"
+  ],
+  "fr": [
+   "Lac Brome",
+   "poitrines de canard désossées",
+   "3 x 225 g"
+  ]
+ },
  "308636": {
   "en": [
    "Crush",
@@ -797,6 +941,18 @@
    "Crush",
    "boisson gazeuse saveurs variées",
    "32 x 355 ml"
+  ]
+ },
+ "309240": {
+  "en": [
+   "Illy",
+   "Intenso bold roast ground coffee",
+   "250 g"
+  ],
+  "fr": [
+   "Illy",
+   "café moulu Intenso, torréfaction intense",
+   "250 g"
   ]
  },
  "310062": {
@@ -943,6 +1099,18 @@
    "5,2 L"
   ]
  },
+ "367154": {
+  "en": [
+   "Rio Mare",
+   "solid light tuna in olive oil",
+   "4 x 160 g"
+  ],
+  "fr": [
+   "Rio Mare",
+   "thon pâle entier à l'huile d'olive",
+   "4 x 160 g"
+  ]
+ },
  "373557": {
   "en": [
    "Java Club",
@@ -965,6 +1133,18 @@
    "Tostitos",
    "salsa moyenne",
    "2 × 1,21 L"
+  ]
+ },
+ "376221": {
+  "en": [
+   "Kraft",
+   "Greek feta & oregano dressing",
+   "3.78 L"
+  ],
+  "fr": [
+   "Kraft",
+   "vinaigrette féta grec et origan",
+   "3,78 L"
   ]
  },
  "380420": {
@@ -991,6 +1171,18 @@
    "2 x 600 g"
   ]
  },
+ "389988": {
+  "en": [
+   "Kraft",
+   "balsamic vinaigrette",
+   "3.78 L"
+  ],
+  "fr": [
+   "Kraft",
+   "vinaigrette balsamique",
+   "3,78 L"
+  ]
+ },
  "390698": {
   "en": [
    "Schaaf Foods",
@@ -1001,6 +1193,18 @@
    "Schaaf Foods",
    "gâteaux marbrés dorés",
    "375 g"
+  ]
+ },
+ "395960": {
+  "en": [
+   "Splenda",
+   "no calorie sweetener packets",
+   "1,000 ct"
+  ],
+  "fr": [
+   "Splenda",
+   "édulcorant sans calories, sachets",
+   "1 000 sachets"
   ]
  },
  "402498": {
@@ -1087,6 +1291,18 @@
    "1,36 kg"
   ]
  },
+ "427367": {
+  "en": [
+   "Philadelphia",
+   "cream cheese",
+   "500 g"
+  ],
+  "fr": [
+   "Philadelphia",
+   "fromage à la crème",
+   "2 x 500 g"
+  ]
+ },
  "427798": {
   "en": [
    "Stonemill Kitchens",
@@ -1135,6 +1351,18 @@
    "450 g"
   ]
  },
+ "458287": {
+  "en": [
+   "G.H. Cretors",
+   "Chicago popcorn mix",
+   "737 g"
+  ],
+  "fr": [
+   "G.H. Cretors",
+   "maïs soufflé mélange Chicago",
+   "737 g"
+  ]
+ },
  "493389": {
   "en": [
    "Lavazza",
@@ -1169,6 +1397,18 @@
    "hydraSense",
    "vaporisateur nasal doux",
    "2 x 210 ml"
+  ]
+ },
+ "543344": {
+  "en": [
+   "La Bourgeoise",
+   "Parmesan fondue",
+   "900 g"
+  ],
+  "fr": [
+   "La Bourgeoise",
+   "fondue au parmesan",
+   "900 g"
   ]
  },
  "610845": {
@@ -1219,6 +1459,18 @@
    "180 unités"
   ]
  },
+ "663344": {
+  "en": [
+   "Martinelli's",
+   "Gold Medal sparkling apple juice",
+   "4 x 750 mL"
+  ],
+  "fr": [
+   "Martinelli's",
+   "jus de pomme pétillant Gold Medal",
+   "4 x 750 mL"
+  ]
+ },
  "675749": {
   "en": [
    "Scotch",
@@ -1241,6 +1493,18 @@
    "Good Foods",
    "guacamole en morceaux",
    "3 × 283 g"
+  ]
+ },
+ "696214": {
+  "en": [
+   "Lay's",
+   "Classic potato chips",
+   "620 g"
+  ],
+  "fr": [
+   "Lay's",
+   "croustilles classiques",
+   "620 g"
   ]
  },
  "721318": {
@@ -1277,6 +1541,42 @@
    "Kellogg's",
    "céréales All-Bran Buds",
    "1,05 kg"
+  ]
+ },
+ "819988": {
+  "en": [
+   "Ajinomoto",
+   "yakitori chicken with Japanese-style fried rice",
+   "255 g"
+  ],
+  "fr": [
+   "Ajinomoto",
+   "poulet yakitori et riz frit japonais",
+   "255 g"
+  ]
+ },
+ "845993": {
+  "en": [
+   "Brita",
+   "pitcher replacement filters",
+   "8 ct"
+  ],
+  "fr": [
+   "Brita",
+   "filtres de rechange pour pichet",
+   "8 unités"
+  ]
+ },
+ "869351": {
+  "en": [
+   "Kirkland Signature",
+   "Belgian chocolates",
+   "570 g"
+  ],
+  "fr": [
+   "Kirkland Signature",
+   "chocolats belges assortis",
+   "570 g"
   ]
  },
  "873469": {
@@ -1477,6 +1777,18 @@
    "crus, 4 kg"
   ]
  },
+ "1068877": {
+  "en": [
+   "Golden Maple",
+   "breaded seasoned chicken breast fillets",
+   "2 kg"
+  ],
+  "fr": [
+   "Golden Maple",
+   "filets de poitrine de poulet panés assaisonnés",
+   "2 kg"
+  ]
+ },
  "1085121": {
   "en": [
    "HP",
@@ -1489,6 +1801,18 @@
    "3,7 L"
   ]
  },
+ "1091808": {
+  "en": [
+   "Café Express",
+   "single wall water cups, 3 oz",
+   "5 x 100 ct"
+  ],
+  "fr": [
+   "Café Express",
+   "gobelets à eau à paroi simple, 3 oz",
+   "5 x 100 unités"
+  ]
+ },
  "1115570": {
   "en": [
    "De’Longhi",
@@ -1497,6 +1821,30 @@
   "fr": [
    "De’Longhi",
    "radiateur à chauffage par rayonnement"
+  ]
+ },
+ "1121140": {
+  "en": [
+   "Toppits",
+   "battered haddock fillets",
+   "4.54 kg"
+  ],
+  "fr": [
+   "Toppits",
+   "filets d'aiglefin en pâte croustillante",
+   "4,54 kg"
+  ]
+ },
+ "1123839": {
+  "en": [
+   "Eurodib",
+   "heavy-duty induction cooker",
+   "single burner"
+  ],
+  "fr": [
+   "Eurodib",
+   "plaque de cuisson à induction robuste",
+   "simple"
   ]
  },
  "1127413": {
@@ -1521,6 +1869,30 @@
    "Moulin Rouge",
    "paprika",
    "1,8 kg"
+  ]
+ },
+ "1133775": {
+  "en": [
+   "Kodiak",
+   "wide mouth trigger spray bottle",
+   "32 oz"
+  ],
+  "fr": [
+   "Kodiak",
+   "vaporisateur à gâchette, goulot large",
+   "32 oz"
+  ]
+ },
+ "1134668": {
+  "en": [
+   "General Mills",
+   "Honey Nut Cheerios cereal",
+   "1.51 kg"
+  ],
+  "fr": [
+   "General Mills",
+   "céréales Cheerios au miel et aux noix",
+   "1,51 kg"
   ]
  },
  "1134671": {
@@ -1557,6 +1929,18 @@
    "mini panier de basketball Pro"
   ]
  },
+ "1145682": {
+  "en": [
+   "Scotch-Brite",
+   "lint rollers, value pack",
+   "5 ct"
+  ],
+  "fr": [
+   "Scotch-Brite",
+   "rouleaux antipeluches, format économique",
+   "5 unités"
+  ]
+ },
  "1153876": {
   "en": [
    "Dr Pepper",
@@ -1579,6 +1963,30 @@
    "Bûche de chèvre",
    "fromage de chèvre",
    "1 kg"
+  ]
+ },
+ "1155411": {
+  "en": [
+   "Goat cheese",
+   "crumbled",
+   "1 kg"
+  ],
+  "fr": [
+   "Fromage de chèvre",
+   "émietté",
+   "1 kg"
+  ]
+ },
+ "1174374": {
+  "en": [
+   "Daniel's",
+   "roasted red pepper strips",
+   "2.84 L"
+  ],
+  "fr": [
+   "Daniel's",
+   "lanières de poivron rouge grillé",
+   "2,84 L"
   ]
  },
  "1176059": {
@@ -1605,6 +2013,18 @@
    "2,84 L"
   ]
  },
+ "1188673": {
+  "en": [
+   "Président",
+   "petit brie cheese",
+   "500 g"
+  ],
+  "fr": [
+   "Président",
+   "petit brie",
+   "500 g"
+  ]
+ },
  "1218213": {
   "en": [
    "Dempster's",
@@ -1615,6 +2035,18 @@
    "Dempster's",
    "tortillas originales 10 po",
    "1,1 kg"
+  ]
+ },
+ "1218587": {
+  "en": [
+   "Swiffer",
+   "Dusters kit with handle + 28 refills",
+   "1 kit"
+  ],
+  "fr": [
+   "Swiffer",
+   "trousse d'époussetage + 28 recharges",
+   "1 trousse"
   ]
  },
  "1218715": {
@@ -1649,6 +2081,30 @@
   "fr": [
    "Hunter",
    "jeté"
+  ]
+ },
+ "1243864": {
+  "en": [
+   "Optimum Nutrition",
+   "Gold Standard whey, vanilla",
+   "80 servings"
+  ],
+  "fr": [
+   "Optimum Nutrition",
+   "protéine de lactosérum Gold Standard, vanille",
+   "80 portions"
+  ]
+ },
+ "1243880": {
+  "en": [
+   "Optimum Nutrition",
+   "Gold Standard whey, chocolate",
+   "5.64 lb"
+  ],
+  "fr": [
+   "Optimum Nutrition",
+   "protéine de lactosérum Gold Standard, chocolat",
+   "5,64 lb"
   ]
  },
  "1248039": {
@@ -1735,6 +2191,18 @@
    "40 x 20 g"
   ]
  },
+ "1273361": {
+  "en": [
+   "Kirkland Signature",
+   "flight cheese selection",
+   "822 g"
+  ],
+  "fr": [
+   "Kirkland Signature",
+   "sélection de fromages",
+   "822 g"
+  ]
+ },
  "1276212": {
   "en": [
    "Bibigo",
@@ -1759,6 +2227,18 @@
    "2,27 kg"
   ]
  },
+ "1291329": {
+  "en": [
+   "Tetley",
+   "orange pekoe tea",
+   "1,100 ct"
+  ],
+  "fr": [
+   "Tetley",
+   "thé orange pekoe",
+   "1 100 sachets"
+  ]
+ },
  "1300635": {
   "en": [
    "Strub's",
@@ -1769,6 +2249,18 @@
    "Strub's",
    "brochettes banderilla piquantes",
    "2 L"
+  ]
+ },
+ "1300890": {
+  "en": [
+   "Nador",
+   "Moulin Rouge ground cumin",
+   "2 kg"
+  ],
+  "fr": [
+   "Nador",
+   "cumin moulu Moulin Rouge",
+   "2 kg"
   ]
  },
  "1316244": {
@@ -1793,6 +2285,54 @@
    "Crystal",
    "margarine",
    "1,7 kg"
+  ]
+ },
+ "1324400": {
+  "en": [
+   "GAP",
+   "kids' cotton-blend fleece hoodie",
+   "1 each"
+  ],
+  "fr": [
+   "GAP",
+   "sweat à capuchon en molleton, enfants",
+   "1 unité"
+  ]
+ },
+ "1328446": {
+  "en": [
+   "Yupik",
+   "hulled sesame seeds",
+   "2 kg"
+  ],
+  "fr": [
+   "Yupik",
+   "graines de sésame décortiquées",
+   "2 kg"
+  ]
+ },
+ "1332139": {
+  "en": [
+   "Harvest",
+   "Ukrainian sausage rings",
+   "3 x 375 g"
+  ],
+  "fr": [
+   "Harvest",
+   "anneaux de saucisse ukrainienne",
+   "3 x 375 g"
+  ]
+ },
+ "1336416": {
+  "en": [
+   "Hertel",
+   "cherry almond disinfectant cleaner",
+   "5 L jug + 950 mL spray"
+  ],
+  "fr": [
+   "Hertel",
+   "nettoyant désinfectant cerise et amande",
+   "5 L + vaporisateur 950 mL"
   ]
  },
  "1339241": {
@@ -1831,6 +2371,18 @@
    "32 barres"
   ]
  },
+ "1374674": {
+  "en": [
+   "Béquet",
+   "caramel sea salt caramels",
+   "484 g"
+  ],
+  "fr": [
+   "Béquet",
+   "caramels au sel de mer",
+   "484 g"
+  ]
+ },
  "1376911": {
   "en": [
    "Pantene",
@@ -1853,6 +2405,30 @@
    "Pantene",
    "revitalisant 5 en 1",
    "1,13 L"
+  ]
+ },
+ "1380620": {
+  "en": [
+   "One Degree",
+   "organic gluten-free oats",
+   "2.27 kg"
+  ],
+  "fr": [
+   "One Degree",
+   "flocons d'avoine biologiques sans gluten",
+   "2,27 kg"
+  ]
+ },
+ "1384681": {
+  "en": [
+   "Webber Naturals",
+   "Extra Strength lutein 25 mg",
+   "175 ct"
+  ],
+  "fr": [
+   "Webber Naturals",
+   "lutéine extra fort 25 mg",
+   "175 unités"
   ]
  },
  "1391931": {
@@ -1891,6 +2467,18 @@
    "3 x 450 g"
   ]
  },
+ "1398162": {
+  "en": [
+   "Dove",
+   "men's antiperspirant deodorant",
+   "76 g"
+  ],
+  "fr": [
+   "Dove",
+   "déodorant antisudorifique pour hommes",
+   "5 x 76 g"
+  ]
+ },
  "1407434": {
   "en": [
    "Nongshim",
@@ -1913,6 +2501,30 @@
    "Verka",
    "ghee Desi, beurre clarifié",
    "3 kg"
+  ]
+ },
+ "1424970": {
+  "en": [
+   "Cashmere",
+   "Premium 2-ply bathroom tissue",
+   "40 ct"
+  ],
+  "fr": [
+   "Cashmere",
+   "papier hygiénique Premium 2 épaisseurs",
+   "40 unités"
+  ]
+ },
+ "1426238": {
+  "en": [
+   "Heavenly Hunks",
+   "oatmeal dark chocolate cookies",
+   "567 g"
+  ],
+  "fr": [
+   "Heavenly Hunks",
+   "biscuits avoine et chocolat noir",
+   "567 g"
   ]
  },
  "1431001": {
@@ -1963,6 +2575,18 @@
    "792 g"
   ]
  },
+ "1457015": {
+  "en": [
+   "Oral-B",
+   "Glide Advanced floss",
+   "6 x 40 m"
+  ],
+  "fr": [
+   "Oral-B",
+   "fil dentaire Glide Advanced",
+   "6 x 40 m"
+  ]
+ },
  "1461030": {
   "en": [
    "Cotton Candy",
@@ -1975,6 +2599,28 @@
    "907 g"
   ]
  },
+ "1474685": {
+  "en": [
+   "Oral-B",
+   "CrossAction Advanced soft toothbrushes",
+   "8 ct"
+  ],
+  "fr": [
+   "Oral-B",
+   "brosses à dents CrossAction souples",
+   "8 unités"
+  ]
+ },
+ "1474686": {
+  "en": [
+   "Oral-B",
+   "Max Clean toothbrushes"
+  ],
+  "fr": [
+   "Oral-B",
+   "brosses à dents Max Clean"
+  ]
+ },
  "1479186": {
   "en": [
    "Deluxe",
@@ -1985,6 +2631,18 @@
    "Deluxe",
    "paillasson grattoir",
    "24 × 39 po"
+  ]
+ },
+ "1479836": {
+  "en": [
+   "DOSE",
+   "organic ginger & turmeric shots",
+   "48 x 60 mL"
+  ],
+  "fr": [
+   "DOSE",
+   "shots gingembre et curcuma biologiques",
+   "48 x 60 mL"
   ]
  },
  "1479885": {
@@ -2021,6 +2679,18 @@
    "Pepsi",
    "Zéro sucre en canettes",
    "32 x 355 ml"
+  ]
+ },
+ "1487728": {
+  "en": [
+   "Dorfin",
+   "kraft paper shopping bags",
+   "250 ct"
+  ],
+  "fr": [
+   "Dorfin",
+   "sacs à provisions en papier kraft",
+   "250 unités"
   ]
  },
  "1489207": {
@@ -2129,6 +2799,42 @@
    "2 x très grand"
   ]
  },
+ "1552820": {
+  "en": [
+   "InnoFoods",
+   "organic grain-free keto granola",
+   "600 g"
+  ],
+  "fr": [
+   "InnoFoods",
+   "granola céto biologique sans céréales",
+   "600 g"
+  ]
+ },
+ "1553498": {
+  "en": [
+   "Rana",
+   "Maine lobster ravioli",
+   "2 x 369 g"
+  ],
+  "fr": [
+   "Rana",
+   "raviolis au homard du Maine",
+   "2 x 369 g"
+  ]
+ },
+ "1555497": {
+  "en": [
+   "Dove",
+   "sensitive skin soap bars",
+   "106 g"
+  ],
+  "fr": [
+   "Dove",
+   "pains de savon",
+   "16 x 106 g"
+  ]
+ },
  "1560100": {
   "en": [
    "Dinoflex",
@@ -2177,6 +2883,30 @@
    "1 kg"
   ]
  },
+ "1591318": {
+  "en": [
+   "Butterhead lettuce",
+   "Boston / Bibb",
+   "3 ct"
+  ],
+  "fr": [
+   "Laitue Boston",
+   "Bibb",
+   "3 unités"
+  ]
+ },
+ "1594575": {
+  "en": [
+   "Organika",
+   "liquid collagen",
+   "850 mL"
+  ],
+  "fr": [
+   "Organika",
+   "collagène liquide",
+   "850 mL"
+  ]
+ },
  "1598561": {
   "en": [
    "Elizabeth Arden",
@@ -2189,6 +2919,18 @@
    "1 unité"
   ]
  },
+ "1604923": {
+  "en": [
+   "Super Prince",
+   "cooked ham",
+   "5.4 kg"
+  ],
+  "fr": [
+   "Super Prince",
+   "jambon cuit",
+   "5,4 kg"
+  ]
+ },
  "1611189": {
   "en": [
    "La Parisienne",
@@ -2199,6 +2941,18 @@
    "La Parisienne",
    "détersif concentré eau froide",
    "7,5 L, 250 brassées"
+  ]
+ },
+ "1616000": {
+  "en": [
+   "Webber Naturals",
+   "Vitamin K2+D3",
+   "220 ct"
+  ],
+  "fr": [
+   "Webber Naturals",
+   "vitamine K2+D3",
+   "220 gélules"
   ]
  },
  "1619751": {
@@ -2297,6 +3051,18 @@
    "40 unités"
   ]
  },
+ "1630835": {
+  "en": [
+   "Skandia",
+   "Sekai knife set with sheaths",
+   "5 pieces"
+  ],
+  "fr": [
+   "Skandia",
+   "ensemble de couteaux Sekai avec protège-lames",
+   "5 pièces"
+  ]
+ },
  "1631745": {
   "en": [
    "Duracell",
@@ -2307,6 +3073,30 @@
    "Duracell",
    "piles bouton au lithium 2032",
    "12 unités"
+  ]
+ },
+ "1633408": {
+  "en": [
+   "Leanfit",
+   "organic plant-based protein, vanilla bean",
+   "2 kg"
+  ],
+  "fr": [
+   "Leanfit",
+   "protéines végétales biologiques, vanille",
+   "2 kg"
+  ]
+ },
+ "1652023": {
+  "en": [
+   "Brita",
+   "Champlain pitcher + 2 filters",
+   "2.4 L"
+  ],
+  "fr": [
+   "Brita",
+   "pichet Champlain + 2 filtres",
+   "2,4 L"
   ]
  },
  "1654338": {
@@ -2345,6 +3135,30 @@
    "80 godets"
   ]
  },
+ "1670109": {
+  "en": [
+   "Reser's",
+   "Main St. Bistro scalloped potatoes",
+   "1.13 kg"
+  ],
+  "fr": [
+   "Reser's",
+   "pommes de terre à la normande",
+   "1,13 kg"
+  ]
+ },
+ "1690373": {
+  "en": [
+   "Hisense",
+   "30 in. top-mount refrigerator",
+   "18.0 cu ft"
+  ],
+  "fr": [
+   "Hisense",
+   "réfrigérateur 30 po à congélateur en haut",
+   "18,0 pi³"
+  ]
+ },
  "1691530": {
   "en": [
    "TITAN",
@@ -2355,6 +3169,54 @@
    "Titan",
    "plats à rôtir tout usage",
    "paquet de 15"
+  ]
+ },
+ "1693120": {
+  "en": [
+   "Resto",
+   "hinged food containers, 8 x 8 in",
+   "150 ct"
+  ],
+  "fr": [
+   "Resto",
+   "contenants à charnière, 8 x 8 po",
+   "150 unités"
+  ]
+ },
+ "1700958": {
+  "en": [
+   "Systane",
+   "Ultra preservative-free eye drops",
+   "3 x 10 mL"
+  ],
+  "fr": [
+   "Systane",
+   "gouttes oculaires Ultra sans agent de conservation",
+   "3 x 10 mL"
+  ]
+ },
+ "1704110": {
+  "en": [
+   "Optimum Nutrition",
+   "Gold Standard 100% whey",
+   "2.56 kg"
+  ],
+  "fr": [
+   "Optimum Nutrition",
+   "protéine de lactosérum 100 % Gold Standard",
+   "2,56 kg"
+  ]
+ },
+ "1704815": {
+  "en": [
+   "Oral-B",
+   "CrossAction replacement brush heads",
+   "10 ct"
+  ],
+  "fr": [
+   "Oral-B",
+   "brossettes de rechange CrossAction",
+   "10 unités"
   ]
  },
  "1706807": {
@@ -2369,6 +3231,18 @@
    "4 x 170 g"
   ]
  },
+ "1708072": {
+  "en": [
+   "Lysol",
+   "Advanced disinfecting wipes",
+   "110 ct"
+  ],
+  "fr": [
+   "Lysol",
+   "lingettes désinfectantes Advanced",
+   "110 unités"
+  ]
+ },
  "1708945": {
   "en": [
    "Belcolade",
@@ -2379,6 +3253,30 @@
    "Belcolade",
    "pastilles de chocolat blanc 28 %",
    "5 kg"
+  ]
+ },
+ "1710454": {
+  "en": [
+   "Kewpie",
+   "Japanese style mayo",
+   "710 mL"
+  ],
+  "fr": [
+   "Kewpie",
+   "mayonnaise japonaise",
+   "710 mL"
+  ]
+ },
+ "1712507": {
+  "en": [
+   "Teddy Pop",
+   "and Friends lollipops",
+   "30 x 15 g"
+  ],
+  "fr": [
+   "Teddy Pop",
+   "sucettes Amis",
+   "30 x 15 g"
   ]
  },
  "1717599": {
@@ -2403,6 +3301,18 @@
    "Forest for Climate",
    "assiettes à dîner",
    "180 unités"
+  ]
+ },
+ "1720359": {
+  "en": [
+   "Dare",
+   "cracker variety pack",
+   "1.25 kg"
+  ],
+  "fr": [
+   "Dare",
+   "craquelins assortis",
+   "1,25 kg"
   ]
  },
  "1722180": {
@@ -2453,6 +3363,18 @@
    "1 ensemble"
   ]
  },
+ "1743473": {
+  "en": [
+   "Optimum Nutrition",
+   "Gold Standard whey, vanilla ice cream",
+   "2.48 kg"
+  ],
+  "fr": [
+   "Optimum Nutrition",
+   "protéine Gold Standard, crème glacée vanille",
+   "2,48 kg"
+  ]
+ },
  "1747506": {
   "en": [
    "Q-tips",
@@ -2474,6 +3396,18 @@
   "fr": [
    "CLASSI-K",
    "nettoyant à plancher au pin",
+   "10 L"
+  ]
+ },
+ "1749375": {
+  "en": [
+   "Classi-K",
+   "lemon all-purpose cleaner",
+   "10 L"
+  ],
+  "fr": [
+   "Classi-K",
+   "nettoyant tout usage au citron",
    "10 L"
   ]
  },
@@ -2513,6 +3447,18 @@
    "879 g"
   ]
  },
+ "1758797": {
+  "en": [
+   "Alani Nu",
+   "Juicy Peach energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante pêche juteuse",
+   "12 x 355 mL"
+  ]
+ },
  "1759948": {
   "en": [
    "Alcan",
@@ -2535,6 +3481,18 @@
    "Kettle & Fire",
    "bouillon d'os de bœuf",
    "470 ml"
+  ]
+ },
+ "1774182": {
+  "en": [
+   "Downy",
+   "2 in 1 Soft + Fresh Seaside Spa softener",
+   "910 g"
+  ],
+  "fr": [
+   "Downy",
+   "assouplissant 2-en-1 spa en bord de mer",
+   "910 g"
   ]
  },
  "1785046": {
@@ -2561,6 +3519,18 @@
    "1 chacun"
   ]
  },
+ "1785159": {
+  "en": [
+   "Fromagerie Montebello",
+   "Adoray cheese",
+   "300 g"
+  ],
+  "fr": [
+   "Fromagerie Montebello",
+   "fromage Adoray",
+   "300 g"
+  ]
+ },
  "1790068": {
   "en": [
    "La Petite Bretonne",
@@ -2583,6 +3553,18 @@
    "Saputo",
    "havarti tranché",
    "750 g"
+  ]
+ },
+ "1794430": {
+  "en": [
+   "Alani Nu",
+   "Cherry Twist energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante cerise",
+   "12 x 355 mL"
   ]
  },
  "1796287": {
@@ -2785,6 +3767,18 @@
    "pour plinthes chauffantes, 4 ct"
   ]
  },
+ "1829054": {
+  "en": [
+   "Webber Naturals",
+   "berberine 500 mg",
+   "180 ct"
+  ],
+  "fr": [
+   "Webber Naturals",
+   "berbérine 500 mg",
+   "180 capsules"
+  ]
+ },
  "1829725": {
   "en": [
    "Belcolade",
@@ -2797,6 +3791,54 @@
    "5 kg"
   ]
  },
+ "1830906": {
+  "en": [
+   "Organika",
+   "electrolyte powder sachets",
+   "45 x 3.5 g"
+  ],
+  "fr": [
+   "Organika",
+   "électrolytes en poudre, sachets",
+   "45 x 3,5 g"
+  ]
+ },
+ "1831086": {
+  "en": [
+   "Alani Nu",
+   "Watermelon Wave energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante melon",
+   "12 x 355 mL"
+  ]
+ },
+ "1833033": {
+  "en": [
+   "Downy",
+   "April Fresh liquid fabric conditioner",
+   "4.35 L"
+  ],
+  "fr": [
+   "Downy",
+   "assouplissant liquide Fraîcheur d'Avril",
+   "4,35 L"
+  ]
+ },
+ "1834694": {
+  "en": [
+   "Alani Nu",
+   "Orange Kiss energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante Orange Kiss",
+   "12 x 355 mL"
+  ]
+ },
  "1834898": {
   "en": [
    "Président",
@@ -2807,6 +3849,30 @@
    "Président",
    "camembert de campagne",
    "250 g"
+  ]
+ },
+ "1836103": {
+  "en": [
+   "Skotidakis",
+   "0% plain Greek yogurt",
+   "1.36 kg"
+  ],
+  "fr": [
+   "Skotidakis",
+   "yogourt grec nature",
+   "1,36 kg"
+  ]
+ },
+ "1838163": {
+  "en": [
+   "Simplee Aloe",
+   "aloe vera drink with pulp",
+   "12 x 500 mL"
+  ],
+  "fr": [
+   "Simplee Aloe",
+   "boisson à l'aloe vera avec pulpe",
+   "12 x 500 mL"
   ]
  },
  "1841967": {
@@ -2915,6 +3981,42 @@
    "1 unité"
   ]
  },
+ "1852112": {
+  "en": [
+   "Acer",
+   "Aspire all-in-one PC, Ryzen 5",
+   "27 in, 16 GB, 1 TB"
+  ],
+  "fr": [
+   "Acer",
+   "ordinateur tout-en-un Aspire, Ryzen 5",
+   "27 po, 16 Go, 1 To"
+  ]
+ },
+ "1853276": {
+  "en": [
+   "Alani Nu",
+   "Hawaiian Shaved Ice energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante glace pilée hawaïenne",
+   "12 x 355 mL"
+  ]
+ },
+ "1855120": {
+  "en": [
+   "Acer",
+   "Aspire 5 Spin touchscreen laptop",
+   "15.3 in, 16 GB, 512 GB"
+  ],
+  "fr": [
+   "Acer",
+   "portable tactile Aspire 5 Spin",
+   "15,3 po, 16 Go, 512 Go"
+  ]
+ },
  "1856067": {
   "en": [
    "44th Street",
@@ -2925,6 +4027,18 @@
    "44th Street",
    "rôti de poitrine de dinde cuisson lente",
    "550 g"
+  ]
+ },
+ "1859738": {
+  "en": [
+   "Attitude",
+   "Super Leaves deodorant, coconut & wild berries",
+   "3 x 75 g"
+  ],
+  "fr": [
+   "Attitude",
+   "déodorant Super Leaves, noix de coco et baies",
+   "3 x 75 g"
   ]
  },
  "1859994": {
@@ -2949,6 +4063,30 @@
    "Fontaine Santé",
    "trempette aux oignons caramélisés",
    "2 x 400 g"
+  ]
+ },
+ "1865116": {
+  "en": [
+   "Crest",
+   "Pro-Health Advanced Intensive Clean toothpaste",
+   "5 x 130 mL"
+  ],
+  "fr": [
+   "Crest",
+   "dentifrice Pro-Santé nettoyage intense",
+   "5 x 130 mL"
+  ]
+ },
+ "1868810": {
+  "en": [
+   "Alani Nu",
+   "Winter Wonderland energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante Féerie hivernale",
+   "12 x 355 mL"
   ]
  },
  "1873581": {
@@ -3083,6 +4221,30 @@
    "24 × 250 mL"
   ]
  },
+ "1886822": {
+  "en": [
+   "Alani Nu",
+   "Dream Float energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante Dream Float",
+   "12 x 355 mL"
+  ]
+ },
+ "1891948": {
+  "en": [
+   "Ace Bakery",
+   "mini cheese croissants",
+   "560 g"
+  ],
+  "fr": [
+   "Ace Bakery",
+   "mini-croissants au fromage",
+   "560 g"
+  ]
+ },
  "1893168": {
   "en": [
    "Imperia",
@@ -3105,6 +4267,18 @@
    "Gillette",
    "rasoirs Venus Ultra Smooth",
    "11 ct"
+  ]
+ },
+ "1897722": {
+  "en": [
+   "O'Keeffe's",
+   "Working Hands cream",
+   "2 x 198 g + 57 g"
+  ],
+  "fr": [
+   "O'Keeffe's",
+   "crème Working Hands",
+   "2 x 198 g + 57 g"
   ]
  },
  "1898219": {
@@ -3237,6 +4411,30 @@
    "32 Degrees",
    "sous-vêtement thermique pour enfants",
    "1 unité"
+  ]
+ },
+ "1919512": {
+  "en": [
+   "Nutri Gourmet",
+   "pizza shreds",
+   "2 kg"
+  ],
+  "fr": [
+   "Nutri Gourmet",
+   "mélange pizzeria râpé",
+   "2 kg"
+  ]
+ },
+ "1922960": {
+  "en": [
+   "Tuffstore",
+   "clear containers",
+   "12.2 L, set of 6"
+  ],
+  "fr": [
+   "Tuffstore",
+   "contenants transparents",
+   "12,2 L, ensemble de 6"
   ]
  },
  "1927368": {
@@ -3383,6 +4581,18 @@
    "table en érable piqué"
   ]
  },
+ "1934996": {
+  "en": [
+   "Galerie au Chocolat",
+   "artisan caramel chocolate",
+   "3-pack, 180 g"
+  ],
+  "fr": [
+   "Galerie au Chocolat",
+   "chocolat artisanal au caramel",
+   "paquet de 3, 180 g"
+  ]
+ },
  "1937049": {
   "en": [
    "Nutty & Fruity",
@@ -3395,6 +4605,18 @@
    "454 g"
   ]
  },
+ "1937943": {
+  "en": [
+   "Landia Home",
+   "bathroom accessory kit",
+   "6 pieces"
+  ],
+  "fr": [
+   "Landia Home",
+   "ensemble d'accessoires de salle de bain",
+   "6 pièces"
+  ]
+ },
  "1937994": {
   "en": [
    "Kohler",
@@ -3405,6 +4627,18 @@
    "Kohler",
    "robinet de cuisine Damara Semi-Pro",
    "acier inoxydable"
+  ]
+ },
+ "1941969": {
+  "en": [
+   "Beekeeper's Naturals",
+   "kids' immune support wellness wands",
+   "30 ct"
+  ],
+  "fr": [
+   "Beekeeper's Naturals",
+   "bâtonnets bien-être soutien immunitaire, enfants",
+   "30 unités"
   ]
  },
  "1943349": {
@@ -3475,6 +4709,66 @@
    "gants hybrides, XXL"
   ]
  },
+ "1943650": {
+  "en": [
+   "PUMA",
+   "women's sports bra, size S",
+   "2 ct"
+  ],
+  "fr": [
+   "PUMA",
+   "soutien-gorge de sport, femme, P",
+   "2 unités"
+  ]
+ },
+ "1943651": {
+  "en": [
+   "PUMA",
+   "women's sports bra, size M",
+   "2 ct"
+  ],
+  "fr": [
+   "PUMA",
+   "soutien-gorge de sport, femme, M",
+   "2 unités"
+  ]
+ },
+ "1943652": {
+  "en": [
+   "PUMA",
+   "women's sports bra, size L",
+   "2 ct"
+  ],
+  "fr": [
+   "PUMA",
+   "soutien-gorge de sport, femme, G",
+   "2 unités"
+  ]
+ },
+ "1943653": {
+  "en": [
+   "PUMA",
+   "women's sports bra, size XL",
+   "2 ct"
+  ],
+  "fr": [
+   "PUMA",
+   "soutien-gorge de sport, femme, TG",
+   "2 unités"
+  ]
+ },
+ "1943654": {
+  "en": [
+   "PUMA",
+   "women's sports bra, size XXL",
+   "2 ct"
+  ],
+  "fr": [
+   "PUMA",
+   "soutien-gorge de sport, femme, TTG",
+   "2 unités"
+  ]
+ },
  "1944247": {
   "en": [
    "Pedigree",
@@ -3485,6 +4779,18 @@
    "Pedigree",
    "Dentastix quotidiens originaux",
    "70 bâtonnets"
+  ]
+ },
+ "1949199": {
+  "en": [
+   "Ferrero Rocher",
+   "Squares",
+   "472 g"
+  ],
+  "fr": [
+   "Ferrero Rocher",
+   "Carrés",
+   "472 g"
   ]
  },
  "1955116": {
@@ -3523,6 +4829,18 @@
    "750 mL"
   ]
  },
+ "1960788": {
+  "en": [
+   "Plaisirs Gastronomiques",
+   "pork, beef & veal tourtière",
+   "1.85 kg"
+  ],
+  "fr": [
+   "Plaisirs Gastronomiques",
+   "tourtière porc, bœuf et veau",
+   "1,85 kg"
+  ]
+ },
  "1967959": {
   "en": [
    "Bon Matin",
@@ -3533,6 +4851,66 @@
    "Bon Matin",
    "pain 14 céréales",
    "3 × 595 g"
+  ]
+ },
+ "1973350": {
+  "en": [
+   "Mondetta",
+   "men's ribbed crewneck sweatshirt",
+   "Small"
+  ],
+  "fr": [
+   "Mondetta",
+   "sweat côtelé à col rond, homme",
+   "Petit"
+  ]
+ },
+ "1973351": {
+  "en": [
+   "Mondetta",
+   "men's ribbed crewneck sweatshirt",
+   "Medium"
+  ],
+  "fr": [
+   "Mondetta",
+   "sweat côtelé à col rond, homme",
+   "Moyen"
+  ]
+ },
+ "1973352": {
+  "en": [
+   "Mondetta",
+   "men's ribbed crewneck sweatshirt",
+   "Large"
+  ],
+  "fr": [
+   "Mondetta",
+   "sweat côtelé à col rond, homme",
+   "Grand"
+  ]
+ },
+ "1973353": {
+  "en": [
+   "Mondetta",
+   "men's ribbed crewneck sweatshirt",
+   "XL"
+  ],
+  "fr": [
+   "Mondetta",
+   "sweat côtelé à col rond, homme",
+   "Très grand"
+  ]
+ },
+ "1973354": {
+  "en": [
+   "Mondetta",
+   "men's ribbed crewneck sweatshirt",
+   "XXL"
+  ],
+  "fr": [
+   "Mondetta",
+   "sweat côtelé à col rond, homme",
+   "Très très grand"
   ]
  },
  "1974109": {
@@ -3569,6 +4947,78 @@
    "ChocXO",
    "coupelles de chocolat au lait et pistaches",
    "420 g"
+  ]
+ },
+ "1976654": {
+  "en": [
+   "Jachs",
+   "men's ultra-soft pullover hoodie",
+   "X-Small"
+  ],
+  "fr": [
+   "Jachs",
+   "chandail à capuchon ultra-doux, homme",
+   "Très petit"
+  ]
+ },
+ "1976655": {
+  "en": [
+   "Jachs",
+   "men's ultra-soft pullover hoodie",
+   "Small"
+  ],
+  "fr": [
+   "Jachs",
+   "chandail à capuchon ultra-doux, homme",
+   "Petit"
+  ]
+ },
+ "1976656": {
+  "en": [
+   "Jachs",
+   "men's ultra-soft pullover hoodie",
+   "Medium"
+  ],
+  "fr": [
+   "Jachs",
+   "chandail à capuchon ultra-doux, homme",
+   "Moyen"
+  ]
+ },
+ "1976657": {
+  "en": [
+   "Jachs",
+   "men's ultra-soft pullover hoodie",
+   "Large"
+  ],
+  "fr": [
+   "Jachs",
+   "chandail à capuchon ultra-doux, homme",
+   "Grand"
+  ]
+ },
+ "1976658": {
+  "en": [
+   "Jachs",
+   "men's ultra-soft pullover hoodie",
+   "X-Large"
+  ],
+  "fr": [
+   "Jachs",
+   "chandail à capuchon ultra-doux, homme",
+   "Très grand"
+  ]
+ },
+ "1976659": {
+  "en": [
+   "Jachs",
+   "men's ultra-soft pullover hoodie",
+   "XX-Large"
+  ],
+  "fr": [
+   "Jachs",
+   "chandail à capuchon ultra-doux, homme",
+   "Très très grand"
   ]
  },
  "1976871": {
@@ -3727,6 +5177,18 @@
    "150 ml"
   ]
  },
+ "1996042": {
+  "en": [
+   "Schick",
+   "Intuition razor + 14 cartridges",
+   "1 set"
+  ],
+  "fr": [
+   "Schick",
+   "rasoir Intuition + 14 cartouches",
+   "1 ensemble"
+  ]
+ },
  "1998448": {
   "en": [
    "Dunster's",
@@ -3737,6 +5199,54 @@
    "Dunster's",
    "beignes en croissant au sucre",
    "1 kg"
+  ]
+ },
+ "2001947": {
+  "en": [
+   "Nuts for Cheese",
+   "vegan essentials bundle",
+   "1 bundle"
+  ],
+  "fr": [
+   "Nuts for Cheese",
+   "l'offre de base végétalienne",
+   "1 ensemble"
+  ]
+ },
+ "2001948": {
+  "en": [
+   "Nuts for Cheese",
+   "vegan artisanal dip & spread variety",
+   "1 pack"
+  ],
+  "fr": [
+   "Nuts for Cheese",
+   "trempettes et tartinades végétaliennes",
+   "1 ensemble"
+  ]
+ },
+ "2001949": {
+  "en": [
+   "Nuts for Cheese",
+   "vegan dairy-free artisanal wheel bundle",
+   "1.08 kg"
+  ],
+  "fr": [
+   "Nuts for Cheese",
+   "meules artisanales végétaliennes sans produits laitiers",
+   "1,08 kg"
+  ]
+ },
+ "2002007": {
+  "en": [
+   "Natrel",
+   "eggnog",
+   "2 L"
+  ],
+  "fr": [
+   "Natrel",
+   "lait de poule haut de gamme",
+   "2 L"
   ]
  },
  "2003250": {
@@ -3785,6 +5295,18 @@
    "fairlife",
    "boisson protéinée à la vanille",
    "340 ml"
+  ]
+ },
+ "2004856": {
+  "en": [
+   "Perrier",
+   "carbonated natural spring water",
+   "24 x 330 ml"
+  ],
+  "fr": [
+   "Perrier",
+   "eau de source gazéifiée en canettes",
+   "24 x 330 ml"
   ]
  },
  "2007898": {
@@ -3859,6 +5381,18 @@
    "600 g"
   ]
  },
+ "2016590": {
+  "en": [
+   "Native",
+   "shampoo & conditioner",
+   "2 x 1 L"
+  ],
+  "fr": [
+   "Native",
+   "shampooing et revitalisant",
+   "2 x 1 L"
+  ]
+ },
  "2022890": {
   "en": [
    "Olay",
@@ -3869,6 +5403,42 @@
    "Olay",
    "pain de savon Essential Botanical",
    "106 g"
+  ]
+ },
+ "2024288": {
+  "en": [
+   "Kool-Aid",
+   "Soda Tropical Punch",
+   "12 x 355 ml"
+  ],
+  "fr": [
+   "Kool-Aid",
+   "soda punch tropical",
+   "12 x 355 ml"
+  ]
+ },
+ "2025235": {
+  "en": [
+   "Olay",
+   "Regenerist Advanced + Niacinamide moisturizer",
+   "2 x 50 mL"
+  ],
+  "fr": [
+   "Olay",
+   "hydratant Regenerist + niacinamide",
+   "2 x 50 mL"
+  ]
+ },
+ "2025237": {
+  "en": [
+   "Olay",
+   "Retinol24 Max night moisturizer",
+   "2 x 50 mL"
+  ],
+  "fr": [
+   "Olay",
+   "crème de nuit Rétinol24 Max",
+   "2 x 50 mL"
   ]
  },
  "2027016": {
@@ -3929,6 +5499,42 @@
    "DeWALT",
    "tabouret d’atelier réglable matelassé",
    "avec roulettes"
+  ]
+ },
+ "2030652": {
+  "en": [
+   "Alani Nu",
+   "Blue Slush energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante Blue Slush",
+   "12 x 355 mL"
+  ]
+ },
+ "2030838": {
+  "en": [
+   "Brüst",
+   "unsweetened dark roast cold brew protein coffee",
+   "18 x 325 mL"
+  ],
+  "fr": [
+   "Brüst",
+   "café protéiné infusé à froid, torréfaction noire",
+   "18 x 325 mL"
+  ]
+ },
+ "2032139": {
+  "en": [
+   "L'Extra",
+   "double cream brie",
+   "450 g"
+  ],
+  "fr": [
+   "L'Extra",
+   "brie double crème",
+   "450 g"
   ]
  },
  "2032790": {
@@ -4039,6 +5645,18 @@
    "450 g"
   ]
  },
+ "2035899": {
+  "en": [
+   "Optimum Nutrition",
+   "Deluxe Chocolate protein shake",
+   "12 x 414 mL"
+  ],
+  "fr": [
+   "Optimum Nutrition",
+   "frappé protéiné chocolat de luxe",
+   "12 x 414 mL"
+  ]
+ },
  "2035965": {
   "en": [
    "Mondetta",
@@ -4049,6 +5667,78 @@
    "Mondetta",
    "pull Lux en molleton piqué, fermeture 1/4, homme",
    "1 unité"
+  ]
+ },
+ "2036054": {
+  "en": [
+   "Hi-Chew",
+   "Favourites fruit chews mix",
+   "850 g"
+  ],
+  "fr": [
+   "Hi-Chew",
+   "bonbons aux fruits assortis",
+   "850 g"
+  ]
+ },
+ "2036890": {
+  "en": [
+   "Gap",
+   "women's cable knit sweater pant",
+   "Extra Small"
+  ],
+  "fr": [
+   "Gap",
+   "pantalon d'entraînement à torsades, femme",
+   "Très petit"
+  ]
+ },
+ "2036891": {
+  "en": [
+   "Gap",
+   "women's cable knit sweater pant",
+   "Small"
+  ],
+  "fr": [
+   "Gap",
+   "pantalon d'entraînement à torsades, femme",
+   "Petit"
+  ]
+ },
+ "2036892": {
+  "en": [
+   "Gap",
+   "women's cable knit sweater pant",
+   "Medium"
+  ],
+  "fr": [
+   "Gap",
+   "pantalon d'entraînement à torsades, femme",
+   "Moyen"
+  ]
+ },
+ "2036893": {
+  "en": [
+   "Gap",
+   "women's cable knit sweater pant",
+   "Large"
+  ],
+  "fr": [
+   "Gap",
+   "pantalon d'entraînement à torsades, femme",
+   "Grand"
+  ]
+ },
+ "2036894": {
+  "en": [
+   "Gap",
+   "women's cable knit sweater pant",
+   "Extra Large"
+  ],
+  "fr": [
+   "Gap",
+   "pantalon d'entraînement à torsades, femme",
+   "Très grand"
   ]
  },
  "2037930": {
@@ -4181,6 +5871,18 @@
    "1 ensemble"
   ]
  },
+ "2044999": {
+  "en": [
+   "Heatlover",
+   "heated gloves",
+   "1 pair"
+  ],
+  "fr": [
+   "Heatlover",
+   "gants chauffants",
+   "1 paire"
+  ]
+ },
  "2046917": {
   "en": [
    "Palladium Golf",
@@ -4203,6 +5905,18 @@
    "Mr. Christmas",
    "décoration de sapin DEL infinie",
    "1 unité"
+  ]
+ },
+ "2048093": {
+  "en": [
+   "Le Chic",
+   "shortbread cookies",
+   "300 g"
+  ],
+  "fr": [
+   "Le Chic",
+   "biscuits sablés",
+   "300 g"
   ]
  },
  "2048329": {
@@ -4265,6 +5979,66 @@
    "1 unité"
   ]
  },
+ "2049685": {
+  "en": [
+   "Gap",
+   "women's cable knit crew sweater",
+   "Extra Small"
+  ],
+  "fr": [
+   "Gap",
+   "chandail ras du cou en tricot torsadé, femme",
+   "Très petit"
+  ]
+ },
+ "2049686": {
+  "en": [
+   "Gap",
+   "women's cable knit crew sweater",
+   "Small"
+  ],
+  "fr": [
+   "Gap",
+   "chandail ras du cou en tricot torsadé, femme",
+   "Petit"
+  ]
+ },
+ "2049687": {
+  "en": [
+   "Gap",
+   "women's cable knit crew sweater",
+   "Medium"
+  ],
+  "fr": [
+   "Gap",
+   "chandail ras du cou en tricot torsadé, femme",
+   "Moyen"
+  ]
+ },
+ "2049688": {
+  "en": [
+   "Gap",
+   "women's cable knit crew sweater",
+   "Large"
+  ],
+  "fr": [
+   "Gap",
+   "chandail ras du cou en tricot torsadé, femme",
+   "Grand"
+  ]
+ },
+ "2049689": {
+  "en": [
+   "Gap",
+   "women's cable knit crew sweater",
+   "Extra Large"
+  ],
+  "fr": [
+   "Gap",
+   "chandail ras du cou en tricot torsadé, femme",
+   "Très grand"
+  ]
+ },
  "2050498": {
   "en": [
    "Arcade Pro",
@@ -4301,6 +6075,18 @@
    "1 unité"
   ]
  },
+ "2050983": {
+  "en": [
+   "Trudeau",
+   "porcelain bowl set",
+   "12 pieces"
+  ],
+  "fr": [
+   "Trudeau",
+   "ensemble de bols en porcelaine",
+   "12 pièces"
+  ]
+ },
  "2051231": {
   "en": [
    "Cuisine Adventures",
@@ -4335,6 +6121,18 @@
    "JBL",
    "haut-parleur de fête PartyBox Club 120, blanc",
    "1 unité"
+  ]
+ },
+ "2052248": {
+  "en": [
+   "Optimum Nutrition",
+   "creatine powder, blueberry lemon",
+   "1.2 kg"
+  ],
+  "fr": [
+   "Optimum Nutrition",
+   "créatine en poudre, bleuet et citron",
+   "1,2 kg"
   ]
  },
  "2052353": {
@@ -4515,6 +6313,18 @@
    "1,44 kg"
   ]
  },
+ "2056153": {
+  "en": [
+   "Ninja",
+   "DualZone 6-in-1 2-basket air fryer",
+   "9.5 L"
+  ],
+  "fr": [
+   "Ninja",
+   "friteuse à air DualZone 6-en-1, 2 paniers",
+   "9,5 L"
+  ]
+ },
  "2056168": {
   "en": [
    "Duux Edge",
@@ -4621,6 +6431,18 @@
    "24 ct"
   ]
  },
+ "2059049": {
+  "en": [
+   "U by Kotex",
+   "heavy absorbency ultra thin pads with wings",
+   "92 ct"
+  ],
+  "fr": [
+   "U by Kotex",
+   "serviettes ultra minces avec ailes, absorption élevée",
+   "92 unités"
+  ]
+ },
  "2060126": {
   "en": [
    "VT",
@@ -4643,6 +6465,30 @@
    "Mionetto",
    "mousseux désalcoolisé Prosecco Brut",
    "750 ml"
+  ]
+ },
+ "2061735": {
+  "en": [
+   "PartyAire",
+   "reusable balloon garland, 20 ft",
+   "with bag & pump"
+  ],
+  "fr": [
+   "PartyAire",
+   "guirlande de ballons réutilisable, 20 pi",
+   "avec sac et pompe"
+  ]
+ },
+ "2062082": {
+  "en": [
+   "Pulmuone",
+   "teriyaki stir fry udon",
+   "877 g"
+  ],
+  "fr": [
+   "Pulmuone",
+   "nouilles udon sautées teriyaki",
+   "877 g"
   ]
  },
  "2063906": {
@@ -4729,6 +6575,18 @@
    "Ryzen 5 · 8 Go · 256 Go"
   ]
  },
+ "2065716": {
+  "en": [
+   "HappyCat",
+   "holiday gingerbread house cat scratcher",
+   "1 each"
+  ],
+  "fr": [
+   "HappyCat",
+   "maison en pain d'épices, griffoir pour chat",
+   "1 unité"
+  ]
+ },
  "2066428": {
   "en": [
    "Happy & Joyful",
@@ -4775,6 +6633,30 @@
    "Silk",
    "boisson de soya à haute teneur en protéines",
    "1,89 L"
+  ]
+ },
+ "2068762": {
+  "en": [
+   "LBG",
+   "pesto & mozzarella pinsa",
+   "800 g"
+  ],
+  "fr": [
+   "LBG",
+   "pinsa pesto et mozzarella",
+   "800 g"
+  ]
+ },
+ "2068767": {
+  "en": [
+   "Brüst",
+   "French vanilla protein latte",
+   "18 x 325 mL"
+  ],
+  "fr": [
+   "Brüst",
+   "latté protéiné vanille française",
+   "18 x 325 mL"
   ]
  },
  "2068901": {
@@ -4849,6 +6731,30 @@
    "acier inoxydable brossé"
   ]
  },
+ "2075051": {
+  "en": [
+   "MSI",
+   "MAG 4K UHD dual mode gaming monitor",
+   "27 in"
+  ],
+  "fr": [
+   "MSI",
+   "moniteur de jeu MAG 4K UHD double mode",
+   "27 po"
+  ]
+ },
+ "2075686": {
+  "en": [
+   "Café William",
+   "Alizé coffee",
+   "908 g"
+  ],
+  "fr": [
+   "Café William",
+   "café Alizé",
+   "908 g"
+  ]
+ },
  "2076124": {
   "en": [
    "Bose",
@@ -4883,6 +6789,54 @@
    "BUILT",
    "barres protéinées brownie et beurre d'arachide",
    "14 × 40 g"
+  ]
+ },
+ "2077022": {
+  "en": [
+   "Cuisine Adventures",
+   "franks in a blanket variety pack",
+   "1 kg"
+  ],
+  "fr": [
+   "Cuisine Adventures",
+   "saucisses feuilletées assorties",
+   "1 kg"
+  ]
+ },
+ "2077794": {
+  "en": [
+   "La Bella Famiglia",
+   "pepperoni sourdough pinsas",
+   "8 x 424 g"
+  ],
+  "fr": [
+   "La Bella Famiglia",
+   "pinsas au pepperoni au levain",
+   "8 x 424 g"
+  ]
+ },
+ "2077795": {
+  "en": [
+   "La Bella Famiglia",
+   "3-cheese sourdough pinsas",
+   "8 x 442 g"
+  ],
+  "fr": [
+   "La Bella Famiglia",
+   "pinsas 3 fromages au levain",
+   "8 x 442 g"
+  ]
+ },
+ "2077796": {
+  "en": [
+   "La Bella Famiglia",
+   "sourdough pinsas",
+   "1 pack"
+  ],
+  "fr": [
+   "La Bella Famiglia",
+   "pinsas au levain",
+   "1 emballage"
   ]
  },
  "2077995": {
@@ -5161,6 +7115,30 @@
    "1 unité"
   ]
  },
+ "2101255": {
+  "en": [
+   "Caffè Borbone",
+   "Crema Superiore ground coffee",
+   "250 g"
+  ],
+  "fr": [
+   "Caffè Borbone",
+   "café moulu Crema Superiore",
+   "250 g"
+  ]
+ },
+ "2108061": {
+  "en": [
+   "Hisense",
+   "Flexboom portable speaker",
+   "1 each"
+  ],
+  "fr": [
+   "Hisense",
+   "haut-parleur portable Flexboom",
+   "1 unité"
+  ]
+ },
  "2108240": {
   "en": [
    "O'Sole Mio",
@@ -5183,6 +7161,18 @@
    "Kim Crawford",
    "vin sans alcool Zero",
    "750 ml"
+  ]
+ },
+ "2113872": {
+  "en": [
+   "Goodfood",
+   "signature heat & eat meals",
+   "12 meals"
+  ],
+  "fr": [
+   "Goodfood",
+   "repas signature à réchauffer",
+   "12 repas"
   ]
  },
  "2130150": {
@@ -5209,6 +7199,18 @@
    "700 g"
   ]
  },
+ "2158349": {
+  "en": [
+   "MadeGood",
+   "organic chocolate chip granola bars",
+   "30 x 24 g"
+  ],
+  "fr": [
+   "MadeGood",
+   "barres granola biologiques aux pépites de chocolat",
+   "30 x 24 g"
+  ]
+ },
  "2162709": {
   "en": [
    "HP",
@@ -5219,6 +7221,18 @@
    "HP",
    "tout-en-un 27-CU0009C",
    "Core 5, 16 Go, SSD"
+  ]
+ },
+ "2163810": {
+  "en": [
+   "Cappola",
+   "prosciutto, duo pack",
+   "300 g"
+  ],
+  "fr": [
+   "Cappola",
+   "prosciutto, format duo",
+   "2 x 300 g"
   ]
  },
  "2190580": {
@@ -5293,6 +7307,66 @@
    "1 unité"
   ]
  },
+ "2220680": {
+  "en": [
+   "San Pellegrino",
+   "Naturali Aranciata",
+   "24 x 330 mL"
+  ],
+  "fr": [
+   "San Pellegrino",
+   "Naturali Aranciata",
+   "24 x 330 mL"
+  ]
+ },
+ "2220681": {
+  "en": [
+   "San Pellegrino",
+   "Limonata sparkling beverage",
+   "24 x 330 mL"
+  ],
+  "fr": [
+   "San Pellegrino",
+   "boisson pétillante Limonata",
+   "24 x 330 mL"
+  ]
+ },
+ "2220682": {
+  "en": [
+   "San Pellegrino",
+   "Naturali Aranciata",
+   "24 x 330 mL"
+  ],
+  "fr": [
+   "San Pellegrino",
+   "Naturali Aranciata",
+   "24 x 330 mL"
+  ]
+ },
+ "2220683": {
+  "en": [
+   "San Pellegrino",
+   "Naturali Arancia & Fico d'India",
+   "24 x 330 mL"
+  ],
+  "fr": [
+   "San Pellegrino",
+   "Naturali Arancia & Fico d'India",
+   "24 x 330 mL"
+  ]
+ },
+ "2220684": {
+  "en": [
+   "San Pellegrino",
+   "Naturali Melograno & Arancia",
+   "24 x 330 mL"
+  ],
+  "fr": [
+   "San Pellegrino",
+   "Naturali Melograno & Arancia",
+   "24 x 330 mL"
+  ]
+ },
  "2224015": {
   "en": [
    "FoodSaver",
@@ -5329,6 +7403,66 @@
    "bouteille d’encre noire en prime"
   ]
  },
+ "2233958": {
+  "en": [
+   "Epson",
+   "EcoTank all-in-one color supertank printer",
+   "wireless, white"
+  ],
+  "fr": [
+   "Epson",
+   "imprimante tout-en-un couleur EcoTank",
+   "sans fil, blanche"
+  ]
+ },
+ "2234728": {
+  "en": [
+   "Kirkland Signature",
+   "vitamin B12 1200 mcg sublingual tablets",
+   "360 ct"
+  ],
+  "fr": [
+   "Kirkland Signature",
+   "vitamine B12 1200 mcg, comprimés sublinguaux",
+   "360 comprimés"
+  ]
+ },
+ "2244431": {
+  "en": [
+   "Roots",
+   "women's cozy socks",
+   "6 pairs"
+  ],
+  "fr": [
+   "Roots",
+   "chaussettes douillettes, femme",
+   "6 paires"
+  ]
+ },
+ "2252200": {
+  "en": [
+   "Castle Cheese",
+   "shredded Mexi cheese blend",
+   "2 kg"
+  ],
+  "fr": [
+   "Castle Cheese",
+   "mélange mexicain de fromage râpé",
+   "2 kg"
+  ]
+ },
+ "2252204": {
+  "en": [
+   "Castle",
+   "Italian style block mozzarella",
+   "2.27 kg"
+  ],
+  "fr": [
+   "Castle",
+   "mozzarella en bloc, style italien",
+   "2,27 kg"
+  ]
+ },
  "2260829": {
   "en": [
    "Stromboli",
@@ -5339,6 +7473,18 @@
    "Stromboli",
    "pizza triple viande",
    "5 × 390 g"
+  ]
+ },
+ "2261112": {
+  "en": [
+   "Spudlers",
+   "smoked bacon breakfast hash",
+   "1.5 kg"
+  ],
+  "fr": [
+   "Spudlers",
+   "hachis de déjeuner au bacon fumé",
+   "1,5 kg"
   ]
  },
  "2264172": {
@@ -5363,6 +7509,18 @@
    "Salonpas",
    "timbres pour soulager la douleur",
    "140 timbres"
+  ]
+ },
+ "2312452": {
+  "en": [
+   "Head & Shoulders",
+   "Classic Clean anti-dandruff shampoo",
+   "2 x 950 mL"
+  ],
+  "fr": [
+   "Head & Shoulders",
+   "shampooing antipelliculaire Classique",
+   "2 x 950 mL"
   ]
  },
  "2319258": {
@@ -5461,6 +7619,18 @@
    "582 g"
   ]
  },
+ "2539458": {
+  "en": [
+   "Leclerc",
+   "Célébration trio butter cookies",
+   "30 ct, 920 g"
+  ],
+  "fr": [
+   "Leclerc",
+   "biscuits assortis Célébration trio",
+   "30 unités, 920 g"
+  ]
+ },
  "2544848": {
   "en": [
    "Olympic Craft Meats",
@@ -5471,6 +7641,42 @@
    "Olympic Craft Meats",
    "ailes de poulet croustillantes du Sud",
    "2 kg"
+  ]
+ },
+ "2611047": {
+  "en": [
+   "La Parisienne",
+   "Ultra Tranquilia fabric softener",
+   "5 L, 250 loads"
+  ],
+  "fr": [
+   "La Parisienne",
+   "assouplissant Ultra Tranquilia",
+   "5 L, 250 brassées"
+  ]
+ },
+ "2633625": {
+  "en": [
+   "Charmin",
+   "Ultra Soft toilet paper",
+   "185 ct"
+  ],
+  "fr": [
+   "Charmin",
+   "papier hygiénique Ultra Doux",
+   "185 unités"
+  ]
+ },
+ "2652709": {
+  "en": [
+   "Dawn",
+   "Platinum Advanced Power dishwashing liquid",
+   "2.66 L"
+  ],
+  "fr": [
+   "Dawn",
+   "détergent à vaisselle Platinum pouvoir avancé",
+   "2,66 L"
   ]
  },
  "2660661": {
@@ -5617,6 +7823,18 @@
    "2 × 476 g"
   ]
  },
+ "2843700": {
+  "en": [
+   "Advil",
+   "Extra Strength ibuprofen 400 mg caplets",
+   "165 ct"
+  ],
+  "fr": [
+   "Advil",
+   "ibuprofène extra fort 400 mg, caplets",
+   "165 caplets"
+  ]
+ },
  "2849352": {
   "en": [
    "Fibre 1",
@@ -5627,6 +7845,30 @@
    "Fibre 1",
    "barres tendres avoine et chocolat",
    "35 g"
+  ]
+ },
+ "2853751": {
+  "en": [
+   "OxiClean",
+   "Triple Power stain remover",
+   "5.25 kg"
+  ],
+  "fr": [
+   "OxiClean",
+   "détachant Triple Formule puissante",
+   "5,25 kg"
+  ]
+ },
+ "2874843": {
+  "en": [
+   "Tattooed Chef",
+   "Calabrian vegetable blend",
+   "1.36 kg"
+  ],
+  "fr": [
+   "Tattooed Chef",
+   "mélange de légumes à la calabraise",
+   "1,36 kg"
   ]
  },
  "2884210": {
@@ -5737,6 +7979,18 @@
    "1 ensemble"
   ]
  },
+ "2941401": {
+  "en": [
+   "Jamieson",
+   "vitamin D3 1000 IU tablets",
+   "400 ct"
+  ],
+  "fr": [
+   "Jamieson",
+   "vitamine D3 1000 UI, comprimés",
+   "400 comprimés"
+  ]
+ },
  "2942946": {
   "en": [
    "Brentwood Originals",
@@ -5759,6 +8013,18 @@
    "Bucked Up",
    "mini canettes boisson énergisante zéro sucre",
    "250 ml"
+  ]
+ },
+ "2950785": {
+  "en": [
+   "Olay",
+   "Fresh Radiance body wash",
+   "2 x 887 mL"
+  ],
+  "fr": [
+   "Olay",
+   "nettoyant pour le corps Éclat Frais",
+   "2 x 887 mL"
   ]
  },
  "2952861": {
@@ -5795,6 +8061,30 @@
    "think!dog",
    "jouet pour chien lamas des Fêtes",
    "3 pièces"
+  ]
+ },
+ "2992752": {
+  "en": [
+   "Ninja",
+   "BlendBoss blender with 2 cups",
+   "1 each"
+  ],
+  "fr": [
+   "Ninja",
+   "mélangeur BlendBoss avec 2 gobelets",
+   "1 unité"
+  ]
+ },
+ "3011020": {
+  "en": [
+   "Rowenta",
+   "Pure Boost 2-in-1 steamer and iron",
+   "1 each"
+  ],
+  "fr": [
+   "Rowenta",
+   "vaporisateur et fer 2-en-1 Pure Boost",
+   "1 unité"
   ]
  },
  "3026010": {
@@ -5845,6 +8135,30 @@
    "1,28 kg"
   ]
  },
+ "3116000": {
+  "en": [
+   "MSI",
+   "Modern 16S AI+ laptop, Core Ultra 5",
+   "16 in, 16 GB, 512 GB"
+  ],
+  "fr": [
+   "MSI",
+   "portable Modern 16S AI+, Core Ultra 5",
+   "16 po, 16 Go, 512 Go"
+  ]
+ },
+ "3212212": {
+  "en": [
+   "McCafé",
+   "Arabica ground coffee",
+   "1.36 kg"
+  ],
+  "fr": [
+   "McCafé",
+   "café moulu arabica",
+   "1,36 kg"
+  ]
+ },
  "3225780": {
   "en": [
    "Toppits",
@@ -5881,6 +8195,18 @@
    "capacité de 11,8 kg"
   ]
  },
+ "3339546": {
+  "en": [
+   "Ventalia",
+   "runner rug",
+   "28 x 72 in"
+  ],
+  "fr": [
+   "Ventalia",
+   "tapis de couloir",
+   "28 x 72 po"
+  ]
+ },
  "3374315": {
   "en": [
    "Halal",
@@ -5893,6 +8219,42 @@
    "1,6 kg"
   ]
  },
+ "3380444": {
+  "en": [
+   "Swiffer",
+   "Sweeper dry sweeping cloths",
+   "84 ct"
+  ],
+  "fr": [
+   "Swiffer",
+   "Sweeper linges secs",
+   "84 unités"
+  ]
+ },
+ "3380446": {
+  "en": [
+   "Swiffer",
+   "Sweeper wet mopping cloths",
+   "64 ct"
+  ],
+  "fr": [
+   "Swiffer",
+   "Sweeper linges humides",
+   "64 unités"
+  ]
+ },
+ "3386347": {
+  "en": [
+   "Olivia",
+   "raw Atlantic scallops",
+   "680 g"
+  ],
+  "fr": [
+   "Olivia",
+   "pétoncles de l'Atlantique crus",
+   "680 g"
+  ]
+ },
  "3400880": {
   "en": [
    "Made in Portugal",
@@ -5903,6 +8265,18 @@
    "Fabriqué au Portugal",
    "serviettes de cuisine de Noël",
    "paquet de 6"
+  ]
+ },
+ "3429203": {
+  "en": [
+   "Jamieson",
+   "chewable vitamin C + zinc",
+   "340 ct"
+  ],
+  "fr": [
+   "Jamieson",
+   "vitamine C + zinc à croquer",
+   "340 comprimés"
   ]
  },
  "3460840": {
@@ -6013,6 +8387,18 @@
    "28 × 330 mL"
   ]
  },
+ "3699282": {
+  "en": [
+   "Bare Bones",
+   "chicken instant bone broth",
+   "20 x 15 g"
+  ],
+  "fr": [
+   "Bare Bones",
+   "bouillon d'os de poulet instantané",
+   "20 x 15 g"
+  ]
+ },
  "3703338": {
   "en": [
    "Waterpik",
@@ -6085,6 +8471,18 @@
    "1 unité"
   ]
  },
+ "3887777": {
+  "en": [
+   "Finish",
+   "Quantum Everyday dishwasher detergent",
+   "176 ct"
+  ],
+  "fr": [
+   "Finish",
+   "Quantum Everyday, détergent pour lave-vaisselle",
+   "176 tablettes"
+  ]
+ },
  "3916627": {
   "en": [
    "Vitamix",
@@ -6131,6 +8529,18 @@
    "Tapestry",
    "tapis de cuisine",
    "1 unité"
+  ]
+ },
+ "4123588": {
+  "en": [
+   "CeraVe",
+   "moisturizing cream",
+   "453 g"
+  ],
+  "fr": [
+   "CeraVe",
+   "crème hydratante",
+   "2 x 453 g"
   ]
  },
  "4145965": {
@@ -6193,6 +8603,18 @@
    "120 ct"
   ]
  },
+ "4400953": {
+  "en": [
+   "Simple Mills",
+   "sun-dried tomato & basil almond flour crackers",
+   "241 g"
+  ],
+  "fr": [
+   "Simple Mills",
+   "craquelins farine d'amande, tomates séchées et basilic",
+   "241 g"
+  ]
+ },
  "4444590": {
   "en": [
    "Ninja Creami XL",
@@ -6203,6 +8625,18 @@
    "Ninja Creami XL",
    "sorbetière 11 en 1, 3 grands contenants",
    "1 ensemble"
+  ]
+ },
+ "4458722": {
+  "en": [
+   "Purex",
+   "Premium 2-ply bathroom tissue",
+   "1 pack"
+  ],
+  "fr": [
+   "Purex",
+   "papier hygiénique Premium 2 épaisseurs",
+   "1 paquet"
   ]
  },
  "4517285": {
@@ -6241,6 +8675,54 @@
    "10 ct"
   ]
  },
+ "4916627": {
+  "en": [
+   "Vitamix",
+   "Alta Pro blender",
+   "1 each"
+  ],
+  "fr": [
+   "Vitamix",
+   "mélangeur Alta Pro",
+   "1 unité"
+  ]
+ },
+ "4991000": {
+  "en": [
+   "PUMA",
+   "men's active boxers, size S",
+   "5 ct"
+  ],
+  "fr": [
+   "PUMA",
+   "boxeurs sport, homme, P",
+   "5 unités"
+  ]
+ },
+ "4991001": {
+  "en": [
+   "PUMA",
+   "men's active boxers, size M",
+   "5 ct"
+  ],
+  "fr": [
+   "PUMA",
+   "boxeurs sport, homme, M",
+   "5 unités"
+  ]
+ },
+ "4991003": {
+  "en": [
+   "PUMA",
+   "men's active boxers, size XL",
+   "5 ct"
+  ],
+  "fr": [
+   "PUMA",
+   "boxeurs sport, homme, TG",
+   "5 unités"
+  ]
+ },
  "5015594": {
   "en": [
    "SPAM",
@@ -6251,6 +8733,18 @@
    "SPAM",
    "viande à casse-croûte faible en sodium",
    "4 × 340 g"
+  ]
+ },
+ "5056000": {
+  "en": [
+   "Fresh",
+   "Italian tiramisu",
+   "6 ct"
+  ],
+  "fr": [
+   "Tiramisu",
+   "italien frais",
+   "6 x 85 g"
   ]
  },
  "5058000": {
@@ -6371,6 +8865,18 @@
    "1,13 kg"
   ]
  },
+ "5278175": {
+  "en": [
+   "Blistex",
+   "Advanced lip care",
+   "9-pack, 4.25 g"
+  ],
+  "fr": [
+   "Blistex",
+   "soin des lèvres avancé",
+   "paquet de 9, 4,25 g"
+  ]
+ },
  "5284466": {
   "en": [
    "Dare",
@@ -6381,6 +8887,30 @@
    "Dare",
    "biscuits Bear Paws à la mélasse",
    "40 unités"
+  ]
+ },
+ "5341339": {
+  "en": [
+   "Shark",
+   "FlexStyle IonCurl air styling system, pink",
+   "1 each"
+  ],
+  "fr": [
+   "Shark",
+   "système de coiffage FlexStyle IonCurl, rose",
+   "1 unité"
+  ]
+ },
+ "5350486": {
+  "en": [
+   "Apple",
+   "MacBook Air, M5 chip",
+   "13.6 in, 16 GB, 512 GB"
+  ],
+  "fr": [
+   "Apple",
+   "MacBook Air, puce M5",
+   "13,6 po, 16 Go, 512 Go"
   ]
  },
  "5418525": {
@@ -6417,6 +8947,18 @@
    "Samsung",
    "téléviseur 4K Crystal UHD 75 po",
    "série U7900H"
+  ]
+ },
+ "5508098": {
+  "en": [
+   "Samsung",
+   "U9000H 4K Crystal UHD TV",
+   "98 in"
+  ],
+  "fr": [
+   "Samsung",
+   "téléviseur 4K Crystal UHD U9000H",
+   "98 po"
   ]
  },
  "5552410": {
@@ -6467,6 +9009,102 @@
    "24 × 78 g"
   ]
  },
+ "5658577": {
+  "en": [
+   "Samsung",
+   "S85F OLED 4K TV",
+   "77 in"
+  ],
+  "fr": [
+   "Samsung",
+   "téléviseur OLED 4K S85F",
+   "77 po"
+  ]
+ },
+ "5762431": {
+  "en": [
+   "Webber Naturals",
+   "AllGreens superfood powder",
+   "900 g"
+  ],
+  "fr": [
+   "Webber Naturals",
+   "superaliment AllGreens en poudre",
+   "900 g"
+  ]
+ },
+ "6213598": {
+  "en": [
+   "Acer",
+   "Aspire Lite laptop, Ryzen 5",
+   "15.6 in, 8 GB, 512 GB"
+  ],
+  "fr": [
+   "Acer",
+   "portable Aspire Lite, Ryzen 5",
+   "15,6 po, 8 Go, 512 Go"
+  ]
+ },
+ "6314330": {
+  "en": [
+   "Tylenol",
+   "Extra Strength acetaminophen 500 mg eZ tablets",
+   "390 ct"
+  ],
+  "fr": [
+   "Tylenol",
+   "acétaminophène extra fort 500 mg, FaciliT",
+   "390 comprimés"
+  ]
+ },
+ "6593075": {
+  "en": [
+   "TCL",
+   "A400U 4K QD-Mini LED TV",
+   "75 in"
+  ],
+  "fr": [
+   "TCL",
+   "téléviseur 4K QD-Mini DEL A400U",
+   "75 po"
+  ]
+ },
+ "6651913": {
+  "en": [
+   "Jamieson",
+   "probiotic 10 billion",
+   "150 capsules"
+  ],
+  "fr": [
+   "Jamieson",
+   "probiotique 10 milliards",
+   "150 capsules"
+  ]
+ },
+ "6655333": {
+  "en": [
+   "Well",
+   "Greens juice",
+   "2 x 1 L"
+  ],
+  "fr": [
+   "Well",
+   "jus de légumes verts",
+   "2 x 1 L"
+  ]
+ },
+ "6660634": {
+  "en": [
+   "Whirlpool",
+   "30 in. stainless electric range",
+   "1 each"
+  ],
+  "fr": [
+   "Whirlpool",
+   "cuisinière électrique 30 po, inox",
+   "1 unité"
+  ]
+ },
  "6688055": {
   "en": [
    "TCL",
@@ -6477,6 +9115,54 @@
    "TCL",
    "téléviseur Mini DEL 4K 55 po 55M8L Pro",
    "UHD"
+  ]
+ },
+ "6991000": {
+  "en": [
+   "PUMA",
+   "men's active boxers, black, size S",
+   "5 pairs"
+  ],
+  "fr": [
+   "PUMA",
+   "boxeurs sport noirs, homme, P",
+   "5 paires"
+  ]
+ },
+ "6991001": {
+  "en": [
+   "PUMA",
+   "men's active boxers, black, size M",
+   "5 pairs"
+  ],
+  "fr": [
+   "PUMA",
+   "boxeurs sport noirs, homme, M",
+   "5 paires"
+  ]
+ },
+ "6991002": {
+  "en": [
+   "PUMA",
+   "men's active boxers, black, size L",
+   "5 pairs"
+  ],
+  "fr": [
+   "PUMA",
+   "boxeurs sport noirs, homme, G",
+   "5 paires"
+  ]
+ },
+ "6991003": {
+  "en": [
+   "PUMA",
+   "men's active boxers, black, size XL",
+   "5 pairs"
+  ],
+  "fr": [
+   "PUMA",
+   "boxeurs sport noirs, homme, TG",
+   "5 paires"
   ]
  },
  "7175722": {
@@ -6537,6 +9223,18 @@
    "Philips",
    "OneBlade Pro 360 visage et corps",
    "avec étui de voyage"
+  ]
+ },
+ "7777007": {
+  "en": [
+   "Martha Stewart",
+   "feather & down pillows",
+   "2 ct"
+  ],
+  "fr": [
+   "Martha Stewart",
+   "oreillers en plumes et duvet",
+   "2 unités"
   ]
  },
  "7895442": {
@@ -6623,6 +9321,54 @@
    "série M75SR"
   ]
  },
+ "8808210": {
+  "en": [
+   "Lavazza",
+   "Crema e Gusto Nespresso compatible pods",
+   "100 ct"
+  ],
+  "fr": [
+   "Lavazza",
+   "capsules Crema e Gusto compatibles Nespresso",
+   "100 capsules"
+  ]
+ },
+ "8888123": {
+  "en": [
+   "Synear",
+   "chicken soup dumplings",
+   "1.36 kg"
+  ],
+  "fr": [
+   "Synear",
+   "boulettes de soupe au poulet",
+   "1,36 kg"
+  ]
+ },
+ "8888331": {
+  "en": [
+   "Alani Nu",
+   "variety pack energy drinks",
+   "18 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boissons énergisantes variées",
+   "18 x 355 mL"
+  ]
+ },
+ "8888400": {
+  "en": [
+   "Fennec",
+   "frozen chopped spinach",
+   "4 x 2 kg"
+  ],
+  "fr": [
+   "Fennec",
+   "épinards hachés surgelés",
+   "4 x 2 kg"
+  ]
+ },
  "8888601": {
   "en": [
    "Fennec",
@@ -6647,6 +9393,54 @@
    "6 × 2 kg"
   ]
  },
+ "8921012": {
+  "en": [
+   "Teddy Pop",
+   "lollipops candy jar",
+   "30 ct, 450 g"
+  ],
+  "fr": [
+   "Teddy Pop",
+   "sucettes en pot",
+   "30 unités, 450 g"
+  ]
+ },
+ "8921113": {
+  "en": [
+   "Toxic Waste",
+   "sour candy drum",
+   "12 x 48 g"
+  ],
+  "fr": [
+   "Toxic Waste",
+   "baril de bonbons surs",
+   "12 x 48 g"
+  ]
+ },
+ "8932900": {
+  "en": [
+   "Vicks NyQuil",
+   "Complete cold & flu liquid, berry",
+   "354 ml"
+  ],
+  "fr": [
+   "Vicks NyQuil",
+   "complet rhume et grippe, baies",
+   "3 x 354 ml"
+  ]
+ },
+ "9405532": {
+  "en": [
+   "Metamucil",
+   "fibre supplement with stevia",
+   "2 x 114 doses"
+  ],
+  "fr": [
+   "Metamucil",
+   "supplément de fibres avec stévia",
+   "2 x 114 portions"
+  ]
+ },
  "9508277": {
   "en": [
    "LG",
@@ -6657,6 +9451,30 @@
    "LG",
    "téléviseur OLED 4K UHD 77 po",
    "série OLEDB6E"
+  ]
+ },
+ "9508465": {
+  "en": [
+   "LG",
+   "QNED84B 4K UHD Mini-LED TV",
+   "65 in"
+  ],
+  "fr": [
+   "LG",
+   "téléviseur 4K UHD Mini-DEL QNED84B",
+   "65 po"
+  ]
+ },
+ "9508475": {
+  "en": [
+   "LG",
+   "QNED84B 4K UHD Mini-LED TV",
+   "75 in"
+  ],
+  "fr": [
+   "LG",
+   "téléviseur 4K UHD Mini-DEL QNED84B",
+   "75 po"
   ]
  },
  "9575788": {
@@ -6705,6 +9523,18 @@
    "Naleway",
    "pérogies au cheddar blanc",
    "1,13 kg"
+  ]
+ },
+ "9999111": {
+  "en": [
+   "Alani Nu",
+   "Cosmic Stardust zero sugar energy drink",
+   "12 x 355 mL"
+  ],
+  "fr": [
+   "Alani Nu",
+   "boisson énergisante Cosmic Stardust, zéro sucre",
+   "12 x 355 mL"
   ]
  }
 }

@@ -1,0 +1,545 @@
+{
+  "_note": "Grocery, French, for Quebec, built 2026-12-21 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "businessCentre": true,
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "1121140",
+        "76000",
+        "80606",
+        "1604923",
+        "376221",
+        "389988",
+        "1291329",
+        "2082695",
+        "2252204",
+        "1155411",
+        "1919512",
+        "2101255",
+        "2220681",
+        "2220682",
+        "2220683",
+        "2220684",
+        "8888400",
+        "1300890"
+      ]
+    }
+  ],
+  "items": {
+    "76000": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nestlé Aero",
+          "milk chocolate bars",
+          "case, 42 g bars"
+        ],
+        "fr": [
+          "Nestlé Aero",
+          "tablettes de chocolat au lait",
+          "caisse, barres de 42 g"
+        ]
+      },
+      "regular": 71.99,
+      "off": 17,
+      "price": 54.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "80606": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Snickers",
+          "chocolate candy bars",
+          "case, 52 g bars"
+        ],
+        "fr": [
+          "Snickers",
+          "barres de chocolat",
+          "caisse, barres de 52 g"
+        ]
+      },
+      "regular": 67.89,
+      "off": 14,
+      "price": 53.89,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "376221": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kraft",
+          "Greek feta & oregano dressing",
+          "3.78 L"
+        ],
+        "fr": [
+          "Kraft",
+          "vinaigrette féta grec et origan",
+          "3,78 L"
+        ]
+      },
+      "regular": 32.99,
+      "off": 8,
+      "price": 24.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "389988": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kraft",
+          "balsamic vinaigrette",
+          "3.78 L"
+        ],
+        "fr": [
+          "Kraft",
+          "vinaigrette balsamique",
+          "3,78 L"
+        ]
+      },
+      "regular": 29.99,
+      "off": 8,
+      "price": 21.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1121140": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Toppits",
+          "battered haddock fillets",
+          "4.54 kg"
+        ],
+        "fr": [
+          "Toppits",
+          "filets d'aiglefin en pâte croustillante",
+          "4,54 kg"
+        ]
+      },
+      "regular": 99.99,
+      "off": 20,
+      "price": 79.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1155411": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Goat cheese",
+          "crumbled",
+          "1 kg"
+        ],
+        "fr": [
+          "Fromage de chèvre",
+          "émietté",
+          "1 kg"
+        ]
+      },
+      "regular": 21.99,
+      "off": 5,
+      "price": 16.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1291329": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Tetley",
+          "orange pekoe tea",
+          "1,100 ct"
+        ],
+        "fr": [
+          "Tetley",
+          "thé orange pekoe",
+          "1 100 sachets"
+        ]
+      },
+      "regular": 34.99,
+      "off": 7,
+      "price": 27.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "MB",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1300890": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nador",
+          "Moulin Rouge ground cumin",
+          "2 kg"
+        ],
+        "fr": [
+          "Nador",
+          "cumin moulu Moulin Rouge",
+          "2 kg"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1604923": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Super Prince",
+          "cooked ham",
+          "5.4 kg"
+        ],
+        "fr": [
+          "Super Prince",
+          "jambon cuit",
+          "5,4 kg"
+        ]
+      },
+      "regular": 44.99,
+      "off": 10,
+      "price": 34.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1919512": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nutri Gourmet",
+          "pizza shreds",
+          "2 kg"
+        ],
+        "fr": [
+          "Nutri Gourmet",
+          "mélange pizzeria râpé",
+          "2 kg"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2082695": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Alfa",
+          "apple strudel",
+          "32 × 75 g"
+        ],
+        "fr": [
+          "Alfa",
+          "strudel aux pommes",
+          "32 × 75 g"
+        ]
+      },
+      "regular": 22.99,
+      "off": 6,
+      "price": 16.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2101255": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Caffè Borbone",
+          "Crema Superiore ground coffee",
+          "250 g"
+        ],
+        "fr": [
+          "Caffè Borbone",
+          "café moulu Crema Superiore",
+          "250 g"
+        ]
+      },
+      "regular": 19.99,
+      "off": 5,
+      "price": 14.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2220681": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "San Pellegrino",
+          "Limonata sparkling beverage",
+          "24 x 330 mL"
+        ],
+        "fr": [
+          "San Pellegrino",
+          "boisson pétillante Limonata",
+          "24 x 330 mL"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2220682": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "San Pellegrino",
+          "Naturali Aranciata",
+          "24 x 330 mL"
+        ],
+        "fr": [
+          "San Pellegrino",
+          "Naturali Aranciata",
+          "24 x 330 mL"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2220683": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "San Pellegrino",
+          "Naturali Arancia & Fico d'India",
+          "24 x 330 mL"
+        ],
+        "fr": [
+          "San Pellegrino",
+          "Naturali Arancia & Fico d'India",
+          "24 x 330 mL"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2220684": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "San Pellegrino",
+          "Naturali Melograno & Arancia",
+          "24 x 330 mL"
+        ],
+        "fr": [
+          "San Pellegrino",
+          "Naturali Melograno & Arancia",
+          "24 x 330 mL"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2252204": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Castle",
+          "Italian style block mozzarella",
+          "2.27 kg"
+        ],
+        "fr": [
+          "Castle",
+          "mozzarella en bloc, style italien",
+          "2,27 kg"
+        ]
+      },
+      "regular": 19.99,
+      "off": 5,
+      "price": 14.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "MB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "8888400": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Fennec",
+          "frozen chopped spinach",
+          "4 x 2 kg"
+        ],
+        "fr": [
+          "Fennec",
+          "épinards hachés surgelés",
+          "4 x 2 kg"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}

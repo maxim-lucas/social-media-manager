@@ -1,0 +1,625 @@
+{
+  "_note": "Home & more, English, for the provinces outside Quebec, built 2026-12-21 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Home & more",
+        "fr": "Maison et plus"
+      },
+      "items": [
+        "5341339",
+        "2056153",
+        "2992752",
+        "1243864",
+        "1243880",
+        "2044999",
+        "2061735",
+        "3011020",
+        "1633408",
+        "1704815",
+        "5762431",
+        "2025237",
+        "2025235",
+        "1830906",
+        "1937943",
+        "2016590",
+        "2190580",
+        "2190581"
+      ]
+    }
+  ],
+  "items": {
+    "1243864": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Optimum Nutrition",
+          "Gold Standard whey, vanilla",
+          "80 servings"
+        ],
+        "fr": [
+          "Optimum Nutrition",
+          "protéine de lactosérum Gold Standard, vanille",
+          "80 portions"
+        ]
+      },
+      "regular": 114.99,
+      "off": 25,
+      "price": 89.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "BC",
+        "NB",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1243880": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Optimum Nutrition",
+          "Gold Standard whey, chocolate",
+          "5.64 lb"
+        ],
+        "fr": [
+          "Optimum Nutrition",
+          "protéine de lactosérum Gold Standard, chocolat",
+          "5,64 lb"
+        ]
+      },
+      "regular": 114.99,
+      "off": 25,
+      "price": 89.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1633408": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Leanfit",
+          "organic plant-based protein, vanilla bean",
+          "2 kg"
+        ],
+        "fr": [
+          "Leanfit",
+          "protéines végétales biologiques, vanille",
+          "2 kg"
+        ]
+      },
+      "regular": 59.99,
+      "off": 13,
+      "price": 46.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1704815": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Oral-B",
+          "CrossAction replacement brush heads",
+          "10 ct"
+        ],
+        "fr": [
+          "Oral-B",
+          "brossettes de rechange CrossAction",
+          "10 unités"
+        ]
+      },
+      "regular": 59.99,
+      "off": 12,
+      "price": 47.99,
+      "exp": "2026-12-24",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1830906": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Organika",
+          "electrolyte powder sachets",
+          "45 x 3.5 g"
+        ],
+        "fr": [
+          "Organika",
+          "électrolytes en poudre, sachets",
+          "45 x 3,5 g"
+        ]
+      },
+      "regular": 29.99,
+      "off": 10,
+      "price": 19.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1937943": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Landia Home",
+          "bathroom accessory kit",
+          "6 pieces"
+        ],
+        "fr": [
+          "Landia Home",
+          "ensemble d'accessoires de salle de bain",
+          "6 pièces"
+        ]
+      },
+      "regular": 49.99,
+      "off": 10,
+      "price": 39.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2016590": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Native",
+          "shampoo & conditioner",
+          "2 x 1 L"
+        ],
+        "fr": [
+          "Native",
+          "shampooing et revitalisant",
+          "2 x 1 L"
+        ]
+      },
+      "regular": 39.99,
+      "off": 10,
+      "price": 29.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2025235": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olay",
+          "Regenerist Advanced + Niacinamide moisturizer",
+          "2 x 50 mL"
+        ],
+        "fr": [
+          "Olay",
+          "hydratant Regenerist + niacinamide",
+          "2 x 50 mL"
+        ]
+      },
+      "regular": 54.99,
+      "off": 11,
+      "price": 43.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2025237": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olay",
+          "Retinol24 Max night moisturizer",
+          "2 x 50 mL"
+        ],
+        "fr": [
+          "Olay",
+          "crème de nuit Rétinol24 Max",
+          "2 x 50 mL"
+        ]
+      },
+      "regular": 59.99,
+      "off": 12,
+      "price": 47.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2044999": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Heatlover",
+          "heated gloves",
+          "1 pair"
+        ],
+        "fr": [
+          "Heatlover",
+          "gants chauffants",
+          "1 paire"
+        ]
+      },
+      "regular": 99.99,
+      "off": 20,
+      "price": 79.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2056153": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Ninja",
+          "DualZone 6-in-1 2-basket air fryer",
+          "9.5 L"
+        ],
+        "fr": [
+          "Ninja",
+          "friteuse à air DualZone 6-en-1, 2 paniers",
+          "9,5 L"
+        ]
+      },
+      "regular": 199.99,
+      "off": 40,
+      "price": 159.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2061735": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "PartyAire",
+          "reusable balloon garland, 20 ft",
+          "with bag & pump"
+        ],
+        "fr": [
+          "PartyAire",
+          "guirlande de ballons réutilisable, 20 pi",
+          "avec sac et pompe"
+        ]
+      },
+      "regular": 64.99,
+      "off": 15,
+      "price": 49.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2190580": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Champion",
+          "women's Heritage fleece jogger, XS",
+          "1 each"
+        ],
+        "fr": [
+          "Champion",
+          "jogging Heritage en molleton, femme, TP",
+          "1 unité"
+        ]
+      },
+      "regular": 24.99,
+      "off": 10,
+      "price": 14.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2190581": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Champion",
+          "women's Heritage fleece jogger, S",
+          "1 each"
+        ],
+        "fr": [
+          "Champion",
+          "jogging Heritage en molleton, femme, P",
+          "1 unité"
+        ]
+      },
+      "regular": 24.99,
+      "off": 10,
+      "price": 14.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2992752": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Ninja",
+          "BlendBoss blender with 2 cups",
+          "1 each"
+        ],
+        "fr": [
+          "Ninja",
+          "mélangeur BlendBoss avec 2 gobelets",
+          "1 unité"
+        ]
+      },
+      "regular": 149.99,
+      "off": 30,
+      "price": 119.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3011020": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Rowenta",
+          "Pure Boost 2-in-1 steamer and iron",
+          "1 each"
+        ],
+        "fr": [
+          "Rowenta",
+          "vaporisateur et fer 2-en-1 Pure Boost",
+          "1 unité"
+        ]
+      },
+      "regular": 59.99,
+      "off": 15,
+      "price": 44.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5341339": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Shark",
+          "FlexStyle IonCurl air styling system, pink",
+          "1 each"
+        ],
+        "fr": [
+          "Shark",
+          "système de coiffage FlexStyle IonCurl, rose",
+          "1 unité"
+        ]
+      },
+      "regular": 349.99,
+      "off": 70,
+      "price": 279.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5762431": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Webber Naturals",
+          "AllGreens superfood powder",
+          "900 g"
+        ],
+        "fr": [
+          "Webber Naturals",
+          "superaliment AllGreens en poudre",
+          "900 g"
+        ]
+      },
+      "regular": 59.99,
+      "off": 12,
+      "price": 47.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}
