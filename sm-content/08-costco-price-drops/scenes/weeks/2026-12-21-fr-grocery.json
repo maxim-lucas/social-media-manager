@@ -1,0 +1,601 @@
+{
+  "_note": "Grocery, French, for Quebec, built 2026-12-21 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "1704110",
+        "1743473",
+        "3386347",
+        "2030838",
+        "2035899",
+        "2068767",
+        "1273361",
+        "2052248",
+        "3212212",
+        "1291329",
+        "395960",
+        "2068762",
+        "1960788",
+        "8888123",
+        "1949199",
+        "1553498",
+        "1300890",
+        "304455"
+      ]
+    }
+  ],
+  "items": {
+    "304455": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Lac Brome",
+          "boneless duck breasts",
+          "3 x 225 g"
+        ],
+        "fr": [
+          "Lac Brome",
+          "poitrines de canard désossées",
+          "3 x 225 g"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "395960": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Splenda",
+          "no calorie sweetener packets",
+          "1,000 ct"
+        ],
+        "fr": [
+          "Splenda",
+          "édulcorant sans calories, sachets",
+          "1 000 sachets"
+        ]
+      },
+      "regular": 26.99,
+      "off": 7,
+      "price": 19.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1273361": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kirkland Signature",
+          "flight cheese selection",
+          "822 g"
+        ],
+        "fr": [
+          "Kirkland Signature",
+          "sélection de fromages",
+          "822 g"
+        ]
+      },
+      "regular": 42.99,
+      "off": 9,
+      "price": 33.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1291329": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Tetley",
+          "orange pekoe tea",
+          "1,100 ct"
+        ],
+        "fr": [
+          "Tetley",
+          "thé orange pekoe",
+          "1 100 sachets"
+        ]
+      },
+      "regular": 34.99,
+      "off": 7,
+      "price": 27.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "NL",
+        "ON"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1300890": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nador",
+          "Moulin Rouge ground cumin",
+          "2 kg"
+        ],
+        "fr": [
+          "Nador",
+          "cumin moulu Moulin Rouge",
+          "2 kg"
+        ]
+      },
+      "regular": 16.99,
+      "off": 4,
+      "price": 12.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "ON",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1553498": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Rana",
+          "Maine lobster ravioli",
+          "2 x 369 g"
+        ],
+        "fr": [
+          "Rana",
+          "raviolis au homard du Maine",
+          "2 x 369 g"
+        ]
+      },
+      "regular": 18.49,
+      "off": 4,
+      "price": 14.49,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1704110": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Optimum Nutrition",
+          "Gold Standard 100% whey",
+          "2.56 kg"
+        ],
+        "fr": [
+          "Optimum Nutrition",
+          "protéine de lactosérum 100 % Gold Standard",
+          "2,56 kg"
+        ]
+      },
+      "regular": 114.99,
+      "off": 25,
+      "price": 89.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1743473": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Optimum Nutrition",
+          "Gold Standard whey, vanilla ice cream",
+          "2.48 kg"
+        ],
+        "fr": [
+          "Optimum Nutrition",
+          "protéine Gold Standard, crème glacée vanille",
+          "2,48 kg"
+        ]
+      },
+      "regular": 114.99,
+      "off": 25,
+      "price": 89.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1949199": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Ferrero Rocher",
+          "Squares",
+          "472 g"
+        ],
+        "fr": [
+          "Ferrero Rocher",
+          "Carrés",
+          "472 g"
+        ]
+      },
+      "regular": 19.99,
+      "off": 4,
+      "price": 15.99,
+      "exp": "2026-12-23",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB",
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1960788": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Plaisirs Gastronomiques",
+          "pork, beef & veal tourtière",
+          "1.85 kg"
+        ],
+        "fr": [
+          "Plaisirs Gastronomiques",
+          "tourtière porc, bœuf et veau",
+          "1,85 kg"
+        ]
+      },
+      "regular": 19.99,
+      "off": 5,
+      "price": 14.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2030838": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Brüst",
+          "unsweetened dark roast cold brew protein coffee",
+          "18 x 325 mL"
+        ],
+        "fr": [
+          "Brüst",
+          "café protéiné infusé à froid, torréfaction noire",
+          "18 x 325 mL"
+        ]
+      },
+      "regular": 39.99,
+      "off": 10,
+      "price": 29.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2035899": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Optimum Nutrition",
+          "Deluxe Chocolate protein shake",
+          "12 x 414 mL"
+        ],
+        "fr": [
+          "Optimum Nutrition",
+          "frappé protéiné chocolat de luxe",
+          "12 x 414 mL"
+        ]
+      },
+      "regular": 42.99,
+      "off": 10,
+      "price": 32.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2052248": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Optimum Nutrition",
+          "creatine powder, blueberry lemon",
+          "1.2 kg"
+        ],
+        "fr": [
+          "Optimum Nutrition",
+          "créatine en poudre, bleuet et citron",
+          "1,2 kg"
+        ]
+      },
+      "regular": 38.99,
+      "off": 9,
+      "price": 29.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2068762": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "LBG",
+          "pesto & mozzarella pinsa",
+          "800 g"
+        ],
+        "fr": [
+          "LBG",
+          "pinsa pesto et mozzarella",
+          "800 g"
+        ]
+      },
+      "regular": 19.99,
+      "off": 6,
+      "price": 13.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2068767": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Brüst",
+          "French vanilla protein latte",
+          "18 x 325 mL"
+        ],
+        "fr": [
+          "Brüst",
+          "latté protéiné vanille française",
+          "18 x 325 mL"
+        ]
+      },
+      "regular": 39.99,
+      "off": 10,
+      "price": 29.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3212212": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "McCafé",
+          "Arabica ground coffee",
+          "1.36 kg"
+        ],
+        "fr": [
+          "McCafé",
+          "café moulu arabica",
+          "1,36 kg"
+        ]
+      },
+      "regular": 34.99,
+      "off": 7,
+      "price": 27.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3386347": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olivia",
+          "raw Atlantic scallops",
+          "680 g"
+        ],
+        "fr": [
+          "Olivia",
+          "pétoncles de l'Atlantique crus",
+          "680 g"
+        ]
+      },
+      "regular": 49.99,
+      "off": 10,
+      "price": 39.99,
+      "exp": "2026-12-24",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB",
+        "NL",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "8888123": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Synear",
+          "chicken soup dumplings",
+          "1.36 kg"
+        ],
+        "fr": [
+          "Synear",
+          "boulettes de soupe au poulet",
+          "1,36 kg"
+        ]
+      },
+      "regular": 18.99,
+      "off": 5,
+      "price": 13.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "monday": "2026-12-21",
+  "built": [
+    {
+      "name": "2026-12-21-en-tech",
+      "items": 10
+    },
+    {
+      "name": "2026-12-21-en-grocery",
+      "items": 18
+    },
+    {
+      "name": "2026-12-21-en-home",
+      "items": 18
+    },
+    {
+      "name": "2026-12-21-fr-tech",
+      "items": 10
+    },
+    {
+      "name": "2026-12-21-fr-grocery",
+      "items": 18
+    },
+    {
+      "name": "2026-12-21-fr-home",
+      "items": 18
+    },
+    {
+      "name": "2026-12-21-en-regional-atlantic",
+      "items": 7
+    },
+    {
+      "name": "2026-12-21-en-bc-grocery",
+      "items": 18
+    },
+    {
+      "name": "2026-12-21-fr-bc-grocery",
+      "items": 18
+    }
+  ],
+  "skipped": [
+    {
+      "key": "fr-regional-qc",
+      "reason": "only 2 usable items (minimum 3)"
+    }
+  ]
+}

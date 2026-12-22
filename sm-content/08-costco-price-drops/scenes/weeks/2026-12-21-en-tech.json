@@ -1,0 +1,365 @@
+{
+  "_note": "TVs & tech, English, for the provinces outside Quebec, built 2026-12-21 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "TVs & tech",
+        "fr": "Télés et techno"
+      },
+      "items": [
+        "6593075",
+        "6213598",
+        "1855120",
+        "1852112",
+        "5508098",
+        "3116000",
+        "9508465",
+        "2233958",
+        "2075051",
+        "2108061"
+      ]
+    }
+  ],
+  "items": {
+    "1852112": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Acer",
+          "Aspire all-in-one PC, Ryzen 5",
+          "27 in, 16 GB, 1 TB"
+        ],
+        "fr": [
+          "Acer",
+          "ordinateur tout-en-un Aspire, Ryzen 5",
+          "27 po, 16 Go, 1 To"
+        ]
+      },
+      "regular": 1099.99,
+      "off": 200,
+      "price": 899.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1855120": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Acer",
+          "Aspire 5 Spin touchscreen laptop",
+          "15.3 in, 16 GB, 512 GB"
+        ],
+        "fr": [
+          "Acer",
+          "portable tactile Aspire 5 Spin",
+          "15,3 po, 16 Go, 512 Go"
+        ]
+      },
+      "regular": 1099.99,
+      "off": 200,
+      "price": 899.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2075051": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "MSI",
+          "MAG 4K UHD dual mode gaming monitor",
+          "27 in"
+        ],
+        "fr": [
+          "MSI",
+          "moniteur de jeu MAG 4K UHD double mode",
+          "27 po"
+        ]
+      },
+      "regular": 279.99,
+      "off": 90,
+      "price": 189.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2108061": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Hisense",
+          "Flexboom portable speaker",
+          "1 each"
+        ],
+        "fr": [
+          "Hisense",
+          "haut-parleur portable Flexboom",
+          "1 unité"
+        ]
+      },
+      "regular": 149.99,
+      "off": 50,
+      "price": 99.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2233958": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Epson",
+          "EcoTank all-in-one color supertank printer",
+          "wireless, white"
+        ],
+        "fr": [
+          "Epson",
+          "imprimante tout-en-un couleur EcoTank",
+          "sans fil, blanche"
+        ]
+      },
+      "regular": 449.99,
+      "off": 100,
+      "price": 349.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3116000": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "MSI",
+          "Modern 16S AI+ laptop, Core Ultra 5",
+          "16 in, 16 GB, 512 GB"
+        ],
+        "fr": [
+          "MSI",
+          "portable Modern 16S AI+, Core Ultra 5",
+          "16 po, 16 Go, 512 Go"
+        ]
+      },
+      "regular": 1599.99,
+      "off": 150,
+      "price": 1449.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5508098": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Samsung",
+          "U9000H 4K Crystal UHD TV",
+          "98 in"
+        ],
+        "fr": [
+          "Samsung",
+          "téléviseur 4K Crystal UHD U9000H",
+          "98 po"
+        ]
+      },
+      "regular": 2094.99,
+      "off": 200,
+      "price": 1894.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "6213598": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Acer",
+          "Aspire Lite laptop, Ryzen 5",
+          "15.6 in, 8 GB, 512 GB"
+        ],
+        "fr": [
+          "Acer",
+          "portable Aspire Lite, Ryzen 5",
+          "15,6 po, 8 Go, 512 Go"
+        ]
+      },
+      "regular": 899.99,
+      "off": 220,
+      "price": 679.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "6593075": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "TCL",
+          "A400U 4K QD-Mini LED TV",
+          "75 in"
+        ],
+        "fr": [
+          "TCL",
+          "téléviseur 4K QD-Mini DEL A400U",
+          "75 po"
+        ]
+      },
+      "regular": 1899.99,
+      "off": 600,
+      "price": 1299.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "9508465": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "LG",
+          "QNED84B 4K UHD Mini-LED TV",
+          "65 in"
+        ],
+        "fr": [
+          "LG",
+          "téléviseur 4K UHD Mini-DEL QNED84B",
+          "65 po"
+        ]
+      },
+      "regular": 944.99,
+      "off": 150,
+      "price": 794.99,
+      "exp": "2027-01-17",
+      "seen": "2026-12-21",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

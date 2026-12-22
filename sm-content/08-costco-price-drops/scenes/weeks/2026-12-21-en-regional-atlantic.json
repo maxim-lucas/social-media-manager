@@ -1,0 +1,211 @@
+{
+  "_note": "Hidden in Atlantic Canada, English, for the provinces outside Quebec, built 2026-12-21 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Hidden in Atlantic Canada",
+        "fr": "Cachés dans les Maritimes"
+      },
+      "items": [
+        "5350486",
+        "76000",
+        "80606",
+        "1604923",
+        "1155411",
+        "2036054",
+        "1174374"
+      ]
+    }
+  ],
+  "items": {
+    "76000": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Nestlé Aero",
+          "milk chocolate bars",
+          "case, 42 g bars"
+        ],
+        "fr": [
+          "Nestlé Aero",
+          "tablettes de chocolat au lait",
+          "caisse, barres de 42 g"
+        ]
+      },
+      "regular": 71.99,
+      "off": 17,
+      "price": 54.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB",
+        "NL"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "80606": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Snickers",
+          "chocolate candy bars",
+          "case, 52 g bars"
+        ],
+        "fr": [
+          "Snickers",
+          "barres de chocolat",
+          "caisse, barres de 52 g"
+        ]
+      },
+      "regular": 67.89,
+      "off": 14,
+      "price": 53.89,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1155411": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Goat cheese",
+          "crumbled",
+          "1 kg"
+        ],
+        "fr": [
+          "Fromage de chèvre",
+          "émietté",
+          "1 kg"
+        ]
+      },
+      "regular": 21.99,
+      "off": 5,
+      "price": 16.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NL"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1174374": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Daniel's",
+          "roasted red pepper strips",
+          "2.84 L"
+        ],
+        "fr": [
+          "Daniel's",
+          "lanières de poivron rouge grillé",
+          "2,84 L"
+        ]
+      },
+      "regular": 8.99,
+      "off": 2,
+      "price": 6.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NL"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1604923": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Super Prince",
+          "cooked ham",
+          "5.4 kg"
+        ],
+        "fr": [
+          "Super Prince",
+          "jambon cuit",
+          "5,4 kg"
+        ]
+      },
+      "regular": 44.99,
+      "off": 10,
+      "price": 34.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NL"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2036054": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Hi-Chew",
+          "Favourites fruit chews mix",
+          "850 g"
+        ],
+        "fr": [
+          "Hi-Chew",
+          "bonbons aux fruits assortis",
+          "850 g"
+        ]
+      },
+      "regular": 14.99,
+      "off": 3,
+      "price": 11.99,
+      "exp": "2026-12-27",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NB",
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5350486": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Apple",
+          "MacBook Air, M5 chip",
+          "13.6 in, 16 GB, 512 GB"
+        ],
+        "fr": [
+          "Apple",
+          "MacBook Air, puce M5",
+          "13,6 po, 16 Go, 512 Go"
+        ]
+      },
+      "regular": 1788.99,
+      "off": 200,
+      "price": 1588.99,
+      "exp": "2026-12-31",
+      "seen": "2026-12-21",
+      "provinces": [
+        "NS"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

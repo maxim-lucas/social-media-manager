@@ -1,5 +1,37 @@
 {
-  "5506975": { "use": "5506955", "kind": "same-product", "note": "Samsung 75in U7900H, photo of the same model in 55in (fallback: the exact photo was harvested 2026-11-24)" },
-  "8785575": { "use": "8785565", "kind": "same-product", "note": "Hisense 75in M75SR, photo of the same model in 65in (fallback: the exact photo was harvested 2026-11-24)" },
-  "9508277": { "use": "9508265", "kind": "same-product", "note": "LG 77in OLEDB6E, photo of the same model in 65in (fallback: the exact photo was harvested 2026-11-24)" }
+ "5506975": {
+  "use": "5506955",
+  "kind": "same-product",
+  "note": "Samsung 75in U7900H, photo of the same model in 55in (fallback: the exact photo was harvested 2026-11-24)"
+ },
+ "5508098": {
+  "use": "5506955",
+  "kind": "same-brand-tv",
+  "note": "Samsung 98in U9000H, any Samsung TV (rule 2026-11-24)"
+ },
+ "5658577": {
+  "use": "5609565",
+  "kind": "same-brand-tv",
+  "note": "Samsung 77in S85F OLED, a Samsung OLED TV photo (rule 2026-11-24)"
+ },
+ "6593075": {
+  "use": "6593065",
+  "kind": "same-product",
+  "note": "TCL 75in A400U, photo of the same model in 65in"
+ },
+ "8785575": {
+  "use": "8785565",
+  "kind": "same-product",
+  "note": "Hisense 75in M75SR, photo of the same model in 65in (fallback: the exact photo was harvested 2026-11-24)"
+ },
+ "9508277": {
+  "use": "9508265",
+  "kind": "same-product",
+  "note": "LG 77in OLEDB6E, photo of the same model in 65in (fallback: the exact photo was harvested 2026-11-24)"
+ },
+ "9508475": {
+  "use": "9508465",
+  "kind": "same-product",
+  "note": "LG 75in QNED84B, photo of the same model in 65in"
+ }
 }

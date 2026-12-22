@@ -504,7 +504,7 @@ function claimCover(lang, f, badges, photos = {}) {
   const t = L[lang], c = CC[lang];
   const items = f.items.map((sku) => [sku, DATA.items[sku]]);
   const exps = [...new Set(items.map(([, i]) => i.exp))].sort();
-  const one = exps.length === 1, many = exps.length > 2;
+  const one = exps.length === 1, many = exps.length > 2 || (lang === "fr" && exps.length > 1); // fr: "jusqu'au 27 déc. et 3 janv." is ungrammatical, so two dates use the "Fin dès le" form too (2026-12-21)
   // Three or more end dates read as a list nobody parses: show the soonest and say each slide has its own.
   const when = one
     ? `<div class="cc-day">${esc(c.day(exps[0]))}</div><div class="cc-date">${esc(c.date(exps[0]))}</div>`
