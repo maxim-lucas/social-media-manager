@@ -1,0 +1,343 @@
+{
+  "_note": "Hidden in the West, English, for the provinces outside Quebec, built 2026-12-28 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "en",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Hidden in the West",
+        "fr": "Cachés dans l'Ouest"
+      },
+      "items": [
+        "1853145",
+        "3131453",
+        "1975748",
+        "5418737",
+        "2091676",
+        "2101575",
+        "1877587",
+        "1920641",
+        "2239248",
+        "1950691",
+        "1794181"
+      ]
+    }
+  ],
+  "items": {
+    "1794181": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kirkland Signature",
+          "organic Greek yogurt",
+          "1.36 kg"
+        ],
+        "fr": [
+          "Kirkland Signature",
+          "yogourt grec biologique",
+          "1,36 kg"
+        ]
+      },
+      "regular": 8.99,
+      "off": 2,
+      "price": 6.99,
+      "exp": "2027-01-06",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1853145": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Welch's",
+          "Fruit'n Yogurt snacks",
+          "20 g"
+        ],
+        "fr": [
+          "Welch's",
+          "collations Fruit 'n Yogurt",
+          "20 g"
+        ]
+      },
+      "regular": 17.99,
+      "off": 5,
+      "price": 12.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1877587": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Oikos Pro",
+          "0% plain Greek yogurt",
+          "750 g"
+        ],
+        "fr": [
+          "Oikos Pro",
+          "yogourt grec nature 0 %",
+          "750 g"
+        ]
+      },
+      "regular": 11.99,
+      "off": 3,
+      "price": 8.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1920641": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Heinz",
+          "tomato ketchup",
+          "1.5 L"
+        ],
+        "fr": [
+          "Heinz",
+          "ketchup aux tomates",
+          "1,5 L"
+        ]
+      },
+      "regular": 11.49,
+      "off": 2.5,
+      "price": 8.99,
+      "exp": "2027-01-07",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1950691": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "MSV",
+          "spicy pepper",
+          "1 each"
+        ],
+        "fr": [
+          "MSV",
+          "piment épicé",
+          "1 chacun"
+        ]
+      },
+      "regular": 8.99,
+      "off": 2,
+      "price": 6.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1975748": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Good Foods",
+          "green chile chicken enchilada dip",
+          "680 g"
+        ],
+        "fr": [
+          "Good Foods",
+          "trempette enchilada au poulet et piments verts",
+          "680 g"
+        ]
+      },
+      "regular": 13.99,
+      "off": 4,
+      "price": 9.99,
+      "exp": "2027-01-04",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2091676": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "El Cortijo",
+          "sheep cheese in olive oil",
+          "418 g"
+        ],
+        "fr": [
+          "El Cortijo",
+          "fromage de brebis dans l'huile d'olive",
+          "418 g"
+        ]
+      },
+      "regular": 14.99,
+      "off": 3,
+      "price": 11.99,
+      "exp": "2026-12-31",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2101575": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Di Stefano",
+          "cacio e pepe sauce",
+          "595 ml"
+        ],
+        "fr": [
+          "Di Stefano",
+          "sauce cacio e pepe",
+          "595 ml"
+        ]
+      },
+      "regular": 14.99,
+      "off": 3,
+      "price": 11.99,
+      "exp": "2026-12-31",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2239248": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Mars",
+          "assorted full size chocolate bars variety pack",
+          "24 ct"
+        ],
+        "fr": [
+          "Mars",
+          "barres de chocolat assorties, format régulier",
+          "24 u"
+        ]
+      },
+      "regular": 21.99,
+      "off": 2.5,
+      "price": 19.49,
+      "exp": "2027-01-10",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "3131453": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "El Monterey",
+          "chicken & Monterey Jack cheese chimichanga",
+          "142 g"
+        ],
+        "fr": [
+          "El Monterey",
+          "chimichanga au poulet et monterey jack",
+          "142 g"
+        ]
+      },
+      "regular": 22.99,
+      "off": 5,
+      "price": 17.99,
+      "exp": "2027-01-10",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "5418737": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Snappers",
+          "milk chocolate caramel pretzel clusters",
+          "567 g"
+        ],
+        "fr": [
+          "Snappers",
+          "grappes de bretzels, caramel et chocolat au lait",
+          "567 g"
+        ]
+      },
+      "regular": 12.99,
+      "off": 3.5,
+      "price": 9.49,
+      "exp": "2027-01-10",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "en": [
+      "c"
+    ]
+  }
+}

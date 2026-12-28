@@ -1,4 +1,14 @@
 {
+ "2113174": {
+  "use": "1740569",
+  "kind": "same-product",
+  "note": "BlueSky snow helmet with MIPS, same product listed under another SKU (2026-12-28)"
+ },
+ "2113179": {
+  "use": "1740673",
+  "kind": "same-product",
+  "note": "BlueSky snow goggles, same product listed under another SKU (2026-12-28)"
+ },
  "5506975": {
   "use": "5506955",
   "kind": "same-product",
@@ -18,6 +28,11 @@
   "use": "6593065",
   "kind": "same-product",
   "note": "TCL 75in A400U, photo of the same model in 65in"
+ },
+ "7415231": {
+  "use": "1976004",
+  "kind": "same-product",
+  "note": "Roots Home ribbed flannel throw, the same throw listed under another SKU (2026-12-28)"
  },
  "8785575": {
   "use": "8785565",

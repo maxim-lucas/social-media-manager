@@ -1,0 +1,47 @@
+{
+  "monday": "2026-12-28",
+  "built": [
+    {
+      "name": "2026-12-28-en-grocery",
+      "items": 16
+    },
+    {
+      "name": "2026-12-28-en-home",
+      "items": 16
+    },
+    {
+      "name": "2026-12-28-fr-grocery",
+      "items": 16
+    },
+    {
+      "name": "2026-12-28-fr-home",
+      "items": 16
+    },
+    {
+      "name": "2026-12-28-en-regional-west",
+      "items": 12
+    }
+  ],
+  "skipped": [
+    {
+      "key": "en-tech",
+      "reason": "only 0 usable items (minimum 3)"
+    },
+    {
+      "key": "fr-tech",
+      "reason": "only 0 usable items (minimum 3)"
+    },
+    {
+      "key": "fr-regional-qc",
+      "reason": "only 0 usable items (minimum 3)"
+    },
+    {
+      "key": "en-bc-grocery",
+      "reason": "only 0 usable items (minimum 3)"
+    },
+    {
+      "key": "fr-bc-grocery",
+      "reason": "only 0 usable items (minimum 3)"
+    }
+  ]
+}

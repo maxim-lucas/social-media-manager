@@ -1,0 +1,517 @@
+{
+  "_note": "Grocery, French, for Quebec, built 2026-12-28 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Grocery",
+        "fr": "Épicerie"
+      },
+      "items": [
+        "2075369",
+        "2110923",
+        "2067241",
+        "1256995",
+        "2422485",
+        "1303489",
+        "2105715",
+        "2289433",
+        "8891143",
+        "1720359",
+        "9900",
+        "1891948",
+        "647229",
+        "647249",
+        "647465",
+        "1891424"
+      ]
+    }
+  ],
+  "items": {
+    "9900": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kraft",
+          "Cheez Whiz cheese spread",
+          "900 g"
+        ],
+        "fr": [
+          "Kraft",
+          "tartinade de fromage Cheez Whiz",
+          "900 g"
+        ]
+      },
+      "regular": 6.99,
+      "off": 2,
+      "price": 4.99,
+      "exp": "2026-12-31",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "647229": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "POM",
+          "ultra soft superclub sandwich white bread",
+          "3 x 675 g"
+        ],
+        "fr": [
+          "POM",
+          "pain sandwich Superclub blanc enrichi",
+          "3 x 675 g"
+        ]
+      },
+      "regular": 7.79,
+      "off": 2,
+      "price": 5.79,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "647249": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "POM",
+          "superclub sandwich 100% whole grain wheat bread",
+          "1 ct"
+        ],
+        "fr": [
+          "POM",
+          "pain sandwich Superclub 100 % blé entier",
+          "1 u"
+        ]
+      },
+      "regular": 7.79,
+      "off": 2,
+      "price": 5.79,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "647465": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Hass",
+          "avocados",
+          "6 ct"
+        ],
+        "fr": [
+          "Hass",
+          "avocats",
+          "6 u"
+        ]
+      },
+      "regular": 8.99,
+      "off": 2,
+      "price": 6.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1256995": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Jack Link's",
+          "teriyaki beef jerky",
+          "300 g"
+        ],
+        "fr": [
+          "Jack Link's",
+          "charqui de bœuf teriyaki",
+          "300 g"
+        ]
+      },
+      "regular": 16.99,
+      "off": 3.5,
+      "price": 13.49,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1303489": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Oikos",
+          "2% vanilla Greek yogurt, 25% less sugar",
+          "850 g"
+        ],
+        "fr": [
+          "Oikos",
+          "yogourt grec à la vanille 2 %",
+          "850 g"
+        ]
+      },
+      "regular": 12.99,
+      "off": 3,
+      "price": 9.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1720359": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Dare",
+          "cracker variety pack",
+          "1.25 kg"
+        ],
+        "fr": [
+          "Dare",
+          "craquelins assortis",
+          "1,25 kg"
+        ]
+      },
+      "regular": 11.99,
+      "off": 2.5,
+      "price": 9.49,
+      "exp": "2026-12-30",
+      "seen": "2026-12-28",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1891424": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Kirkland Signature",
+          "artisan pita bread",
+          "680 g"
+        ],
+        "fr": [
+          "Kirkland Signature",
+          "pain pita artisanal",
+          "680 g"
+        ]
+      },
+      "regular": 7.99,
+      "off": 1.5,
+      "price": 6.49,
+      "exp": "2026-12-31",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1891948": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Ace Bakery",
+          "mini cheese croissants",
+          "560 g"
+        ],
+        "fr": [
+          "Ace Bakery",
+          "mini-croissants au fromage",
+          "560 g"
+        ]
+      },
+      "regular": 8.99,
+      "off": 2,
+      "price": 6.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2067241": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Olivia",
+          "cooked shrimp 71-90",
+          "907 g"
+        ],
+        "fr": [
+          "Olivia",
+          "crevettes cuites 71-90",
+          "907 g"
+        ]
+      },
+      "regular": 18.99,
+      "off": 4,
+      "price": 14.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2075369": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Copper Kettle Candy Co.",
+          "dark chocolate cookies & crème tuxedo bites",
+          "448 g"
+        ],
+        "fr": [
+          "Copper Kettle Candy Co.",
+          "bouchées tuxedo biscuits et crème",
+          "448 g"
+        ]
+      },
+      "regular": 17.99,
+      "off": 5,
+      "price": 12.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2105715": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Quinn's",
+          "muffin tops",
+          "540 g"
+        ],
+        "fr": [
+          "Quinn's",
+          "dessus de muffins",
+          "540 g"
+        ]
+      },
+      "regular": 12.99,
+      "off": 3,
+      "price": 9.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2110923": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Albert's Leap",
+          "Taleggio Locale cheese",
+          "450 g"
+        ],
+        "fr": [
+          "Albert's Leap",
+          "fromage Taleggio Locale",
+          "450 g"
+        ]
+      },
+      "regular": 11.99,
+      "off": 5,
+      "price": 6.99,
+      "exp": "2027-01-04",
+      "seen": "2026-12-28",
+      "provinces": [
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2289433": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Werther's Original",
+          "baking caramels",
+          "900 g"
+        ],
+        "fr": [
+          "Werther's Original",
+          "caramels à cuire",
+          "900 g"
+        ]
+      },
+      "regular": 10.99,
+      "off": 3,
+      "price": 7.99,
+      "exp": "2027-01-10",
+      "seen": "2026-12-28",
+      "provinces": [
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2422485": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "MadeGood",
+          "red velvet soft baked mini cookies",
+          "24 g"
+        ],
+        "fr": [
+          "MadeGood",
+          "mini-biscuits moelleux velours rouge",
+          "24 g"
+        ]
+      },
+      "regular": 15.99,
+      "off": 3.5,
+      "price": 12.49,
+      "exp": "2027-01-10",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "8891143": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Wilde",
+          "Korean protein chips",
+          "241 g"
+        ],
+        "fr": [
+          "Wilde",
+          "croustilles protéinées coréennes",
+          "241 g"
+        ]
+      },
+      "regular": 14.99,
+      "off": 3,
+      "price": 11.99,
+      "exp": "2027-01-10",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}
