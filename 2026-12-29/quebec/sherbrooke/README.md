@@ -59,7 +59,7 @@ Slides, in order:
 22 products, 10 slides. Text to post ([post.txt](03-home/post.txt)):
 
 ```text
-22 trouvailles maison et techno en liquidation et en stock au Costco de Sherbrooke. Stock vérifié le 29 décembre à 11 h 25. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+22 trouvailles maison et techno en liquidation et en stock au Costco de Sherbrooke. Stock vérifié le 29 décembre à 11 h 25. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Quelqu’un en a déjà une? Est-ce que c’est bon?
 

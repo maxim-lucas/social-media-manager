@@ -78,7 +78,7 @@ Slides, in order:
 12 products, 7 slides. Text to post ([post.txt](04-home-1of2/post.txt)):
 
 ```text
-12 trouvailles maison et techno en liquidation et en stock au Costco de Gatineau, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+12 trouvailles maison et techno en liquidation et en stock au Costco de Gatineau, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Samsung Sound Tower, de 299,99 $ à 199,97 $.
 
 Laquelle vaut le déplacement?
 

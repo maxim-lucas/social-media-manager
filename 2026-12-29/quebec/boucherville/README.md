@@ -77,12 +77,12 @@ Slides, in order:
 
 <img src="03-holiday-2of2/01.jpg" width="260">
 
-## 4. Maison et techno (1/2) · start with this one
+## 4. Maison et techno (1/2)
 
 19 products, 8 slides. Text to post ([post.txt](04-home-1of2/post.txt)):
 
 ```text
-19 trouvailles maison et techno en liquidation et en stock au Costco de Boucherville, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+19 trouvailles maison et techno en liquidation et en stock au Costco de Boucherville, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Dyson Clean + Wash Hygiene, de 579,99 $ à 399,97 $.
 
 Quelqu’un en a déjà une? Est-ce que c’est bon?
 
@@ -171,7 +171,7 @@ Slides, in order:
 
 <img src="07-food-2of2/01.jpg" width="260">
 
-## 8. Santé et beauté
+## 8. Santé et beauté · start with this one
 
 15 products, 6 slides. Text to post ([post.txt](08-health/post.txt)):
 

@@ -156,7 +156,7 @@ Slides, in order:
 8 products, 5 slides. Text to post ([post.txt](07-health/post.txt)):
 
 ```text
-8 health and beauty finds on clearance and in stock at Costco Sudbury. Checked December 29 at 12:05 PM. Biggest drop here: Dyson Supersonic hair dryer, $579.99 to $199.97.
+8 health and beauty finds on clearance and in stock at Costco Sudbury. Checked December 29 at 12:05 PM. Biggest drop here: Dyson Airwrap, $799.99 to $499.97.
 
 Has anyone tried one of these?
 

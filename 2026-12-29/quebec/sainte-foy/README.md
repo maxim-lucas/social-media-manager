@@ -61,7 +61,7 @@ Slides, in order:
 15 products, 7 slides. Text to post ([post.txt](03-home-1of2/post.txt)):
 
 ```text
-15 trouvailles maison et techno en liquidation et en stock au Costco de Sainte-Foy, partie 1 de 2. Stock vérifié le 29 décembre à 11 h 45. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+15 trouvailles maison et techno en liquidation et en stock au Costco de Sainte-Foy, partie 1 de 2. Stock vérifié le 29 décembre à 11 h 45. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Laquelle vaut le déplacement?
 

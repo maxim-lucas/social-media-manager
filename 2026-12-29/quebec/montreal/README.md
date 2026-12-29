@@ -58,7 +58,7 @@ Slides, in order:
 15 products, 8 slides. Text to post ([post.txt](03-home/post.txt)):
 
 ```text
-15 trouvailles maison et techno en liquidation et en stock au Costco de Montréal. Stock vérifié le 29 décembre à 11 h 35. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+15 trouvailles maison et techno en liquidation et en stock au Costco de Montréal. Stock vérifié le 29 décembre à 11 h 35. La plus grosse baisse ici : Dyson Clean + Wash Hygiene, de 579,99 $ à 399,97 $.
 
 Quoi d’autre était en baisse dans cette allée?
 

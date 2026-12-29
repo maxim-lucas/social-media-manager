@@ -58,7 +58,7 @@ Slides, in order:
 20 products, 9 slides. Text to post ([post.txt](03-home/post.txt)):
 
 ```text
-20 trouvailles maison et techno en liquidation et en stock au Costco de Laval. Stock vérifié le 29 décembre à 12 h 35. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+20 trouvailles maison et techno en liquidation et en stock au Costco de Laval. Stock vérifié le 29 décembre à 12 h 35. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Laquelle vaut le déplacement?
 

@@ -1118,7 +1118,7 @@ What did you spot that isn’t here?
 The prices come from PriceBack, the app I built: price history and stock for every warehouse, free to download at priceback.ca. New: it watches Best Buy too.
 ```
 
-### 3. Holiday & gift wrap (1/2)
+### 3. Holiday & gift wrap (1/2) · start with this one
 
 Slides 01.jpg to 07.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/ontario/mississauga-central/03-holiday-1of2
 
@@ -1190,7 +1190,7 @@ Anything here you already use?
 Price history and stock are in PriceBack, the app I built: priceback.ca. New: it watches Best Buy too.
 ```
 
-### 9. Clothing & bags · start with this one
+### 9. Clothing & bags
 
 Slides 01.jpg to 09.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/ontario/mississauga-central/09-clothing
 
@@ -1974,7 +1974,7 @@ What did you spot that isn’t here?
 The prices come from PriceBack, the app I built: price history and stock for every warehouse, free to download at priceback.ca. New: it watches Best Buy too.
 ```
 
-### 2. Holiday & gift wrap
+### 2. Holiday & gift wrap · start with this one
 
 Slides 01.jpg to 08.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/ontario/ottawa-kanata/02-holiday
 
@@ -2022,7 +2022,7 @@ Which one is worth stocking up on?
 Price history and stock are in PriceBack, the app I built: priceback.ca. New: it watches Best Buy too.
 ```
 
-### 6. Clothing & bags · start with this one
+### 6. Clothing & bags
 
 Slides 01.jpg to 08.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/ontario/ottawa-kanata/06-clothing
 
@@ -2443,7 +2443,7 @@ Stock moves fast, so check it in PriceBack, the app I built, before you go: pric
 Slides 01.jpg to 05.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/ontario/sudbury/07-health
 
 ```text
-8 health and beauty finds on clearance and in stock at Costco Sudbury. Checked December 29 at 12:05 PM. Biggest drop here: Dyson Supersonic hair dryer, $579.99 to $199.97.
+8 health and beauty finds on clearance and in stock at Costco Sudbury. Checked December 29 at 12:05 PM. Biggest drop here: Dyson Airwrap, $799.99 to $499.97.
 
 Has anyone tried one of these?
 
@@ -3417,7 +3417,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 07.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/anjou/04-home-1of2
 
 ```text
-15 trouvailles maison et techno en liquidation et en stock au Costco d’Anjou, partie 1 de 2. Stock vérifié le 29 décembre à 11 h 45. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+15 trouvailles maison et techno en liquidation et en stock au Costco d’Anjou, partie 1 de 2. Stock vérifié le 29 décembre à 11 h 45. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Quoi d’autre était en baisse dans cette allée?
 
@@ -3588,12 +3588,12 @@ Laquelle achèteriez-vous pour l’an prochain?
 Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’ai bâtie : priceback.ca. Nouveau : Best Buy aussi.
 ```
 
-### 4. Maison et techno (1/2) · start with this one
+### 4. Maison et techno (1/2)
 
 Slides 01.jpg to 08.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/boucherville/04-home-1of2
 
 ```text
-19 trouvailles maison et techno en liquidation et en stock au Costco de Boucherville, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+19 trouvailles maison et techno en liquidation et en stock au Costco de Boucherville, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Dyson Clean + Wash Hygiene, de 579,99 $ à 399,97 $.
 
 Quelqu’un en a déjà une? Est-ce que c’est bon?
 
@@ -3636,7 +3636,7 @@ Laquelle rachèteriez-vous?
 Le stock change vite, alors vérifiez-le dans PriceBack, l’app que j’ai bâtie, avant d’y aller : priceback.ca. Nouveau : Best Buy aussi.
 ```
 
-### 8. Santé et beauté
+### 8. Santé et beauté · start with this one
 
 Slides 01.jpg to 06.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/boucherville/08-health
 
@@ -3769,7 +3769,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 09.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/candiac/03-home
 
 ```text
-22 trouvailles maison et techno en liquidation et en stock au Costco de Candiac. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+22 trouvailles maison et techno en liquidation et en stock au Costco de Candiac. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Samsung Sound Tower, de 299,99 $ à 199,97 $.
 
 Quoi d’autre était en baisse dans cette allée?
 
@@ -3969,7 +3969,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 07.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/drummondville/03-home-1of2
 
 ```text
-18 trouvailles maison et techno en liquidation et en stock au Costco de Drummondville, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 25. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+18 trouvailles maison et techno en liquidation et en stock au Costco de Drummondville, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 25. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Quelqu’un en a déjà une? Est-ce que c’est bon?
 
@@ -4069,7 +4069,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 07.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/gatineau/04-home-1of2
 
 ```text
-12 trouvailles maison et techno en liquidation et en stock au Costco de Gatineau, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+12 trouvailles maison et techno en liquidation et en stock au Costco de Gatineau, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 15. La plus grosse baisse ici : Samsung Sound Tower, de 299,99 $ à 199,97 $.
 
 Laquelle vaut le déplacement?
 
@@ -4157,7 +4157,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 09.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/laval/03-home
 
 ```text
-20 trouvailles maison et techno en liquidation et en stock au Costco de Laval. Stock vérifié le 29 décembre à 12 h 35. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+20 trouvailles maison et techno en liquidation et en stock au Costco de Laval. Stock vérifié le 29 décembre à 12 h 35. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Laquelle vaut le déplacement?
 
@@ -4309,7 +4309,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 08.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/montreal/03-home
 
 ```text
-15 trouvailles maison et techno en liquidation et en stock au Costco de Montréal. Stock vérifié le 29 décembre à 11 h 35. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+15 trouvailles maison et techno en liquidation et en stock au Costco de Montréal. Stock vérifié le 29 décembre à 11 h 35. La plus grosse baisse ici : Dyson Clean + Wash Hygiene, de 579,99 $ à 399,97 $.
 
 Quoi d’autre était en baisse dans cette allée?
 
@@ -4385,7 +4385,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 07.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/montreal-marche-central/03-home-1of2
 
 ```text
-15 trouvailles maison et techno en liquidation et en stock au Costco du Marché Central, partie 1 de 2. Stock vérifié le 29 décembre à 11 h 55. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+15 trouvailles maison et techno en liquidation et en stock au Costco du Marché Central, partie 1 de 2. Stock vérifié le 29 décembre à 11 h 55. La plus grosse baisse ici : Dyson Clean + Wash Hygiene, de 579,99 $ à 399,97 $.
 
 Laquelle vaut le déplacement?
 
@@ -4473,7 +4473,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 07.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/pointe-claire/03-home-1of2
 
 ```text
-15 trouvailles maison et techno en liquidation et en stock au Costco de Pointe-Claire, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 05. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+15 trouvailles maison et techno en liquidation et en stock au Costco de Pointe-Claire, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 05. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Quelqu’un en a déjà une? Est-ce que c’est bon?
 
@@ -4561,7 +4561,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 06.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/quebec-ville/03-home-1of2
 
 ```text
-13 trouvailles maison et techno en liquidation et en stock au Costco de Québec, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 25. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+13 trouvailles maison et techno en liquidation et en stock au Costco de Québec, partie 1 de 2. Stock vérifié le 29 décembre à 12 h 25. La plus grosse baisse ici : Dyson Clean + Wash Hygiene, de 579,99 $ à 399,97 $.
 
 Quoi d’autre était en baisse dans cette allée?
 
@@ -4773,7 +4773,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 09.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/saint-hubert/03-home
 
 ```text
-21 trouvailles maison et techno en liquidation et en stock au Costco de Saint-Hubert. Stock vérifié le 29 décembre à 11 h 25. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+21 trouvailles maison et techno en liquidation et en stock au Costco de Saint-Hubert. Stock vérifié le 29 décembre à 11 h 25. La plus grosse baisse ici : Dyson Clean + Wash Hygiene, de 579,99 $ à 399,97 $.
 
 Quelqu’un en a déjà une? Est-ce que c’est bon?
 
@@ -4849,7 +4849,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 09.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/saint-jerome/03-home
 
 ```text
-19 trouvailles maison et techno en liquidation et en stock au Costco de Saint-Jérôme. Stock vérifié le 29 décembre à 12 h 05. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+19 trouvailles maison et techno en liquidation et en stock au Costco de Saint-Jérôme. Stock vérifié le 29 décembre à 12 h 05. La plus grosse baisse ici : Dyson Clean + Wash Hygiene, de 579,99 $ à 399,97 $.
 
 Quoi d’autre était en baisse dans cette allée?
 
@@ -4925,7 +4925,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 07.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/sainte-foy/03-home-1of2
 
 ```text
-15 trouvailles maison et techno en liquidation et en stock au Costco de Sainte-Foy, partie 1 de 2. Stock vérifié le 29 décembre à 11 h 45. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+15 trouvailles maison et techno en liquidation et en stock au Costco de Sainte-Foy, partie 1 de 2. Stock vérifié le 29 décembre à 11 h 45. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Laquelle vaut le déplacement?
 
@@ -5013,7 +5013,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 10.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/sherbrooke/03-home
 
 ```text
-22 trouvailles maison et techno en liquidation et en stock au Costco de Sherbrooke. Stock vérifié le 29 décembre à 11 h 25. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+22 trouvailles maison et techno en liquidation et en stock au Costco de Sherbrooke. Stock vérifié le 29 décembre à 11 h 25. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Quelqu’un en a déjà une? Est-ce que c’est bon?
 
@@ -5113,7 +5113,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 08.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/terrebonne/03-home
 
 ```text
-19 trouvailles maison et techno en liquidation et en stock au Costco de Terrebonne. Stock vérifié le 29 décembre à 11 h 55. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+19 trouvailles maison et techno en liquidation et en stock au Costco de Terrebonne. Stock vérifié le 29 décembre à 11 h 55. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Quoi d’autre était en baisse dans cette allée?
 
@@ -5277,7 +5277,7 @@ Avant de partir, vérifiez le prix et le stock dans PriceBack, l’app que j’a
 Slides 01.jpg to 09.jpg at https://raw.githubusercontent.com/maxim-lucas/social-media-manager/clearance-lists/2026-12-29/quebec/vaudreuil/03-home
 
 ```text
-22 trouvailles maison et techno en liquidation et en stock au Costco de Vaudreuil. Stock vérifié le 29 décembre à 11 h 35. La plus grosse baisse ici : Samsung Sound Tower, de 399,99 $ à 199,97 $.
+22 trouvailles maison et techno en liquidation et en stock au Costco de Vaudreuil. Stock vérifié le 29 décembre à 11 h 35. La plus grosse baisse ici : Govee, éclairage extérieur permanent, de 399,99 $ à 199,97 $.
 
 Quelqu’un en a déjà une? Est-ce que c’est bon?
 

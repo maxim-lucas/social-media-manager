@@ -52,7 +52,7 @@ Slides, in order:
 
 <img src="02-toys-2of2/01.jpg" width="260">
 
-## 3. Holiday & gift wrap (1/2)
+## 3. Holiday & gift wrap (1/2) · start with this one
 
 12 products, 7 slides. Text to post ([post.txt](03-holiday-1of2/post.txt)):
 
@@ -201,7 +201,7 @@ Slides, in order:
 
 <img src="08-health/01.jpg" width="260">
 
-## 9. Clothing & bags · start with this one
+## 9. Clothing & bags
 
 20 products, 9 slides. Text to post ([post.txt](09-clothing/post.txt)):
 
