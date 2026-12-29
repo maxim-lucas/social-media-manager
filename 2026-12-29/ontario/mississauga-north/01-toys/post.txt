@@ -1,0 +1,5 @@
+20 toys on clearance and in stock at Costco Mississauga North. Checked December 29 at 12:15 PM. Biggest drop here: Star Wars AT-AT, remote control, $79.99 to $29.97.
+
+What did you spot that isn’t here?
+
+The prices come from PriceBack, the app I built: price history and stock for every warehouse, free to download at priceback.ca. New: it watches Best Buy too.
