@@ -1,0 +1,5 @@
+8 toys on clearance and in stock at Costco Downsview. Checked December 29 at 12:45 PM. Biggest drop here: John Deere Repair Station, $59.99 to $14.97.
+
+What did you spot that isn’t here?
+
+The prices come from PriceBack, the app I built: price history and stock for every warehouse, free to download at priceback.ca. New: it watches Best Buy too.
