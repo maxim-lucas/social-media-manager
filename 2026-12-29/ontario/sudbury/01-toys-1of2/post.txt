@@ -1,0 +1,5 @@
+10 toys on clearance and in stock at Costco Sudbury, part 1 of 2. Checked December 29 at 12:05 PM. Biggest drop here: CAT Workforce remote control crane, $69.99 to $19.97.
+
+Did you pay more for one of these before Christmas?
+
+The prices come from PriceBack, the app I built: price history and stock for every warehouse, free to download at priceback.ca. New: it watches Best Buy too.
