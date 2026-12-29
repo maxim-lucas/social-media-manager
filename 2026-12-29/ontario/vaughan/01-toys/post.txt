@@ -1,0 +1,5 @@
+16 toys on clearance and in stock at Costco Vaughan. Checked December 29 at 1:00 PM. Biggest drop here: Star Wars AT-AT, remote control, $79.99 to $29.97.
+
+Did you pay more for one of these before Christmas?
+
+The prices come from PriceBack, the app I built: price history and stock for every warehouse, free to download at priceback.ca. New: it watches Best Buy too.
