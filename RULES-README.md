@@ -388,3 +388,12 @@ Full rules, the concept and the upload guide: `sm-content/14-new-version-ads/REA
   price is an example and says so; no retailer logo; the not-affiliated line on every ad.
 - **English first, French for every hook that ships.**
 
+## 10. Every online presence is our best work (Maxim, 2026-12-30)
+
+*"any online presence is an opportunity for us and also a professional way to illustrate the app so it should always be done
+with our best skills and the maximum we can do."* It applies to every page, profile, cover, listing and directory entry:
+
+- It is there to bring users to the app: a clear hook, a call to install, a link that can be measured.
+- Real app screens, high resolution, every field filled, English and French.
+- Look at it as a visitor, at its real size, before calling it done (a logo or a crop often hides part of a cover).
+- Its sources and texts are saved in this repo. LinkedIn: pack key `linkedin`.
