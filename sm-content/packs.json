@@ -23,6 +23,7 @@
     "kickstarter":     { "dir": "12-kickstarter",         "title": "Kickstarter and app feature videos" },
     "print-posters":   { "dir": "13-print-posters",       "title": "Print posters" },
     "new-version-ads": { "dir": "14-new-version-ads",     "title": "Meta Ads for the new version, named for upload" },
-    "quebec-growth":   { "dir": "15-quebec-growth",       "title": "Weekly Quebec-first drafts (FR-CA first), pending owner approval" }
+    "quebec-growth":   { "dir": "15-quebec-growth",       "title": "Weekly Quebec-first drafts (FR-CA first), pending owner approval" },
+    "linkedin":        { "dir": "16-linkedin",            "title": "The LinkedIn page: cover, logo, EN + FR copy, post drafts" }
   }
 }

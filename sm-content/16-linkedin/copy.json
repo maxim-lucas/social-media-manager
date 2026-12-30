@@ -1,0 +1,16 @@
+{
+  "page": "https://www.linkedin.com/company/priceback/",
+  "en": {
+    "name": "PriceBack",
+    "tagline": "See Costco prices across Canada. Get alerted when what you bought drops, and claim the difference. iOS and Android.",
+    "overview": "Costco prices change every week. PriceBack shows you the prices at your warehouse, and tells you when something you already bought drops, so you can claim the difference while the store still allows it.\n\nWhat you can do with PriceBack:\n• Browse Costco warehouse prices and savings across Canada\n• Scan your receipt, and let PriceBack watch the price of every item on it\n• Get an alert when a price drops, with the time you have left to claim\n• Scan a price tag and see what its code means\n\nBuilt in Canada for Canadian shoppers. The app is free to download on iOS and Android, in English and French.\n\nDownload the app: https://priceback.ca\nSee prices in your browser: https://app.priceback.ca\nInstagram and Facebook: @priceback.ca\n\nPriceBack is an independent app. It is not affiliated with, endorsed by or sponsored by Costco. Price adjustments depend on the store's own policy."
+  },
+  "fr": {
+    "name": "PriceBack",
+    "tagline": "Les prix Costco partout au Canada. Une alerte quand vos achats baissent, et vous réclamez la différence.",
+    "overview": "Les prix changent chaque semaine chez Costco. PriceBack vous montre les prix de votre entrepôt et vous avertit quand un article déjà acheté baisse, pour que vous puissiez réclamer la différence pendant que le magasin l'accepte encore.\n\nAvec PriceBack, vous pouvez :\n• Consulter les prix et les rabais des entrepôts Costco partout au Canada\n• Scanner votre reçu et laisser PriceBack surveiller le prix de chaque article\n• Recevoir une alerte quand un prix baisse, avec le temps qu'il vous reste pour réclamer\n• Scanner une étiquette de prix et comprendre son code\n\nConçue au Canada pour les consommateurs d'ici. L'application se télécharge gratuitement sur iOS et Android, en français et en anglais.\n\nTéléchargez l'application : https://priceback.ca/index-fr\nVoir les prix dans votre navigateur : https://app.priceback.ca/?lang=fr\nInstagram et Facebook : @priceback.ca\n\nPriceBack est une application indépendante. Elle n'est ni affiliée à Costco, ni approuvée ou commanditée par Costco. Les ajustements de prix dépendent de la politique du magasin."
+  },
+  "button": { "name": "Visit website", "url": "https://priceback.ca/?utm_source=linkedin&utm_medium=company_page&utm_campaign=page_button" },
+  "specialties": ["Costco prices", "Price tracking", "Price drop alerts", "Price adjustments", "Receipt scanning", "Grocery savings", "Mobile app"],
+  "details": { "industry": "Software Development", "size": "0-1 employees", "type": "Privately Held", "founded": 2025 }
+}

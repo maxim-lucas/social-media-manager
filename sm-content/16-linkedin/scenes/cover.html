@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- LinkedIn shows the cover about 650 px wide on desktop and lays the logo over x 38-258, y 76+ (of 1128x191).
+     Keep every word right of x 275, and big enough to read at 57 %. --><html><meta charset="utf-8"><style>
+@font-face{font-family:IT;font-weight:500;src:url(fonts/InterTight_500Medium.ttf)}
+@font-face{font-family:IT;font-weight:600;src:url(fonts/InterTight_600SemiBold.ttf)}
+@font-face{font-family:IT;font-weight:700;src:url(fonts/InterTight_700Bold.ttf)}
+@font-face{font-family:IT;font-weight:800;src:url(fonts/InterTight_800ExtraBold.ttf)}
+*{box-sizing:border-box;margin:0}
+body{width:1128px;height:191px;overflow:hidden;position:relative;font-family:IT,sans-serif;color:#0d3d28;
+ background:radial-gradient(460px 300px at 80% 40%,#a7f0cf 0%,rgba(167,240,207,0) 70%),radial-gradient(380px 240px at 4% 0%,#d9f7e8 0%,rgba(217,247,232,0) 70%),linear-gradient(100deg,#ffffff 0%,#f1f9f5 55%,#d9f3e6 100%)}
+.t{position:absolute;left:280px;top:13px;width:460px}
+h1{font-size:41px;line-height:44px;font-weight:800;letter-spacing:-1.3px;white-space:nowrap}
+h1 span{display:block;color:#059669}
+.r{display:flex;align-items:center;gap:10px;margin-top:12px}
+.r img{height:35px;display:block}.r .gp{height:52px;margin:-8.5px -8px}
+.u{font-size:21px;font-weight:700;margin-left:4px}
+.f{margin-top:11px;font-size:12px;font-weight:500;color:#4b665a}
+.ph{position:absolute;width:204px;padding:6px;border-radius:35px;background:linear-gradient(135deg,#39423e,#0c1210 30%,#0c1210 70%,#4a544f);box-shadow:0 0 0 .75px #7d8984,0 16px 34px rgba(6,42,26,.30),0 3px 8px rgba(6,42,26,.18)}
+.ph .s{border-radius:29px;overflow:hidden;position:relative;background:#eef5f1}.ph img{width:100%;display:block}
+.ph i{position:absolute;top:7px;left:50%;width:54px;height:15px;margin-left:-27px;border-radius:9px;background:#060a08}
+.a{left:726px;top:18px;z-index:2}.b{left:934px;top:-62px}
+</style><body><div class="t"><h1 id="h"></h1><div class="r"><img id="as"><img class="gp" id="gp"><span class="u">priceback.ca</span></div><div class="f" id="f"></div></div>
+<div class="ph a"><div class="s"><img src="screens/claim.png"><i></i></div></div><div class="ph b"><div class="s"><img src="screens/deals.png"><i></i></div></div>
+<script>const l=location.hash.slice(1)||'en';const T={en:['Costco price dropped?','Claim the difference.','Independent app, not affiliated with Costco. Prices shown are examples.','app-store-en.svg']}[l];
+h.innerHTML=T[0]+'<span>'+T[1]+'</span>';f.textContent=T[2];document.getElementById('as').src='../../06-launch/badges/'+T[3];gp.src='../../06-launch/badges/google-play-'+l+'.png'</script></body></html>

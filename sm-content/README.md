@@ -24,6 +24,7 @@ govern all of them are in [`../RULES-README.md`](../RULES-README.md) (it wins ov
 | 12 | [`12-kickstarter/`](12-kickstarter/) | Kickstarter video + app feature videos (9:16 and 16:9) | For review | `README.md` |
 | 13 | [`13-print-posters/`](13-print-posters/) | Print posters (EN + FR) | Done | `README.md` |
 | 14 | [`14-new-version-ads/`](14-new-version-ads/) | **Meta Ads for the new version**: free-tools campaign + receipt-scan/BLACK campaign, every placement, named for upload | Ready, not posted | `README.md` |
+| 16 | [`16-linkedin/`](16-linkedin/) | **The LinkedIn page**: cover, logo, EN + FR copy, post drafts | Page live 2026-12-30, posts not posted | `README.md` |
 
 Also here: [`POSTING-ORDER-CONVENTION.md`](POSTING-ORDER-CONVENTION.md), what each pack's `POSTING-ORDER/` copy is.
 
