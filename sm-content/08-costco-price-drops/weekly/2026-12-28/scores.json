@@ -1,0 +1,103 @@
+{
+ "en-grocery": {
+  "rounds": [
+   {
+    "round": 1,
+    "scores": {
+     "hook": 1,
+     "clarity": 1,
+     "photos": 1,
+     "legibility": 1,
+     "language": 1,
+     "compliance": 1,
+     "cta": 1
+    },
+    "total": 10,
+    "fixesApplied": []
+   }
+  ],
+  "final": 10
+ },
+ "fr-grocery": {
+  "rounds": [
+   {
+    "round": 1,
+    "scores": {
+     "hook": 1,
+     "clarity": 1,
+     "photos": 0.9,
+     "legibility": 0.95,
+     "language": 1,
+     "compliance": 1,
+     "cta": 1
+    },
+    "total": 9.8,
+    "fixesApplied": []
+   }
+  ],
+  "final": 9.8
+ },
+ "en-home": {
+  "rounds": [
+   {
+    "round": 1,
+    "scores": {
+     "hook": 1,
+     "clarity": 1,
+     "photos": 0.8,
+     "legibility": 1,
+     "language": 1,
+     "compliance": 1,
+     "cta": 1
+    },
+    "total": 9.7,
+    "fixesApplied": [
+     "rejected photo SKU"
+    ]
+   }
+  ],
+  "final": 9.7
+ },
+ "fr-home": {
+  "rounds": [
+   {
+    "round": 1,
+    "scores": {
+     "hook": 1,
+     "clarity": 1,
+     "photos": 0.8,
+     "legibility": 1,
+     "language": 1,
+     "compliance": 1,
+     "cta": 1
+    },
+    "total": 9.7,
+    "fixesApplied": [
+     "rejected photo SKU"
+    ]
+   }
+  ],
+  "final": 9.7
+ },
+ "en-regional-west": {
+  "rounds": [
+   {
+    "round": 1,
+    "scores": {
+     "hook": 1,
+     "clarity": 1,
+     "photos": 0.8,
+     "legibility": 1,
+     "language": 1,
+     "compliance": 1,
+     "cta": 1
+    },
+    "total": 9.7,
+    "fixesApplied": [
+     "rejected photo SKU"
+    ]
+   }
+  ],
+  "final": 9.7
+ }
+}

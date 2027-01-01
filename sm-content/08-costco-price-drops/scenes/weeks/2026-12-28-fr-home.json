@@ -1,0 +1,330 @@
+{
+  "_note": "Home & more, French, for Quebec, built 2026-12-28 from priceback.savings (read-only views).",
+  "source": "priceback.savings via social_ro views",
+  "provinceStrip": true,
+  "endSlide": true,
+  "coverStyle": "claim",
+  "bigClaim": true,
+  "audience": "fr",
+  "carousels": [
+    {
+      "id": "c",
+      "category": {
+        "en": "Home & more",
+        "fr": "Maison et plus"
+      },
+      "items": [
+        "1740569",
+        "1740673",
+        "2067176",
+        "1883559",
+        "2079111",
+        "8314330",
+        "2053685",
+        "1940193",
+        "2058566"
+      ]
+    }
+  ],
+  "items": {
+    "1740569": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "BlueSky",
+          "snow helmet with MIPS",
+          "1 each"
+        ],
+        "fr": [
+          "BlueSky",
+          "casque de neige avec MIPS",
+          "1 chacun"
+        ]
+      },
+      "regular": 79.99,
+      "off": 20,
+      "price": 59.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1740673": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "BlueSky",
+          "snow goggles",
+          "1 each"
+        ],
+        "fr": [
+          "BlueSky",
+          "lunettes de ski",
+          "1 chacun"
+        ]
+      },
+      "regular": 59.99,
+      "off": 12,
+      "price": 47.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1883559": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "SKIN1004",
+          "Madagascar Centella ampoule",
+          "120 ml"
+        ],
+        "fr": [
+          "SKIN1004",
+          "ampoule Madagascar Centella",
+          "120 ml"
+        ]
+      },
+      "regular": 39.99,
+      "off": 10,
+      "price": 29.99,
+      "exp": "2027-01-10",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "1940193": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Forest For Climate",
+          "assorted reusable cutlery",
+          "1 each"
+        ],
+        "fr": [
+          "Forest For Climate",
+          "couverts réutilisables assortis",
+          "1 chacun"
+        ]
+      },
+      "regular": 19.99,
+      "off": 5,
+      "price": 14.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2053685": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "LOFT",
+          "women's wide leg brushed flannel pant",
+          "size 8"
+        ],
+        "fr": [
+          "LOFT",
+          "pantalon de flanelle grattée à jambes larges",
+          "taille 8"
+        ]
+      },
+      "regular": 24.99,
+      "off": 5,
+      "price": 19.99,
+      "exp": "2026-12-31",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2058566": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Martha Stewart",
+          "foam bath mat",
+          "24 x 36 in."
+        ],
+        "fr": [
+          "Martha Stewart",
+          "tapis de bain en mousse",
+          "24 x 36 po"
+        ]
+      },
+      "regular": 17.99,
+      "off": 4,
+      "price": 13.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2067176": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Menokin",
+          "30 Seconds quick bubble mask",
+          "120 ml"
+        ],
+        "fr": [
+          "Menokin",
+          "masque moussant express 30 secondes",
+          "120 ml"
+        ]
+      },
+      "regular": 56.99,
+      "off": 12,
+      "price": 44.99,
+      "exp": "2027-01-03",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "2079111": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Sungboon Editor",
+          "green tomato NMN pore ampoule",
+          "50 ml"
+        ],
+        "fr": [
+          "Sungboon Editor",
+          "ampoule NMN à la tomate verte",
+          "50 ml"
+        ]
+      },
+      "regular": 39.99,
+      "off": 10,
+      "price": 29.99,
+      "exp": "2027-01-24",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    },
+    "8314330": {
+      "sameday": null,
+      "tag": {
+        "en": [
+          "Tylenol",
+          "Extra Strength caplets",
+          "390 ct"
+        ],
+        "fr": [
+          "Tylenol",
+          "Extra fort, caplets",
+          "390 u"
+        ]
+      },
+      "regular": 26.99,
+      "off": 5.5,
+      "price": 21.49,
+      "exp": "2027-01-17",
+      "seen": "2026-12-28",
+      "provinces": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "QC",
+        "SK"
+      ],
+      "bizOnly": [],
+      "exceptions": {}
+    }
+  },
+  "feeds": {
+    "fr": [
+      "c"
+    ]
+  }
+}
